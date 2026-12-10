@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardians of the Paper Book — Preserving Śrīla Prabhupāda’s Books Across Generations</title>
+  <meta name="description" content="A simple, non-digital chain of human custodians preserving Śrīla Prabhupāda’s books on permanent paper alongside living oral transmission.">
+  <style>
+    :root {
+      --bg: #faf7f1;
+      --surface: #f2ece1;
+      --card: #fffdf9;
+      --ink: #1e1b18;
+      --muted: #5c534a;
+      --line: #ddd3c3;
+      --accent: #8c3b19;
+      --accent-dark: #6c2b10;
+      --accent-soft: #f5e6dc;
+      --ok: #25603b;
+      --radius: 10px;
+      --max: 860px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      font-size: 18px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+    a:hover { color: var(--accent-dark); }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top bar */
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(250, 247, 241, 0.92);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(6px);
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 0.9rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--card);
+    }
+
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--card);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.15;
+      margin: 0 0 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .lead {
+      font-size: 1.2rem;
+      color: var(--muted);
+      max-width: 66ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: var(--card);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    /* Sections */
+    section {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-of-type { border-bottom: 0; }
+
+    h2 {
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin: 0 0 16px;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      margin: 0 0 8px;
+    }
+
+    p { margin: 0 0 16px; }
+    p:last-child { margin-bottom: 0; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .card p {
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+
+    .quote-box {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 18px 22px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 24px 0;
+      font-style: italic;
+    }
+
+    .duties {
+      list-style: none;
+      padding: 0;
+      margin: 22px 0 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .duties li {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 15px 18px;
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-top: 2px;
+    }
+
+    .pill-note {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    /* Form */
+    .enroll-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-top: 22px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field.full { grid-column: 1 / -1; }
+
+    label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    input, select, textarea {
+      font-family: inherit;
+      font-size: 0.98rem;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--ink);
+      width: 100%;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      border-color: var(--accent);
+    }
+
+    .check-row {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin-top: 6px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .check-row input {
+      width: auto;
+      margin-top: 4px;
+      flex: 0 0 auto;
+    }
+
+    .form-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+      align-items: center;
+    }
+
+    .status-msg {
+      font-size: 0.9rem;
+      color: var(--ok);
+      min-height: 1.4em;
+      margin-top: 10px;
+    }
+
+    .helper {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 44px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 720px) {
+      .grid-2, .grid-3, .form-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding: 44px 0 36px; }
+      section { padding: 38px 0; }
+      .enroll-box { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#top" class="brand sans" data-i18n="brand">Guardians · Paper Chain</a>
+      <div class="nav-right sans">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#why" data-i18n="navWhy">Why Paper</a>
+          <a href="#how" data-i18n="navHow">How It Works</a>
+          <a href="#oral" data-i18n="navOral">Oral Core</a>
+          <a href="#enrol" data-i18n="navEnrol">Enrol</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" id="btn-en" aria-pressed="true">EN</button>
+          <button type="button" id="btn-es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <span class="eyebrow sans" data-i18n="heroEyebrow">Long-Term Physical &amp; Oral Preservation</span>
+      <h1 data-i18n="heroTitle">Preserving Śrīla Prabhupāda’s books on paper, from hand to hand across generations.</h1>
+      <p class="lead" data-i18n="heroLead">
+        Hard drives fail, file formats vanish, and online editions can be silently altered. A book on permanent paper—watched over by a living chain of ordinary custodians—needs no electricity, no passwords, and no servers to survive centuries.
+      </p>
+      <div class="hero-actions sans">
+        <a href="#enrol" class="btn btn-primary" data-i18n="heroCta">Enrol as a Guardian</a>
+        <a href="MANUAL-DEL-GUARDIAN.md" class="btn btn-secondary" data-i18n="heroManual">Read the Manual (ES)</a>
+      </div>
+    </section>
+
+    <section id="why">
+      <h2 data-i18n="whyTitle">Why a chain of paper books?</h2>
+      <p data-i18n="whyP1">
+        Ancient works like Cicero did not reach us through a single locked vault or through digital files. They survived because people kept physical copies, compared them against other copies, and made sure each copy passed to a trusted successor before decaying.
+      </p>
+      <div class="quote-box" data-i18n="whyQuote">
+        “You are not just the owner of a book: you are its custodian, verifier, and transmitter. What we preserve is the text on paper, a small living core in memory, and the network of guardians watching over them together.”
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3 data-i18n="card1Title">Permanent paper, real ink</h3>
+          <p data-i18n="card1Text">
+            100% cotton or acid-free permanent paper (ISO 9706) printed in offset or letterpress with pigment ink—never laser toner, which peels—with hand-copying in soot ink as a timeless fallback.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="card2Title">No single point of failure</h3>
+          <p data-i18n="card2Text">
+            Target: at least three verified copies of each book kept in different locations, cross-checked against a fixed original reference edition so silent edits cannot creep in.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="card3Title">Named human succession</h3>
+          <p data-i18n="card3Text">
+            A book never sits forgotten in an attic. Every guardian names a successor, signs the colophon at handover, and never sells or discards their volume.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2 data-i18n="howTitle">What a Guardian actually does</h2>
+      <p data-i18n="howLead">
+        You do not need to be a scholar or a full-time scribe. The role is designed for an ordinary devotee with a normal life:
+      </p>
+      <ul class="duties">
+        <li>
+          <span class="num sans">1</span>
+          <div>
+            <strong data-i18n="d1Title">Custody:</strong>
+            <span data-i18n="d1Text">Keep the volume dry, cool, ventilated, out of direct sunlight, ideally inside a wooden box away from water, insects, and fire.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num sans">2</span>
+          <div>
+            <strong data-i18n="d2Title">Regular use &amp; inspection:</strong>
+            <span data-i18n="d2Text">Read from it regularly (or use a reading copy) and check the whole volume every 2–3 years for damp, brittle pages, or loose stitching.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num sans">3</span>
+          <div>
+            <strong data-i18n="d3Title">One page a year:</strong>
+            <span data-i18n="d3Text">Hand-copy just one page per year with reed pen and soot/gum-arabic ink so the skill of copying without printers never dies out.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num sans">4</span>
+          <div>
+            <strong data-i18n="d4Title">Cross-check &amp; renewal:</strong>
+            <span data-i18n="d4Text">Periodically compare pages with another guardian’s copy against the reference edition, and renew copies on a ~100-year schedule before decay.</span>
+          </div>
+        </li>
+        <li>
+          <span class="num sans">5</span>
+          <div>
+            <strong data-i18n="d5Title">Prepare your successor:</strong>
+            <span data-i18n="d5Text">Always have someone ready to receive the book, train them in both physical care and the short oral core, and log the handover in the colophon.</span>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="oral">
+      <h2 data-i18n="oralTitle">Simple oral preservation—adapted to today</h2>
+      <p data-i18n="oralLead">
+        Paper can be lost to fire, flood, or confiscation; what lives in memory weighs nothing and travels with you. Rather than demanding whole chapters or Sanskrit mastery, this chain uses a realistic 2–3 minute baseline anyone can keep:
+      </p>
+      <div class="grid-2">
+        <div class="card">
+          <h3 data-i18n="oral1Title">What is memorized</h3>
+          <p data-i18n="oral1Text">
+            The daily mantras devotees already chant (Pañca-tattva, Hare Kṛṣṇa mahā-mantra, and Śrīla Prabhupāda’s praṇāma) plus just 3 to 5 key verses—in Sanskrit if you can, or starting with the faithful translation from the book. Extra verses are always optional.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="oral2Title">How it stays accurate</h3>
+          <p data-i18n="oral2Text">
+            Recite naturally before reading. Once a year—on the same day you copy your practice page—check your recitation against the printed book. When passing the book to a successor, recite them together aloud with the volume open.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pilot">
+      <span class="pill-note sans" data-i18n="pilotBadge">Current Status · Early Pilot</span>
+      <h2 data-i18n="pilotTitle">Where the project stands today</h2>
+      <p data-i18n="pilotP1">
+        The concept and Draft 1 of the Guardian’s Manual are complete. Our first pilot focuses on the <strong>Bhagavad-gītā As It Is</strong> (finalizing the reference edition, e.g. 1972 Macmillan) and testing permanent cotton paper with soot ink and a reed pen.
+      </p>
+      <p data-i18n="pilotP2">
+        By enrolling now, you join the founding circle—helping test, refine the manual, or commit to guarding one of the first permanent-paper volumes when ready.
+      </p>
+    </section>
+
+    <section id="enrol">
+      <h2 data-i18n="enrolTitle">Enrol as a founding Guardian</h2>
+      <p data-i18n="enrolLead">
+        Fill out this short card to express your willingness to guard a volume, help test materials, or coordinate in your city.
+      </p>
+
+      <div class="enroll-box">
+        <form id="enroll-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name" class="sans" data-i18n="fName">Name (or initiated name)</label>
+              <input id="name" name="name" type="text" required placeholder="e.g. Das / Maria Lopez">
+            </div>
+            <div class="field">
+              <label for="contact" class="sans" data-i18n="fContact">Email or messaging handle</label>
+              <input id="contact" name="contact" type="text" required placeholder="email, Signal, or Telegram">
+            </div>
+            <div class="field">
+              <label for="location" class="sans" data-i18n="fLocation">City &amp; Country</label>
+              <input id="location" name="location" type="text" required placeholder="e.g. Alicante, Spain">
+            </div>
+            <div class="field">
+              <label for="role" class="sans" data-i18n="fRole">How would you like to start?</label>
+              <select id="role" name="role">
+                <option value="Custodian of a pilot volume (Bhagavad-gita)" data-i18n="r1">Guard a pilot copy (Bhagavad-gītā)</option>
+                <option value="Test materials (paper, ink, hand-copying)" data-i18n="r2">Help test paper, soot ink &amp; reed-pen copying</option>
+                <option value="Local printing / binding / archival help" data-i18n="r3">Help with offset/letterpress printing or binding</option>
+                <option value="Keep me informed as the chain launches" data-i18n="r4">Stay informed as the network launches</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="notes" class="sans" data-i18n="fNotes">Languages / experience / notes (optional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Languages you read, safe storage space, printing/bookbinding skills, or questions..."></textarea>
+            </div>
+            <div class="field full">
+              <label class="check-row sans">
+                <input id="pledge" type="checkbox" required>
+                <span data-i18n="fPledge">I understand a Guardian cares for the physical copy, checks the simple oral core against the book, names a successor, and never sells or discards the book.</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-actions sans">
+            <button type="submit" class="btn btn-primary" data-i18n="btnSend">Open Email to Enrol</button>
+            <button type="button" id="btn-copy" class="btn btn-secondary" data-i18n="btnCopy">Copy Application Card</button>
+          </div>
+          <div id="status-msg" class="status-msg sans" role="status" aria-live="polite"></div>
+          <p class="helper sans" data-i18n="formHelp">
+            Static site with no tracking or database: “Open Email” drafts a message to the coordinator, or use “Copy Application Card” to paste it into your preferred email or chat app.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row sans">
+      <span data-i18n="footerLeft">Guardians · Physical &amp; Oral Preservation of Śrīla Prabhupāda’s Books</span>
+      <span>
+        <a href="https://github.com/juanmanuelferrera/guardians" target="_blank" rel="noopener">GitHub</a>
+        ·
+        <a href="MANUAL-DEL-GUARDIAN.md" data-i18n="footerManual">Manual</a>
+        ·
+        <a href="PROGRESS.md" data-i18n="footerProgress">Progress</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const ENROLL_EMAIL = "jaganat@mail.com";
+
+      const dict = {
+        en: {
+          brand: "Guardians · Paper Chain",
+          navWhy: "Why Paper",
+          navHow: "How It Works",
+          navOral: "Oral Core",
+          navEnrol: "Enrol",
+          heroEyebrow: "Long-Term Physical & Oral Preservation",
+          heroTitle: "Preserving Śrīla Prabhupāda’s books on paper, from hand to hand across generations.",
+          heroLead: "Hard drives fail, file formats vanish, and online editions can be silently altered. A book on permanent paper—watched over by a living chain of ordinary custodians—needs no electricity, no passwords, and no servers to survive centuries.",
+          heroCta: "Enrol as a Guardian",
+          heroManual: "Read the Manual (ES)",
+          whyTitle: "Why a chain of paper books?",
+          whyP1: "Ancient works like Cicero did not reach us through a single locked vault or through digital files. They survived because people kept physical copies, compared them against other copies, and made sure each copy passed to a trusted successor before decaying.",
+          whyQuote: "“You are not just the owner of a book: you are its custodian, verifier, and transmitter. What we preserve is the text on paper, a small living core in memory, and the network of guardians watching over them together.”",
+          card1Title: "Permanent paper, real ink",
+          card1Text: "100% cotton or acid-free permanent paper (ISO 9706) printed in offset or letterpress with pigment ink—never laser toner, which peels—with hand-copying in soot ink as a timeless fallback.",
+          card2Title: "No single point of failure",
+          card2Text: "Target: at least three verified copies of each book kept in different locations, cross-checked against a fixed original reference edition so silent edits cannot creep in.",
+          card3Title: "Named human succession",
+          card3Text: "A book never sits forgotten in an attic. Every guardian names a successor, signs the colophon at handover, and never sells or discards their volume.",
+          howTitle: "What a Guardian actually does",
+          howLead: "You do not need to be a scholar or a full-time scribe. The role is designed for an ordinary devotee with a normal life:",
+          d1Title: "Custody:",
+          d1Text: "Keep the volume dry, cool, ventilated, out of direct sunlight, ideally inside a wooden box away from water, insects, and fire.",
+          d2Title: "Regular use & inspection:",
+          d2Text: "Read from it regularly (or use a reading copy) and check the whole volume every 2–3 years for damp, brittle pages, or loose stitching.",
+          d3Title: "One page a year:",
+          d3Text: "Hand-copy just one page per year with reed pen and soot/gum-arabic ink so the skill of copying without printers never dies out.",
+          d4Title: "Cross-check & renewal:",
+          d4Text: "Periodically compare pages with another guardian’s copy against the reference edition, and renew copies on a ~100-year schedule before decay.",
+          d5Title: "Prepare your successor:",
+          d5Text: "Always have someone ready to receive the book, train them in both physical care and the short oral core, and log the handover in the colophon.",
+          oralTitle: "Simple oral preservation—adapted to today",
+          oralLead: "Paper can be lost to fire, flood, or confiscation; what lives in memory weighs nothing and travels with you. Rather than demanding whole chapters or Sanskrit mastery, this chain uses a realistic 2–3 minute baseline anyone can keep:",
+          oral1Title: "What is memorized",
+          oral1Text: "The daily mantras devotees already chant (Pañca-tattva, Hare Kṛṣṇa mahā-mantra, and Śrīla Prabhupāda’s praṇāma) plus just 3 to 5 key verses—in Sanskrit if you can, or starting with the faithful translation from the book. Extra verses are always optional.",
+          oral2Title: "How it stays accurate",
+          oral2Text: "Recite naturally before reading. Once a year—on the same day you copy your practice page—check your recitation against the printed book. When passing the book to a successor, recite them together aloud with the volume open.",
+          pilotBadge: "Current Status · Early Pilot",
+          pilotTitle: "Where the project stands today",
+          pilotP1: "The concept and Draft 1 of the Guardian’s Manual are complete. Our first pilot focuses on the Bhagavad-gītā As It Is (finalizing the reference edition, e.g. 1972 Macmillan) and testing permanent cotton paper with soot ink and a reed pen.",
+          pilotP2: "By enrolling now, you join the founding circle—helping test, refine the manual, or commit to guarding one of the first permanent-paper volumes when ready.",
+          enrolTitle: "Enrol as a founding Guardian",
+          enrolLead: "Fill out this short card to express your willingness to guard a volume, help test materials, or coordinate in your city.",
+          fName: "Name (or initiated name)",
+          fContact: "Email or messaging handle",
+          fLocation: "City & Country",
+          fRole: "How would you like to start?",
+          r1: "Guard a pilot copy (Bhagavad-gītā)",
+          r2: "Help test paper, soot ink & reed-pen copying",
+          r3: "Help with offset/letterpress printing or binding",
+          r4: "Stay informed as the network launches",
+          fNotes: "Languages / experience / notes (optional)",
+          fPledge: "I understand a Guardian cares for the physical copy, checks the simple oral core against the book, names a successor, and never sells or discards the book.",
+          btnSend: "Open Email to Enrol",
+          btnCopy: "Copy Application Card",
+          formHelp: "Static site with no tracking or database: “Open Email” drafts a message to the coordinator, or use “Copy Application Card” to paste it into your preferred email or chat app.",
+          footerLeft: "Guardians · Physical & Oral Preservation of Śrīla Prabhupāda’s Books",
+          footerManual: "Manual",
+          footerProgress: "Progress",
+          copied: "Application card copied to clipboard. Paste it into an email to " + ENROLL_EMAIL + " or your preferred chat.",
+          needFields: "Please fill in your name, contact, and city/country first."
+        },
+        es: {
+          brand: "Guardianes · Cadena en papel",
+          navWhy: "Por qué papel",
+          navHow: "Cómo funciona",
+          navOral: "Núcleo oral",
+          navEnrol: "Inscribirse",
+          heroEyebrow: "Preservación física y oral a largo plazo",
+          heroTitle: "Preservar los libros de Śrīla Prabhupāda en papel, de mano en mano entre generaciones.",
+          heroLead: "Los discos duros fallan, los formatos desaparecen y las ediciones digitales pueden alterarse en silencio. Un libro en papel permanente —cuidado por una cadena viva de guardianes comunes— no necesita electricidad, contraseñas ni servidores para durar siglos.",
+          heroCta: "Inscribirse como guardián",
+          heroManual: "Leer el manual",
+          whyTitle: "¿Por qué una cadena de libros en papel?",
+          whyP1: "Obras antiguas como Cicerón no llegaron hasta hoy en una sola bóveda cerrada ni en archivos digitales. Sobrevivieron porque hubo personas que custodiaron ejemplares físicos, los cotejaron con otros y se aseguraron de pasarlos a un sucesor antes de que se deterioraran.",
+          whyQuote: "«No eres solo el dueño de un ejemplar: eres custodio, verificador y transmisor. Lo que se preserva es el texto en papel, un pequeño núcleo vivo en la memoria y la red de guardianes que los vigilan entre sí.»",
+          card1Title: "Papel permanente y tinta real",
+          card1Text: "Papel de algodón 100 % o libre de ácido (ISO 9706) impreso en offset o letterpress con tinta de pigmento —nunca láser, que se desprende— y copia a mano con tinta de hollín como respaldo atemporal.",
+          card2Title: "Sin punto único de fallo",
+          card2Text: "Objetivo: al menos tres ejemplares verificados de cada libro en lugares distintos, cotejados contra una edición de referencia fija para evitar cambios silenciosos.",
+          card3Title: "Sucesión humana nombrada",
+          card3Text: "Ningún libro queda olvidado en un desván. Cada guardián nombra a su sucesor, firma el colofón al entregarlo y nunca vende ni tira su ejemplar.",
+          howTitle: "Qué hace en la práctica un guardián",
+          howLead: "No hace falta ser erudito ni copista a tiempo completo. El papel está pensado para un devoto común con una vida normal:",
+          d1Title: "Custodia:",
+          d1Text: "Guardar el libro seco, fresco, ventilado, sin luz directa, idealmente en caja de madera lejos de agua, insectos y fuego.",
+          d2Title: "Uso y revisión:",
+          d2Text: "Leerlo con regularidad (o usar un ejemplar de lectura) y revisarlo entero cada 2–3 años por si aparece humedad, moho o costura suelta.",
+          d3Title: "Una página al año:",
+          d3Text: "Copiar a mano solo una página al año con pluma de caña y tinta de hollín y goma arábiga para no perder la habilidad de copiar sin imprentas.",
+          d4Title: "Cotejo y renovación:",
+          d4Text: "Comparar páginas periódicamente con el ejemplar de otro guardián y renovar los ejemplares cada ~100 años antes de que se deterioren.",
+          d5Title: "Formar al sucesor:",
+          d5Text: "Tener siempre nombrado a quien recibirá el libro, prepararlo en el cuidado físico y en la recitación sencilla, y anotar la entrega en el colofón.",
+          oralTitle: "Preservación oral sencilla, adaptada a hoy",
+          oralLead: "El papel puede perderse por fuego, agua o robo; lo que vive en la memoria no pesa nada y viaja contigo. En lugar de exigir capítulos enteros ni dominio del sánscrito, basta una base realista de 2–3 minutos:",
+          oral1Title: "Qué se memoriza",
+          oral1Text: "Los mantras que ya se cantan a diario (Pañca-tattva, Hare Kṛṣṇa mahā-mantra y el praṇāma a Śrīla Prabhupāda) más solo 3 a 5 versos clave —en sánscrito si se puede, o empezando por la traducción fiel del libro—. Más versos son siempre opcionales.",
+          oral2Title: "Cómo se mantiene fiel",
+          oral2Text: "Recítalos con naturalidad antes de leer. Una vez al año —el mismo día en que copias tu página de práctica— compruébalos mirando el libro. Al entregar el ejemplar al sucesor, recitadlos juntos con el libro abierto.",
+          pilotBadge: "Estado actual · Piloto inicial",
+          pilotTitle: "Dónde está el proyecto hoy",
+          pilotP1: "El diseño inicial y el borrador 1 del Manual del Guardián están listos. El primer piloto se centra en la Bhagavad-gītā Tal Como Es (fijando la edición de referencia, p. ej. 1972) y en probar papel de algodón con tinta de hollín y pluma de caña.",
+          pilotP2: "Al inscribirte ahora te unes al círculo inicial: para ayudar en las pruebas, afinar el manual o custodiar uno de los primeros ejemplares cuando estén listos.",
+          enrolTitle: "Inscríbete como guardián inicial",
+          enrolLead: "Rellena esta ficha breve para ofrecerte a custodiar un ejemplar, probar materiales o coordinar en tu ciudad.",
+          fName: "Nombre (o nombre iniciado)",
+          fContact: "Correo o contacto de mensajería",
+          fLocation: "Ciudad y país",
+          fRole: "¿Cómo te gustaría empezar?",
+          r1: "Custodiar un ejemplar piloto (Bhagavad-gītā)",
+          r2: "Ayudar a probar papel, tinta de hollín y copia a mano",
+          r3: "Ayudar con imprenta offset/letterpress o encuadernación",
+          r4: "Mantenerme informado cuando arranque la red",
+          fNotes: "Idiomas / experiencia / notas (opcional)",
+          fPledge: "Entiendo que un guardián cuida el ejemplar físico, repasa la base oral sencilla con el libro, nombra un sucesor y nunca vende ni tira el ejemplar.",
+          btnSend: "Abrir correo para inscribirse",
+          btnCopy: "Copiar ficha de inscripción",
+          formHelp: "Sitio estático sin rastreo ni base de datos: «Abrir correo» prepara un mensaje al coordinador, o usa «Copiar ficha» para pegarlo en tu correo o chat habitual.",
+          footerLeft: "Guardianes · Preservación física y oral de los libros de Śrīla Prabhupāda",
+          footerManual: "Manual",
+          footerProgress: "Progreso",
+          copied: "Ficha copiada al portapapeles. Pégala en un correo a " + ENROLL_EMAIL + " o en tu chat habitual.",
+          needFields: "Completa primero tu nombre, contacto y ciudad/país."
+        }
+      };
+
+      let lang = "en";
+      const btnEn = document.getElementById("btn-en");
+      const btnEs = document.getElementById("btn-es");
+      const statusMsg = document.getElementById("status-msg");
+      const form = document.getElementById("enroll-form");
+      const btnCopy = document.getElementById("btn-copy");
+
+      function setLang(next) {
+        lang = next === "es" ? "es" : "en";
+        document.documentElement.lang = lang;
+        btnEn.setAttribute("aria-pressed", String(lang === "en"));
+        btnEs.setAttribute("aria-pressed", String(lang === "es"));
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const key = el.getAttribute("data-i18n");
+          if (dict[lang][key]) el.textContent = dict[lang][key];
+        });
+        statusMsg.textContent = "";
+      }
+
+      btnEn.addEventListener("click", function () { setLang("en"); });
+      btnEs.addEventListener("click", function () { setLang("es"); });
+
+      function buildCard() {
+        const name = document.getElementById("name").value.trim();
+        const contact = document.getElementById("contact").value.trim();
+        const location = document.getElementById("location").value.trim();
+        const roleEl = document.getElementById("role");
+        const role = roleEl.options[roleEl.selectedIndex].textContent.trim();
+        const notes = document.getElementById("notes").value.trim();
+        const pledge = document.getElementById("pledge").checked;
+        return {
+          name: name,
+          contact: contact,
+          location: location,
+          pledge: pledge,
+          text: [
+            "GUARDIANS — ENROLMENT CARD",
+            "Name: " + name,
+            "Contact: " + contact,
+            "Location: " + location,
+            "Interest: " + role,
+            "Commitment confirmed: " + (pledge ? "Yes" : "No"),
+            "Notes: " + (notes || "-")
+          ].join("\n")
+        };
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const card = buildCard();
+        if (!card.name || !card.contact || !card.location || !card.pledge) {
+          statusMsg.textContent = dict[lang].needFields;
+          return;
+        }
+        const subject = encodeURIComponent("[Guardians] Enrolment: " + card.name + " (" + card.location + ")");
+        const body = encodeURIComponent(card.text);
+        window.location.href = "mailto:" + ENROLL_EMAIL + "?subject=" + subject + "&body=" + body;
+      });
+
+      btnCopy.addEventListener("click", function () {
+        const card = buildCard();
+        if (!card.name || !card.contact || !card.location) {
+          statusMsg.textContent = dict[lang].needFields;
+          return;
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(card.text).then(function () {
+            statusMsg.textContent = dict[lang].copied;
+          });
+        } else {
+          statusMsg.textContent = card.text;
+        }
+      });
+
+      if (window.location.search.indexOf("lang=es") !== -1) {
+        setLang("es");
+      }
+    })();
+  </script>
+</body>
+</html>

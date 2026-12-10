@@ -1,6 +1,6 @@
 # Guardians
 
-Estado: diseño inicial hecho (conversación del 6-nov-2026); primer borrador del manual escrito, sin probar.
+Estado: diseño inicial hecho (conversación del 6-nov-2026); borrador del manual actualizado con preservación oral sencilla y web estática (`index.html`) creada para explicar el proyecto e inscribir guardianes iniciales.
 Siguiente: fijar edición de referencia de la Bhagavad-gītā y hacer una página de prueba cronometrada con los materiales.
 
 ## Punto de reanudación (cierre de sesión, 8-nov-2026)
