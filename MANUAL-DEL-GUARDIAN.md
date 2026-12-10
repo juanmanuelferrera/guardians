@@ -33,9 +33,9 @@ mantiene contacto directo con 1 o 2 guardianes cercanos para cotejar y apoyarse.
    otro guardián, página por página. Anota el resultado en el colofón.
 5. **Sucesor.** Ten siempre nombrado a quien recibirá tu ejemplar, y fórmalo tanto en el
    cuidado del libro como en la recitación sencilla de los mantras y versos básicos (apartado 6).
-6. **Práctica.** Copia a mano al menos una página al año con los materiales del
-   apartado 10, para no perder la habilidad, y aprovecha ese día para repasar de viva voz
-   tu lista breve de mantras y versos mirando el libro.
+6. **Repaso oral anual.** Una vez al año, repasa de viva voz tu lista breve de mantras y
+   versos mirando el libro abierto. (La copia a mano con tinta de hollín es opcional y
+   solo para emergencias si faltaran imprentas).
 7. **Colofón y pares.** Mantén al día el colofón dentro del propio libro y conoce al menos
    a 1 o 2 guardianes cercanos (o un círculo local) para cotejos y emergencias.
 
@@ -59,6 +59,18 @@ mantiene contacto directo con 1 o 2 guardianes cercanos para cotejar y apoyarse.
 4. Firma el colofón: nombre, fecha, estado.
 5. Nombra a tu sucesor y preséntalo a tus guardianes cercanos.
 
+### 3.C Cómo cualquier guardián puede hacer guardián a otra persona
+Cualquier guardián verificado puede incorporar a un nuevo guardián sin pedir permiso central,
+siguiendo estas instrucciones sencillas:
+1. Comprueba que el ejemplar físico de la otra persona sea una edición original sin
+   cambios (cotejando la portada, la página legal y un par de páginas contra tu propio
+   ejemplar, `vedabase.cc` o el medallón).
+2. Incluye este manual y el colofón (apartado 13) dentro de su ejemplar, y fírmalo como
+   guardián verificador.
+3. Recitad juntos de viva voz los mantras y versos básicos (apartado 6) con el libro
+   abierto.
+4. Quedad en contacto como pares locales y recuérdale nombrar a su sucesor.
+
 ## 4. Si el ejemplar se deteriora
 
 Señales: amarilleo, papel quebradizo, moho, manchas de humedad, tinta que se desprende,
@@ -81,12 +93,14 @@ Renovación por calendario: aunque el ejemplar parezca bien, se renueva a los ~1
 **Fuente:** el ejemplar mejor conservado que puedas consultar, el tuyo o el de otro
 guardián. Nunca una copia de una copia dudosa si hay otra mejor.
 
-### 5.A Si hay imprenta y quien la maneje
-Encarga una nueva tirada en papel permanente (algodón o libre de ácido, ISO 9706) con
-tinta de pigmento, por offset o letterpress, **no láser**. Verifica la primera prueba
-contra la fuente. Cose, encuaderna, registra.
+### 5.A Imprenta u otros servicios de impresión (camino normal)
+Encarga una nueva tirada o ejemplar en papel permanente (algodón o libre de ácido, ISO 9706)
+por offset, letterpress o impresión digital con tinta de pigmento (evita en lo posible el
+tóner láser de oficina si hay opción de pigmento/offset). Verifica la primera prueba contra
+la fuente. Cose, encuaderna, registra.
 
-### 5.B Si no hay imprenta: copia a mano (siempre posible)
+### 5.B Solo en caso de emergencia (sin imprentas, offset ni impresión digital): copia a mano
+Es un recurso opcional de último término cuando no exista ningún servicio de impresión:
 1. Prepara materiales (apartado 10).
 2. Reglea las páginas con el **mismo tamaño y número de líneas** que la fuente, para que
    sean idénticas página por página.
@@ -123,8 +137,8 @@ permite que viaje contigo incluso si se pierde el libro.
 ### Cómo se mantiene sin complicaciones
 1. **Al abrir el libro o en la práctica diaria:** recita estos pocos mantras y versos con
    naturalidad, sin añadir rutinas aparte.
-2. **Comprobación una vez al año:** el mismo día de tu página de práctica (apartado 2.6),
-   recítalos mirando el libro para corregir cualquier palabra que la memoria haya cambiado.
+2. **Comprobación una vez al año:** una vez al año (apartado 2.6), recítalos mirando el
+   libro abierto para corregir cualquier palabra que la memoria haya cambiado.
 3. **De boca a oído al entregar el libro:** cuando pases el ejemplar a tu sucesor, dedicad
    unos minutos a recitarlos juntos con el libro abierto.
 4. **Si se pierde el ejemplar:** si un desastre destruye los libros locales, escribe cuanto
@@ -157,7 +171,7 @@ ni completes de memoria.
 5. Deja por escrito dónde está y a quién avisar. Si falleces sin sucesor, tu familia
    debe saber a quién avisar.
 
-## 10. Materiales (procedimiento sin probar: hacer pruebas antes de fiarse)
+## 10. Materiales para copia de emergencia (opcional; sin probar antes de fiarse)
 
 - **Papel:** algodón al 100 % (o lino), sin ácido, pH neutro. Si no hay, fabricar papel
   de trapo con molde y agua.

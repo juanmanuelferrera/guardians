@@ -17,7 +17,7 @@ You are one link in a human chain caring for a book of Śrīla Prabhupāda. You 
 3. **Use.** Read it regularly, using a reading copy if available. What is used is preserved.
 4. **Cross-check.** Periodically (proposed: every 5 years), compare your volume page by page against another guardian’s copy. Record the result in the colophon.
 5. **Successor.** Always have a named person ready to receive your volume, and train them both in caring for the book and in reciting the simple oral baseline of mantras and verses (Section 6).
-6. **Practice.** Hand-copy at least one page a year using the materials in Section 10 so the skill is never lost, and use that same day to review your short list of mantras and verses aloud while looking at the book.
+6. **Annual oral review.** Once a year, review your short list of mantras and verses aloud while looking at the open book. (Hand-copying with soot ink is completely optional and only an emergency fallback if printers are ever unavailable.)
 7. **Colophon & local peers.** Keep the colophon inside the book up to date and stay in touch with at least 1 or 2 nearby guardians (or a local circle) for cross-checks and emergencies.
 
 ## 3. How to start or receive a volume
@@ -33,6 +33,13 @@ You are one link in a human chain caring for a book of Śrīla Prabhupāda. You 
 3. Together with the outgoing guardian, recite aloud the basic mantras and verses (Section 6) with the open book in front of you.
 4. Sign the colophon: name, date, condition.
 5. Name your successor and introduce them to your nearby guardians.
+
+### 3.C How any Guardian can make another person a Guardian
+Any verified Guardian can induct a new Guardian without central permission, using these simple instructions:
+1. Verify that the new person’s physical book is an unedited original edition (comparing the cover, copyright page, and a couple of pages against your own verified copy, `vedabase.cc`, or the medallion).
+2. Place this manual and the colophon (Section 13) inside their volume and sign it as the verifying Guardian.
+3. Recite the basic mantras and verses (Section 6) together aloud with the open book in front of you.
+4. Stay in touch as local peers and remind them to name a successor.
 
 ## 4. If the volume deteriorates
 
@@ -52,10 +59,11 @@ Scheduled renewal: even if a volume looks fine, renew it roughly every ~100 year
 
 **Source:** the best-preserved volume you can consult—yours or another guardian’s. Never copy from a doubtful copy if a better one exists.
 
-### 5.A If a printing press and operator are available
-Commission a new print run on permanent paper (cotton or acid-free, ISO 9706) with pigment ink, via offset or letterpress—**never laser toner**. Verify the first proof against the source. Sew, bind, record.
+### 5.A Printing press or local print shop (normal path)
+Commission a new print run or copy on permanent paper (cotton or acid-free, ISO 9706) via offset, letterpress, or archival pigment-ink digital printing (avoid brittle office laser toner whenever pigment or offset printing is available). Verify the first proof against the source. Sew, bind, record.
 
-### 5.B If no press is available: hand-copying (always possible)
+### 5.B Emergency fallback only (when no press, offset, or digital printing exists): hand-copying
+This is an optional last-resort measure when printing services are unavailable:
 1. Prepare materials (Section 10).
 2. Rule the pages to the **same size and line count** as the source so they match page for page.
 3. Copy one chapter or section at a time.
@@ -78,7 +86,7 @@ There is no need to memorize whole chapters or master Sanskrit meter: a brief, r
 
 ### How to keep it effortlessly
 1. **When opening the book or in daily practice:** recite these few mantras and verses naturally, without adding separate routines.
-2. **Check once a year:** on the same day as your practice page (Section 2.6), recite them while looking at the book to correct any word memory has drifted on.
+2. **Check once a year:** once a year (Section 2.6), recite them while looking at the open book to correct any word memory has drifted on.
 3. **Mouth-to-ear when handing over the book:** when passing the volume to your successor, spend a few minutes reciting them together with the book open.
 4. **If the volume is lost:** if a disaster destroys local books, write down as soon as possible the mantras and verses you remember, marking them *“[from memory; to be verified]”* until checked against another copy (Section 7).
 
@@ -101,7 +109,7 @@ Reconstruct them from other copies. If only one copy exists, copy what can be re
 4. **Your volume is never sold or thrown away.** If there is no one to pass it to, keep it safely stored and let nearby guardians know where it is.
 5. Leave written instructions showing where it is and whom to contact. If you pass away without a successor, your family must know whom to notify.
 
-## 10. Materials (untested procedure: test before relying on it)
+## 10. Materials for emergency copying (optional; test before relying on it)
 
 - **Paper:** 100% cotton (or linen), acid-free, neutral pH. If unavailable, make rag paper with a mold and water.
 - **Ink:** soot from a vegetable-oil (or ghee) lamp collected on a cool plate, mixed with gum arabic and water to ink consistency. **Do not use iron-gall ink** (it corrodes paper).

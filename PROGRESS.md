@@ -1,7 +1,7 @@
 # Guardians
 
 Estado: diseño descentralizado sin registro central listo (10-dic-2026); manual en EN/ES y web en vivo en `https://guardians.vedabase.cc` para que cada guardián consiga su propio ejemplar y lo muestre para verificación.
-Siguiente: hacer la página de prueba cronometrada con papel de algodón + tinta de hollín + pluma de caña, y elegir los 3–5 versos clave del mínimo oral.
+Siguiente: elegir los 3–5 versos clave del mínimo oral y probar el onboarding con los primeros guardianes (la copia a mano con tinta de hollín queda solo como recurso opcional de emergencia).
 
 ## Punto de reanudación (cierre de sesión, 8-nov-2026)
 - Hecho: diseño conceptual completo y borrador 1 de `MANUAL-DEL-GUARDIAN.md`. No hay
@@ -22,7 +22,12 @@ clave transmitidos de boca a oído y repasados con el libro).
   pluma de caña. Sin cobre, arcilla ni palma. Sin pergamino (origen animal).
 - Piloto: Bhagavad-gītā (traducción y significado).
 - Ejemplares impresos hoy en papel permanente (offset o letterpress, no láser).
-- Guardián = custodio, verificador y transmisor (no copista), con plan B de copia a mano.
+- Guardián = custodio, verificador y transmisor. La copia a mano con tinta de hollín y
+  pluma de caña es **estrictamente opcional o de emergencia** (solo si desaparecieran
+  imprentas, offset y servicios de impresión digital).
+- **Cualquier guardián puede hacer guardián a otra persona** siguiendo las instrucciones
+  sencillas incluidas en cada ejemplar (verificar edición, poner manual + colofón,
+  recitar juntos el mínimo oral y quedar como pares locales).
 - Preservación oral adaptada a las capacidades actuales: mantras que ya se cantan a diario
   + solo 3–5 versos clave (en sánscrito si se puede, o en la traducción del libro),
   repasados una vez al año con el ejemplar delante y transmitidos de viva voz al sucesor.
