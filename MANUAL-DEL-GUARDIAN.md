@@ -11,10 +11,16 @@ No eres solo el dueño de un ejemplar: eres custodio, verificador y transmisor.
 Lo que se preserva es el texto en papel, una base viva en la memoria (mantras y versos clave
 transmitidos oralmente) **y** la red de guardianes que los vigilan entre sí.
 
-**Edición de referencia:** [PENDIENTE: fijar cuál es, p. ej. año y editorial]. Todo
-cotejo se hace contra esa edición y, cuando haga falta una verificación última e
-inalterable a largo plazo, contra el medallón de níquel de Vedabase (`medallion.vedabase.cc`),
-grabado físicamente para durar milenios sin posibilidad de modificación.
+**Edición de referencia:** una edición original publicada en vida de Śrīla Prabhupāda
+(p. ej. Macmillan 1972 en inglés, o reimpresión fiel verificada). Todo cotejo se hace
+contra esa edición o contra un ejemplar ya verificado y, cuando haga falta una
+verificación última e inalterable a largo plazo, contra el medallón de níquel de
+Vedabase (`medallion.vedabase.cc`), grabado físicamente para durar milenios sin
+posibilidad de modificación.
+
+**Sin registro central:** este sistema no depende de ningún servidor ni lista mundial.
+Cada libro lleva su propio historial dentro (el colofón, apartado 13) y cada guardián
+mantiene contacto directo con 1 o 2 guardianes cercanos para cotejar y apoyarse.
 
 ## 2. Tus obligaciones permanentes
 
@@ -24,24 +30,34 @@ grabado físicamente para durar milenios sin posibilidad de modificación.
 3. **Uso.** Léelo con regularidad, en un ejemplar de lectura si lo hay. Lo que se usa
    se conserva.
 4. **Cotejo.** Cada cierto tiempo (propuesta: cada 5 años) compara tu ejemplar con el de
-   otro guardián, página por página. Anota el resultado en el registro.
+   otro guardián, página por página. Anota el resultado en el colofón.
 5. **Sucesor.** Ten siempre nombrado a quien recibirá tu ejemplar, y fórmalo tanto en el
    cuidado del libro como en la recitación sencilla de los mantras y versos básicos (apartado 6).
 6. **Práctica.** Copia a mano al menos una página al año con los materiales del
    apartado 10, para no perder la habilidad, y aprovecha ese día para repasar de viva voz
    tu lista breve de mantras y versos mirando el libro.
-7. **Registro.** Mantén al día el colofón y el registro común (quién tiene qué ejemplar,
-   de qué edición, cuándo se revisó).
+7. **Colofón y pares.** Mantén al día el colofón dentro del propio libro y conoce al menos
+   a 1 o 2 guardianes cercanos (o un círculo local) para cotejos y emergencias.
 
-## 3. Si recibes un ejemplar
+## 3. Cómo empezar o recibir un ejemplar
 
-1. Compruébalo contra el registro: ¿es el que te dicen?
-2. Revísalo entero (apartado 2.2) y anota el estado inicial.
-3. Coteja una muestra con otro ejemplar.
-4. Repasad juntos de viva voz los mantras y versos básicos (apartado 6) con el libro
+### 3.A Si consigues tu propio ejemplar
+1. Consigue un libro impreso de una edición original sin cambios (ejemplar antiguo
+   publicado en vida de Śrīla Prabhupāda, reimpresión fiel comprobada, o impresión local
+   en papel permanente / libre de ácido a partir de los textos abiertos de `vedabase.cc`).
+2. **Verificación inicial:** compruébalo contra otro ejemplar ya verificado, contra el
+   medallón de níquel o, en el arranque de la red, mostrando fotos de la portada, la
+   página legal y un par de páginas clave para confirmar la edición.
+3. Incluye o copia este manual y el colofón (apartado 13) dentro del ejemplar, fírmalo
+   con la fecha de inicio y nombra a tu sucesor.
+
+### 3.B Si recibes un ejemplar de otro guardián
+1. Revisa el colofón anterior y comprueba el libro entero (apartado 2.2) anotando su estado inicial.
+2. Coteja una muestra con otro ejemplar si hay otro guardián cerca.
+3. Repasad juntos de viva voz los mantras y versos básicos (apartado 6) con el libro
    abierto delante.
-5. Firma el colofón: nombre, fecha, estado.
-6. Nombra a tu sucesor.
+4. Firma el colofón: nombre, fecha, estado.
+5. Nombra a tu sucesor y preséntalo a tus guardianes cercanos.
 
 ## 4. Si el ejemplar se deteriora
 
@@ -132,12 +148,12 @@ ni completes de memoria.
 
 ## 9. Si no puedes seguir (enfermedad, mudanza, muerte, sin sucesor)
 
-1. Entrega el ejemplar a tu sucesor con el colofón y el registro actualizado.
-2. Si no tienes sucesor, ofrécelo a otro guardián de la red antes de que sea tarde.
+1. Entrega el ejemplar a tu sucesor con el colofón actualizado.
+2. Si no tienes sucesor, ofrécelo a uno de tus guardianes cercanos antes de que sea tarde.
 3. Si no lo tienes y la situación es urgente, entrégalo a quien se comprometa a
-   cuidarlo, y avisa a la red.
+   cuidarlo, y avisa a tus contactos de la red.
 4. **Tu ejemplar nunca se vende ni se tira.** Si no hay a quién dárselo, se mantiene
-   guardado y se informa a la red de dónde está.
+   guardado y se informa a otros guardianes cercanos de dónde está.
 5. Deja por escrito dónde está y a quién avisar. Si falleces sin sucesor, tu familia
    debe saber a quién avisar.
 
@@ -155,7 +171,7 @@ ni completes de memoria.
 ## 11. Si ocurre un desastre (fuego, agua, robo, pérdida)
 
 1. Salva lo que se pueda; el papel mojado se seca despacio, extendido y sin calor.
-2. Avisa a la red enseguida: cuántas copias quedan es lo que importa.
+2. Avisa a los guardianes cercanos enseguida: cuántas copias quedan es lo que importa.
 3. Si el libro queda con menos de tres ejemplares, la prioridad es hacer otro (apartado 5).
 
 ## 12. Mínimos de la red

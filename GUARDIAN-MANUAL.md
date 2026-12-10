@@ -6,26 +6,33 @@ This manual goes inside each volume. It is written so it can be followed without
 
 You are one link in a human chain caring for a book of Śrīla Prabhupāda. You are not merely the owner of a volume: you are its custodian, verifier, and transmitter. What is preserved is the text on paper, a small living core in memory (key mantras and verses passed down orally), **and** the network of guardians watching over them together.
 
-**Reference edition:** [PENDING: fix which edition, e.g. year and publisher]. All verification is checked against that edition and, whenever an unalterable multi-millennia reference is needed, against the Vedabase Nickel Medallion (`medallion.vedabase.cc`), physically engraved to last for millennia without possibility of modification.
+**Reference edition:** an original edition published during Śrīla Prabhupāda’s physical presence (e.g., 1972 Macmillan in English, or a verified faithful reprint). All verification is checked against that edition or an already-verified copy and, whenever an unalterable multi-millennia reference is needed, against the Vedabase Nickel Medallion (`medallion.vedabase.cc`), physically engraved to last for millennia without possibility of modification.
+
+**No central registry:** this system does not depend on any server or worldwide list. Every volume carries its own history inside (the colophon, Section 13), and each guardian stays in direct contact with 1 or 2 nearby guardians for cross-checking and support.
 
 ## 2. Your permanent duties
 
 1. **Custody.** Keep the volume dry, ventilated, cool, out of direct light, inside a wooden box, away from insects, rodents, water, and fire.
 2. **Inspection.** Every 2–3 years (proposed), inspect the entire volume and record its condition in the colophon.
 3. **Use.** Read it regularly, using a reading copy if available. What is used is preserved.
-4. **Cross-check.** Periodically (proposed: every 5 years), compare your volume page by page against another guardian’s copy. Record the result in the registry.
+4. **Cross-check.** Periodically (proposed: every 5 years), compare your volume page by page against another guardian’s copy. Record the result in the colophon.
 5. **Successor.** Always have a named person ready to receive your volume, and train them both in caring for the book and in reciting the simple oral baseline of mantras and verses (Section 6).
 6. **Practice.** Hand-copy at least one page a year using the materials in Section 10 so the skill is never lost, and use that same day to review your short list of mantras and verses aloud while looking at the book.
-7. **Registry.** Keep the colophon and shared registry up to date (who holds which copy, which edition, when it was last checked).
+7. **Colophon & local peers.** Keep the colophon inside the book up to date and stay in touch with at least 1 or 2 nearby guardians (or a local circle) for cross-checks and emergencies.
 
-## 3. When you receive a volume
+## 3. How to start or receive a volume
 
-1. Check it against the registry: is it the copy you were told it is?
-2. Inspect the whole volume (Section 2.2) and record its initial condition.
-3. Cross-check a sample against another copy.
-4. Together with the outgoing guardian, recite aloud the basic mantras and verses (Section 6) with the open book in front of you.
-5. Sign the colophon: name, date, condition.
-6. Name your successor.
+### 3.A If you source your own volume
+1. Obtain a printed book of an unedited original edition (an original copy printed in Śrīla Prabhupāda’s time, a verified faithful reprint, or a local printing on permanent / acid-free paper from the open texts at `vedabase.cc`).
+2. **Initial verification:** verify it against an already-checked copy, against the nickel medallion, or during project launch by sending photos of the cover, copyright page, and a couple of key pages to confirm the edition.
+3. Place or copy this manual and the colophon (Section 13) inside the volume, sign it with the starting date, and name your successor.
+
+### 3.B If you receive a volume from another guardian
+1. Check the previous colophon, inspect the whole volume (Section 2.2), and record its initial condition.
+2. Cross-check a sample against another copy if another guardian is nearby.
+3. Together with the outgoing guardian, recite aloud the basic mantras and verses (Section 6) with the open book in front of you.
+4. Sign the colophon: name, date, condition.
+5. Name your successor and introduce them to your nearby guardians.
 
 ## 4. If the volume deteriorates
 
@@ -88,10 +95,10 @@ Reconstruct them from other copies. If only one copy exists, copy what can be re
 
 ## 9. If you cannot continue (illness, moving, death, no successor)
 
-1. Hand the volume to your successor with the colophon and registry updated.
-2. If you have no successor, offer it to another guardian in the network before it is too late.
-3. If you have none and the situation is urgent, entrust it to someone committed to caring for it and notify the network.
-4. **Your volume is never sold or thrown away.** If there is no one to pass it to, keep it safely stored and inform the network where it is.
+1. Hand the volume to your successor with the colophon updated.
+2. If you have no successor, offer it to one of your nearby guardians before it is too late.
+3. If you have none and the situation is urgent, entrust it to someone committed to caring for it and notify your local contacts.
+4. **Your volume is never sold or thrown away.** If there is no one to pass it to, keep it safely stored and let nearby guardians know where it is.
 5. Leave written instructions showing where it is and whom to contact. If you pass away without a successor, your family must know whom to notify.
 
 ## 10. Materials (untested procedure: test before relying on it)
@@ -105,7 +112,7 @@ Reconstruct them from other copies. If only one copy exists, copy what can be re
 ## 11. If a disaster occurs (fire, water, theft, loss)
 
 1. Rescue what can be saved; wet paper dries slowly, laid flat and without heat.
-2. Notify the network at once: how many copies survive is what matters.
+2. Notify nearby guardians at once: how many copies survive is what matters.
 3. If fewer than three copies of a book remain, making another (Section 5) becomes the top priority.
 
 ## 12. Network minimums

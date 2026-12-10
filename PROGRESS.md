@@ -1,7 +1,7 @@
 # Guardians
 
-Estado: diseño inicial hecho (conversación del 6-nov-2026); borrador del manual actualizado con preservación oral sencilla y web estática (`index.html`) creada para explicar el proyecto e inscribir guardianes iniciales.
-Siguiente: fijar edición de referencia de la Bhagavad-gītā y hacer una página de prueba cronometrada con los materiales.
+Estado: diseño descentralizado sin registro central listo (10-dic-2026); manual en EN/ES y web en vivo en `https://guardians.vedabase.cc` para que cada guardián consiga su propio ejemplar y lo muestre para verificación.
+Siguiente: hacer la página de prueba cronometrada con papel de algodón + tinta de hollín + pluma de caña, y elegir los 3–5 versos clave del mínimo oral.
 
 ## Punto de reanudación (cierre de sesión, 8-nov-2026)
 - Hecho: diseño conceptual completo y borrador 1 de `MANUAL-DEL-GUARDIAN.md`. No hay
@@ -30,10 +30,17 @@ clave transmitidos de boca a oído y repasados con el libro).
 - Base inalterable a milenios: el medallón de níquel de Vedabase (`medallion.vedabase.cc`),
   grabado físicamente para durar milenios sin poder modificarse; los libros en papel
   permanente y la recitación oral sencilla mantienen ese texto accesible en manos humanas.
-- Manual dentro de cada ejemplar: `MANUAL-DEL-GUARDIAN.md`.
+- **Modelo descentralizado y sin registro central (10-dic-2026):** la red no depende de
+  ningún registro central mundial (punto único de fallo a largo plazo). Cada libro lleva
+  su propio historial dentro (el colofón) y cada guardián conoce a 1–2 pares cercanos.
+- **Entrada inmediata con ejemplar propio:** cada guardián consigue su propio libro de
+  una edición original sin cambios (o impreso localmente en papel permanente) y lo muestra
+  (fotos de portada, página legal y páginas clave) para verificación inicial, sin esperar
+  a envíos centrales.
+- Manual dentro de cada ejemplar: `MANUAL-DEL-GUARDIAN.md` / `GUARDIAN-MANUAL.md`.
 
 ## Pendiente (decisiones)
-1. Edición de referencia de la Gītā (existen la de 1972 y otras posteriores).
+1. Lista corta de ediciones originales aceptadas y páginas «testigo» para verificar sin ayuda.
 2. Núcleo común de libros que todo guardián conserva (candidatos: Gītā, Īśopaniṣad,
    Néctar de la instrucción) y libros adicionales libres.
 3. Calendario de renovación (propuesta: ~100 años).
