@@ -27,6 +27,9 @@ clave transmitidos de boca a oído y repasados con el libro).
   + solo 3–5 versos clave (en sánscrito si se puede, o en la traducción del libro),
   repasados una vez al año con el ejemplar delante y transmitidos de viva voz al sucesor.
   Más versos son siempre opcionales, nunca obligatorios.
+- Base inalterable a milenios: el medallón de níquel de Vedabase (`guardians.vedicvault.org`),
+  grabado físicamente para durar milenios sin poder modificarse; los libros en papel
+  permanente y la recitación oral sencilla mantienen ese texto accesible en manos humanas.
 - Manual dentro de cada ejemplar: `MANUAL-DEL-GUARDIAN.md`.
 
 ## Pendiente (decisiones)

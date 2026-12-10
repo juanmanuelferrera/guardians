@@ -12,7 +12,9 @@ Lo que se preserva es el texto en papel, una base viva en la memoria (mantras y 
 transmitidos oralmente) **y** la red de guardianes que los vigilan entre sí.
 
 **Edición de referencia:** [PENDIENTE: fijar cuál es, p. ej. año y editorial]. Todo
-cotejo se hace contra esa edición.
+cotejo se hace contra esa edición y, cuando haga falta una verificación última e
+inalterable a largo plazo, contra el medallón de níquel de Vedabase (`guardians.vedicvault.org`),
+grabado físicamente para durar milenios sin posibilidad de modificación.
 
 ## 2. Tus obligaciones permanentes
 
@@ -121,7 +123,7 @@ ni completes de memoria.
 
 ## 8. Si el texto de dos ejemplares difiere
 
-1. Compara ambos con la edición de referencia.
+1. Compara ambos con la edición de referencia (o con el medallón de níquel si está disponible con microscopio de 400×).
 2. Si el original se puede consultar, prevalece el original.
 3. Si no, consulta un tercer ejemplar: lo que coincidan dos de tres prevalece, anotando
    la discrepancia.
