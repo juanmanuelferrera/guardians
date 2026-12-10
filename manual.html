@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardian’s Manual — Draft 1</title>
+  <meta name="description" content="The Guardian’s Manual for preserving Śrīla Prabhupāda’s books on permanent paper and through simple oral transmission.">
+  <style>
+    :root {
+      --bg: #faf7f1;
+      --surface: #f2ece1;
+      --card: #fffdf9;
+      --ink: #1e1b18;
+      --muted: #5c534a;
+      --line: #ddd3c3;
+      --accent: #8c3b19;
+      --accent-dark: #6c2b10;
+      --radius: 10px;
+      --max: 760px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      font-size: 18px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: var(--accent-dark); }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(250, 247, 241, 0.94);
+      position: sticky;
+      top: 0;
+      backdrop-filter: blur(6px);
+      z-index: 10;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 13px 0;
+      flex-wrap: wrap;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.9rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+    }
+
+    .btn-sm {
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--ink);
+      padding: 5px 11px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-sm:hover { border-color: var(--ink); }
+
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+      background: var(--card);
+    }
+
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 5px 11px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--card);
+    }
+
+    main {
+      padding: 42px 0 64px;
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+
+    .intro-note {
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin-bottom: 30px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    h2 {
+      font-size: 1.38rem;
+      margin: 34px 0 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    h3 {
+      font-size: 1.06rem;
+      margin: 20px 0 8px;
+      color: var(--accent-dark);
+    }
+
+    p { margin: 0 0 14px; }
+    ol, ul { margin: 0 0 16px; padding-left: 24px; }
+    li { margin-bottom: 7px; }
+
+    pre {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      overflow-x: auto;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    [data-lang] { display: none; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="es"] [data-lang="es"] { display: block; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 24px 0 40px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    @media print {
+      header, footer { display: none; }
+      body { background: #fff; font-size: 12pt; }
+      main { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav sans">
+      <div class="nav-left">
+        <a href="index.html" class="brand" id="back-link">← Guardians</a>
+      </div>
+      <div class="nav-right">
+        <a href="GUARDIAN-MANUAL.md" class="btn-sm" id="md-link">Markdown</a>
+        <button type="button" class="btn-sm" id="print-btn">Print</button>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" id="btn-en" aria-pressed="true">EN</button>
+          <button type="button" id="btn-es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- ENGLISH -->
+    <article data-lang="en">
+      <h1>Guardian’s Manual (Draft 1)</h1>
+      <p class="intro-note">
+        This manual goes inside each volume. It is written so it can be followed without outside help, with or without printing presses, with or without electricity. Items marked <strong>[PENDING]</strong> are not yet decided; figures marked “(proposed)” have not yet been tested.
+      </p>
+
+      <h2>1. What you are</h2>
+      <p>
+        You are one link in a human chain caring for a book of Śrīla Prabhupāda. You are not merely the owner of a volume: you are its custodian, verifier, and transmitter. What is preserved is the text on paper, a small living core in memory (key mantras and verses passed down orally), <strong>and</strong> the network of guardians watching over them together.
+      </p>
+      <p>
+        <strong>Reference edition:</strong> [PENDING: fix which edition, e.g. year and publisher]. All verification is checked against that edition and, whenever an unalterable multi-millennia reference is needed, against the <a href="https://medallion.vedabase.cc" target="_blank" rel="noopener">Vedabase Nickel Medallion</a> (<code>medallion.vedabase.cc</code>), physically engraved to last for millennia without possibility of modification.
+      </p>
+
+      <h2>2. Your permanent duties</h2>
+      <ol>
+        <li><strong>Custody.</strong> Keep the volume dry, ventilated, cool, out of direct light, inside a wooden box, away from insects, rodents, water, and fire.</li>
+        <li><strong>Inspection.</strong> Every 2–3 years (proposed), inspect the entire volume and record its condition in the colophon.</li>
+        <li><strong>Use.</strong> Read it regularly, using a reading copy if available. What is used is preserved.</li>
+        <li><strong>Cross-check.</strong> Periodically (proposed: every 5 years), compare your volume page by page against another guardian’s copy. Record the result in the registry.</li>
+        <li><strong>Successor.</strong> Always have a named person ready to receive your volume, and train them both in caring for the book and in reciting the simple oral baseline of mantras and verses (Section 6).</li>
+        <li><strong>Practice.</strong> Hand-copy at least one page a year using the materials in Section 10 so the skill is never lost, and use that same day to review your short list of mantras and verses aloud while looking at the book.</li>
+        <li><strong>Registry.</strong> Keep the colophon and shared registry up to date (who holds which copy, which edition, when it was last checked).</li>
+      </ol>
+
+      <h2>3. When you receive a volume</h2>
+      <ol>
+        <li>Check it against the registry: is it the copy you were told it is?</li>
+        <li>Inspect the whole volume (Section 2.2) and record its initial condition.</li>
+        <li>Cross-check a sample against another copy.</li>
+        <li>Together with the outgoing guardian, recite aloud the basic mantras and verses (Section 6) with the open book in front of you.</li>
+        <li>Sign the colophon: name, date, condition.</li>
+        <li>Name your successor.</li>
+      </ol>
+
+      <h2>4. If the volume deteriorates</h2>
+      <p>Signs: yellowing, brittle paper, mold, moisture stains, flaking ink, insect holes, loose stitching.</p>
+      <ol>
+        <li><strong>Isolate</strong> the volume if there is mold or insects so it does not spread.</li>
+        <li><strong>Fix the cause</strong> (humidity, airflow, location, box).</li>
+        <li><strong>Stop using it</strong> for regular reading.</li>
+        <li><strong>Make a new volume</strong> (Section 5) from the best source available.</li>
+        <li><strong>Cross-check</strong> the new volume against at least one other copy.</li>
+        <li><strong>Do not destroy the old one</strong> until the new one is verified. Even if damaged, keep it as a backup until it disintegrates on its own.</li>
+        <li><strong>Record</strong> the renewal: date, which copy it was made from, who verified it.</li>
+      </ol>
+      <p>Scheduled renewal: even if a volume looks fine, renew it roughly every ~100 years (proposed). Do not wait for disaster.</p>
+
+      <h2>5. How the next volume is made</h2>
+      <p><strong>Source:</strong> the best-preserved volume you can consult—yours or another guardian’s. Never copy from a doubtful copy if a better one exists.</p>
+
+      <h3>5.A If a printing press and operator are available</h3>
+      <p>Commission a new print run on permanent paper (cotton or acid-free, ISO 9706) with pigment ink, via offset or letterpress—<strong>never laser toner</strong>. Verify the first proof against the source. Sew, bind, record.</p>
+
+      <h3>5.B If no press is available: hand-copying (always possible)</h3>
+      <ol>
+        <li>Prepare materials (Section 10).</li>
+        <li>Rule the pages to the <strong>same size and line count</strong> as the source so they match page for page.</li>
+        <li>Copy one chapter or section at a time.</li>
+        <li>Cross-check: another person reads your copy against the source. Pay special attention to diacritics (ā ī ū ṛ ṣ ś ṇ ṁ ḥ), verse numbers, and proper names.</li>
+        <li>Sew with linen thread; attach wood or cloth boards.</li>
+        <li>Write the colophon and record it.</li>
+      </ol>
+
+      <h3>5.C If a hand press and someone who knows how to use it are available</h3>
+      <p>Movable type or woodblocks, soot ink in vegetable oil, printed on cotton paper. Correct the first proof against the source; the rest will match. Sew, bind, record.</p>
+
+      <h2>6. Simple oral preservation (mantras and a few verses)</h2>
+      <p>
+        There is no need to memorize whole chapters or master Sanskrit meter: a brief, realistic baseline for anyone today (2–3 minutes), built on what is already part of daily practice, is enough. Paper fixes the exact text; the voice keeps it alive and lets it travel with you even if the book is lost.
+      </p>
+
+      <h3>What is memorized (realistic minimum)</h3>
+      <ol>
+        <li><strong>Mantras already chanted daily:</strong> <em>Pañca-tattva mahā-mantra</em>, <em>Hare Kṛṣṇa mahā-mantra</em>, and Śrīla Prabhupāda’s <em>praṇāma</em> (<em>nama oṁ viṣṇu-pādāya…</em>).</li>
+        <li>
+          <strong>3 to 5 key verses</strong> [PENDING: decide which; e.g., <em>BG</em> 2.13, 9.34, and 18.66, or three central verses from the volume guarded].
+          <ul>
+            <li>Those who can, memorize them in Sanskrit and their own language; if Sanskrit is hard at first, start with the book’s faithful translation and add the original gradually.</li>
+          </ul>
+        </li>
+        <li><strong>Optional (never mandatory):</strong> anyone who finds it easy may add more verses (such as <em>Śrī Śikṣāṣṭakam</em>), but nobody is excluded from being a Guardian for not knowing Sanskrit by heart.</li>
+      </ol>
+
+      <h3>How to keep it effortlessly</h3>
+      <ol>
+        <li><strong>When opening the book or in daily practice:</strong> recite these few mantras and verses naturally, without adding separate routines.</li>
+        <li><strong>Check once a year:</strong> on the same day as your practice page (Section 2.6), recite them while looking at the book to correct any word memory has drifted on.</li>
+        <li><strong>Mouth-to-ear when handing over the book:</strong> when passing the volume to your successor, spend a few minutes reciting them together with the book open.</li>
+        <li><strong>If the volume is lost:</strong> if a disaster destroys local books, write down as soon as possible the mantras and verses you remember, marking them <em>“[from memory; to be verified]”</em> until checked against another copy (Section 7).</li>
+      </ol>
+
+      <h2>7. If pages are missing or illegible</h2>
+      <p>Reconstruct them from other copies. If only one copy exists, copy what can be read and mark clearly in the margin what is missing (“[illegible, no other source]”). Do not invent or fill in from memory.</p>
+
+      <h2>8. If the text of two copies differs</h2>
+      <ol>
+        <li>Compare both against the reference edition (or against the nickel medallion if a 400× microscope is available).</li>
+        <li>If the original can be consulted, the original prevails.</li>
+        <li>Otherwise consult a third copy: what two of three agree on prevails, recording the discrepancy.</li>
+        <li>Never “correct” a copy because it sounds better to you. Every correction is logged with date and source.</li>
+      </ol>
+
+      <h2>9. If you cannot continue (illness, moving, death, no successor)</h2>
+      <ol>
+        <li>Hand the volume to your successor with the colophon and registry updated.</li>
+        <li>If you have no successor, offer it to another guardian in the network before it is too late.</li>
+        <li>If you have none and the situation is urgent, entrust it to someone committed to caring for it and notify the network.</li>
+        <li><strong>Your volume is never sold or thrown away.</strong> If there is no one to pass it to, keep it safely stored and inform the network where it is.</li>
+        <li>Leave written instructions showing where it is and whom to contact. If you pass away without a successor, your family must know whom to notify.</li>
+      </ol>
+
+      <h2>10. Materials (untested procedure: test before relying on it)</h2>
+      <ul>
+        <li><strong>Paper:</strong> 100% cotton (or linen), acid-free, neutral pH. If unavailable, make rag paper with a mold and water.</li>
+        <li><strong>Ink:</strong> soot from a vegetable-oil (or ghee) lamp collected on a cool plate, mixed with gum arabic and water to ink consistency. <strong>Do not use iron-gall ink</strong> (it corrodes paper).</li>
+        <li><strong>Pen:</strong> reed or bamboo pen, or metal nib.</li>
+        <li><strong>Thread:</strong> linen. <strong>Boards:</strong> wood or cloth.</li>
+        <li><strong>Storage:</strong> wooden box, dry and ventilated place.</li>
+      </ul>
+
+      <h2>11. If a disaster occurs (fire, water, theft, loss)</h2>
+      <ol>
+        <li>Rescue what can be saved; wet paper dries slowly, laid flat and without heat.</li>
+        <li>Notify the network at once: how many copies survive is what matters.</li>
+        <li>If fewer than three copies of a book remain, making another (Section 5) becomes the top priority.</li>
+      </ol>
+
+      <h2>12. Network minimums</h2>
+      <ul>
+        <li>At least <strong>three copies per book</strong>, in different locations (proposed).</li>
+        <li>No volume lives alone in a guardian’s home without a named successor.</li>
+      </ul>
+
+      <h2>13. Colophon (format)</h2>
+<pre>Copy No.:
+Book:
+Reference edition:
+Copied from (copy No. / guardian):
+Date:
+Scribe / printer:
+Cross-checked against (copy No.) by:
+Inspections (date, condition, signature):
+Basic oral handover completed (date, signature):
+Successive guardians (name, date received):</pre>
+    </article>
+
+    <!-- ESPAÑOL -->
+    <article data-lang="es">
+      <h1>Manual del guardián (borrador 1)</h1>
+      <p class="intro-note">
+        Este manual va dentro de cada ejemplar. Está escrito para que se pueda seguir sin ayuda, con o sin imprentas, con o sin electricidad. Los puntos marcados <strong>[PENDIENTE]</strong> aún no están decididos; las cifras marcadas «propuesta» no están probadas.
+      </p>
+
+      <h2>1. Qué eres</h2>
+      <p>
+        Eres el eslabón de una cadena de personas que cuida un libro de Śrīla Prabhupāda. No eres solo el dueño de un ejemplar: eres custodio, verificador y transmisor. Lo que se preserva es el texto en papel, una base viva en la memoria (mantras y versos clave transmitidos oralmente) <strong>y</strong> la red de guardianes que los vigilan entre sí.
+      </p>
+      <p>
+        <strong>Edición de referencia:</strong> [PENDIENTE: fijar cuál es, p. ej. año y editorial]. Todo cotejo se hace contra esa edición y, cuando haga falta una verificación última e inalterable a largo plazo, contra el <a href="https://medallion.vedabase.cc" target="_blank" rel="noopener">medallón de níquel de Vedabase</a> (<code>medallion.vedabase.cc</code>), grabado físicamente para durar milenios sin posibilidad de modificación.
+      </p>
+
+      <h2>2. Tus obligaciones permanentes</h2>
+      <ol>
+        <li><strong>Custodia.</strong> Guarda el ejemplar seco, ventilado, fresco, sin luz directa, en caja de madera, lejos de insectos, roedores, agua y fuego.</li>
+        <li><strong>Revisión.</strong> Cada 2–3 años (propuesta) míralo entero y anota el estado en el colofón.</li>
+        <li><strong>Uso.</strong> Léelo con regularidad, en un ejemplar de lectura si lo hay. Lo que se usa se conserva.</li>
+        <li><strong>Cotejo.</strong> Cada cierto tiempo (propuesta: cada 5 años) compara tu ejemplar con el de otro guardián, página por página. Anota el resultado en el registro.</li>
+        <li><strong>Sucesor.</strong> Ten siempre nombrado a quien recibirá tu ejemplar, y fórmalo tanto en el cuidado del libro como en la recitación sencilla de los mantras y versos básicos (apartado 6).</li>
+        <li><strong>Práctica.</strong> Copia a mano al menos una página al año con los materiales del apartado 10, para no perder la habilidad, y aprovecha ese día para repasar de viva voz tu lista breve de mantras y versos mirando el libro.</li>
+        <li><strong>Registro.</strong> Mantén al día el colofón y el registro común (quién tiene qué ejemplar, de qué edición, cuándo se revisó).</li>
+      </ol>
+
+      <h2>3. Si recibes un ejemplar</h2>
+      <ol>
+        <li>Compruébalo contra el registro: ¿es el que te dicen?</li>
+        <li>Revísalo entero (apartado 2.2) y anota el estado inicial.</li>
+        <li>Coteja una muestra con otro ejemplar.</li>
+        <li>Repasad juntos de viva voz los mantras y versos básicos (apartado 6) con el libro abierto delante.</li>
+        <li>Firma el colofón: nombre, fecha, estado.</li>
+        <li>Nombra a tu sucesor.</li>
+      </ol>
+
+      <h2>4. Si el ejemplar se deteriora</h2>
+      <p>Señales: amarilleo, papel quebradizo, moho, manchas de humedad, tinta que se desprende, agujeros de insectos, costura suelta.</p>
+      <ol>
+        <li><strong>Aísla</strong> el ejemplar si hay moho o insectos, para que no contagie.</li>
+        <li><strong>Corrige la causa</strong> (humedad, ventilación, lugar, caja).</li>
+        <li><strong>Deja de usarlo</strong> para lectura.</li>
+        <li><strong>Haz un ejemplar nuevo</strong> (apartado 5) desde la mejor fuente disponible.</li>
+        <li><strong>Coteja</strong> el nuevo con al menos otro ejemplar.</li>
+        <li><strong>No destruyas el viejo</strong> hasta que el nuevo esté verificado. Aunque esté dañado, se conserva como respaldo hasta que se desintegre por sí solo.</li>
+        <li><strong>Registra</strong> la renovación: fecha, de qué ejemplar se copió, quién cotejó.</li>
+      </ol>
+      <p>Renovación por calendario: aunque el ejemplar parezca bien, se renueva a los ~100 años (propuesta). No se espera al desastre.</p>
+
+      <h2>5. Cómo se hace el siguiente ejemplar</h2>
+      <p><strong>Fuente:</strong> el ejemplar mejor conservado que puedas consultar, el tuyo o el de otro guardián. Nunca una copia de una copia dudosa si hay otra mejor.</p>
+
+      <h3>5.A Si hay imprenta y quien la maneje</h3>
+      <p>Encarga una nueva tirada en papel permanente (algodón o libre de ácido, ISO 9706) con tinta de pigmento, por offset o letterpress, <strong>no láser</strong>. Verifica la primera prueba contra la fuente. Cose, encuaderna, registra.</p>
+
+      <h3>5.B Si no hay imprenta: copia a mano (siempre posible)</h3>
+      <ol>
+        <li>Prepara materiales (apartado 10).</li>
+        <li>Reglea las páginas con el <strong>mismo tamaño y número de líneas</strong> que la fuente, para que sean idénticas página por página.</li>
+        <li>Copia un capítulo o sección cada vez.</li>
+        <li>Coteja: otra persona lee tu copia contra la fuente. Atención especial a los diacríticos (ā ī ū ṛ ṣ ś ṇ ṁ ḥ), a los números de verso y a los nombres propios.</li>
+        <li>Cose con hilo de lino, pon tapas de madera o tela.</li>
+        <li>Escribe el colofón y registra.</li>
+      </ol>
+
+      <h3>5.C Si hay prensa de mano y quien sepa usarla</h3>
+      <p>Composición de tipos móviles o bloques de madera, tinta de hollín en aceite vegetal, impresión sobre papel de algodón. Corrige la primera prueba contra la fuente; las demás saldrán iguales. Cose, encuaderna, registra.</p>
+
+      <h2>6. Preservación oral sencilla (mantras y pocos versos)</h2>
+      <p>
+        No hace falta memorizar capítulos enteros ni dominar la métrica sánscrita: basta algo breve y realista para cualquier persona de hoy (2–3 minutos), apoyado en lo que ya forma parte de la práctica diaria. El papel fija el texto exacto; la voz lo mantiene vivo y permite que viaje contigo incluso si se pierde el libro.
+      </p>
+
+      <h3>Qué se memoriza (mínimo realista)</h3>
+      <ol>
+        <li><strong>Mantras que ya se cantan:</strong> <em>Pañca-tattva mahā-mantra</em>, <em>Hare Kṛṣṇa mahā-mantra</em> y el <em>praṇāma</em> a Śrīla Prabhupāda (<em>nama oṁ viṣṇu-pādāya…</em>).</li>
+        <li>
+          <strong>De 3 a 5 versos clave</strong> [PENDIENTE: fijar cuáles; p. ej., <em>BG</em> 2.13, 9.34 y 18.66, o tres versos centrales del libro custodiado].
+          <ul>
+            <li>Quien pueda, los memoriza en sánscrito y en su idioma; si el sánscrito cuesta al principio, basta empezar por la traducción fiel del libro e ir sumando el original poco a poco.</li>
+          </ul>
+        </li>
+        <li><strong>Opcional (nunca obligatorio):</strong> quien tenga facilidad puede añadir más versos (como el <em>Śikṣāṣṭakam</em>), pero nadie queda fuera de ser guardián por no saber sánscrito de memoria.</li>
+      </ol>
+
+      <h3>Cómo se mantiene sin complicaciones</h3>
+      <ol>
+        <li><strong>Al abrir el libro o en la práctica diaria:</strong> recita estos pocos mantras y versos con naturalidad, sin añadir rutinas aparte.</li>
+        <li><strong>Comprobación una vez al año:</strong> el mismo día de tu página de práctica (apartado 2.6), recítalos mirando el libro para corregir cualquier palabra que la memoria haya cambiado.</li>
+        <li><strong>De boca a oído al entregar el libro:</strong> cuando pases el ejemplar a tu sucesor, dedicad unos minutos a recitarlos juntos con el libro abierto.</li>
+        <li><strong>Si se pierde el ejemplar:</strong> si un desastre destruye los libros locales, escribe cuanto antes los mantras y versos que recuerdes marcándolos como <em>«[de memoria; por verificar]»</em> hasta cotejarlos con otro ejemplar (apartado 7).</li>
+      </ol>
+
+      <h2>7. Si faltan páginas o hay partes ilegibles</h2>
+      <p>Reconstrúyelas desde otros ejemplares. Si solo existe uno, copia lo que se pueda leer y marca claramente en el margen lo que falta («[ilegible, sin otra fuente]»). No inventes ni completes de memoria.</p>
+
+      <h2>8. Si el texto de dos ejemplares difiere</h2>
+      <ol>
+        <li>Compara ambos con la edición de referencia (o con el medallón de níquel si está disponible con microscopio de 400×).</li>
+        <li>Si el original se puede consultar, prevalece el original.</li>
+        <li>Si no, consulta un tercer ejemplar: lo que coincidan dos de tres prevalece, anotando la discrepancia.</li>
+        <li>Nunca corrijas un ejemplar «porque te parece mejor». Toda corrección se anota con fecha y fuente.</li>
+      </ol>
+
+      <h2>9. Si no puedes seguir (enfermedad, mudanza, muerte, sin sucesor)</h2>
+      <ol>
+        <li>Entrega el ejemplar a tu sucesor con el colofón y el registro actualizado.</li>
+        <li>Si no tienes sucesor, ofrécelo a otro guardián de la red antes de que sea tarde.</li>
+        <li>Si no lo tienes y la situación es urgente, entrégalo a quien se comprometa a cuidarlo, y avisa a la red.</li>
+        <li><strong>Tu ejemplar nunca se vende ni se tira.</strong> Si no hay a quién dárselo, se mantiene guardado y se informa a la red de dónde está.</li>
+        <li>Deja por escrito dónde está y a quién avisar. Si falleces sin sucesor, tu familia debe saber a quién avisar.</li>
+      </ol>
+
+      <h2>10. Materiales (procedimiento sin probar: hacer pruebas antes de fiarse)</h2>
+      <ul>
+        <li><strong>Papel:</strong> algodón al 100 % (o lino), sin ácido, pH neutro. Si no hay, fabricar papel de trapo con molde y agua.</li>
+        <li><strong>Tinta:</strong> hollín de lámpara de aceite vegetal (o ghee), recogido en un plato frío, mezclado con goma arábiga y agua hasta consistencia de tinta. <strong>No usar tinta ferrogálica</strong> (corroe el papel).</li>
+        <li><strong>Pluma:</strong> caña o bambú, o plumilla metálica.</li>
+        <li><strong>Hilo:</strong> lino. <strong>Tapas:</strong> madera o tela.</li>
+        <li><strong>Guardado:</strong> caja de madera, lugar seco y ventilado.</li>
+      </ul>
+
+      <h2>11. Si ocurre un desastre (fuego, agua, robo, pérdida)</h2>
+      <ol>
+        <li>Salva lo que se pueda; el papel mojado se seca despacio, extendido y sin calor.</li>
+        <li>Avisa a la red enseguida: cuántas copias quedan es lo que importa.</li>
+        <li>Si el libro queda con menos de tres ejemplares, la prioridad es hacer otro (apartado 5).</li>
+      </ol>
+
+      <h2>12. Mínimos de la red</h2>
+      <ul>
+        <li>Al menos <strong>tres ejemplares por libro</strong>, en lugares distintos (propuesta).</li>
+        <li>Ningún ejemplar vive solo en la casa de un guardián sin sucesor nombrado.</li>
+      </ul>
+
+      <h2>13. Colofón (formato)</h2>
+<pre>Ejemplar n.º:
+Libro:
+Edición de referencia:
+Copiado de (ejemplar n.º / guardián):
+Fecha:
+Copista / impresor:
+Cotejado con (ejemplar n.º) por:
+Revisiones (fecha, estado, firma):
+Entrega oral básica hecha (fecha, firma):
+Guardianes sucesivos (nombre, fecha de recepción):</pre>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row sans">
+      <span id="footer-note">Guardians · Physical &amp; Oral Preservation</span>
+      <a href="index.html#enrol" id="enrol-link">Enrol as a Guardian →</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btnEn = document.getElementById("btn-en");
+      const btnEs = document.getElementById("btn-es");
+      const backLink = document.getElementById("back-link");
+      const mdLink = document.getElementById("md-link");
+      const printBtn = document.getElementById("print-btn");
+      const footerNote = document.getElementById("footer-note");
+      const enrolLink = document.getElementById("enrol-link");
+
+      function setLang(lang) {
+        const isEs = lang === "es";
+        document.documentElement.lang = isEs ? "es" : "en";
+        document.title = isEs ? "Manual del guardián — Borrador 1" : "Guardian’s Manual — Draft 1";
+        btnEn.setAttribute("aria-pressed", String(!isEs));
+        btnEs.setAttribute("aria-pressed", String(isEs));
+        backLink.textContent = isEs ? "← Guardianes" : "← Guardians";
+        backLink.href = isEs ? "index.html?lang=es" : "index.html";
+        mdLink.href = isEs ? "MANUAL-DEL-GUARDIAN.md" : "GUARDIAN-MANUAL.md";
+        printBtn.textContent = isEs ? "Imprimir" : "Print";
+        footerNote.textContent = isEs ? "Guardianes · Preservación física y oral" : "Guardians · Physical & Oral Preservation";
+        enrolLink.textContent = isEs ? "Inscribirse como guardián →" : "Enrol as a Guardian →";
+        enrolLink.href = isEs ? "index.html?lang=es#enrol" : "index.html#enrol";
+      }
+
+      btnEn.addEventListener("click", function () { setLang("en"); });
+      btnEs.addEventListener("click", function () { setLang("es"); });
+      printBtn.addEventListener("click", function () { window.print(); });
+
+      if (window.location.search.indexOf("lang=es") !== -1) {
+        setLang("es");
+      }
+    })();
+  </script>
+</body>
+</html>

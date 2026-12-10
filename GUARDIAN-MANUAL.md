@@ -1,0 +1,129 @@
+# Guardian’s Manual (Draft 1)
+
+This manual goes inside each volume. It is written so it can be followed without outside help, with or without printing presses, with or without electricity. Items marked **[PENDING]** are not yet decided; figures marked “(proposed)” have not yet been tested.
+
+## 1. What you are
+
+You are one link in a human chain caring for a book of Śrīla Prabhupāda. You are not merely the owner of a volume: you are its custodian, verifier, and transmitter. What is preserved is the text on paper, a small living core in memory (key mantras and verses passed down orally), **and** the network of guardians watching over them together.
+
+**Reference edition:** [PENDING: fix which edition, e.g. year and publisher]. All verification is checked against that edition and, whenever an unalterable multi-millennia reference is needed, against the Vedabase Nickel Medallion (`medallion.vedabase.cc`), physically engraved to last for millennia without possibility of modification.
+
+## 2. Your permanent duties
+
+1. **Custody.** Keep the volume dry, ventilated, cool, out of direct light, inside a wooden box, away from insects, rodents, water, and fire.
+2. **Inspection.** Every 2–3 years (proposed), inspect the entire volume and record its condition in the colophon.
+3. **Use.** Read it regularly, using a reading copy if available. What is used is preserved.
+4. **Cross-check.** Periodically (proposed: every 5 years), compare your volume page by page against another guardian’s copy. Record the result in the registry.
+5. **Successor.** Always have a named person ready to receive your volume, and train them both in caring for the book and in reciting the simple oral baseline of mantras and verses (Section 6).
+6. **Practice.** Hand-copy at least one page a year using the materials in Section 10 so the skill is never lost, and use that same day to review your short list of mantras and verses aloud while looking at the book.
+7. **Registry.** Keep the colophon and shared registry up to date (who holds which copy, which edition, when it was last checked).
+
+## 3. When you receive a volume
+
+1. Check it against the registry: is it the copy you were told it is?
+2. Inspect the whole volume (Section 2.2) and record its initial condition.
+3. Cross-check a sample against another copy.
+4. Together with the outgoing guardian, recite aloud the basic mantras and verses (Section 6) with the open book in front of you.
+5. Sign the colophon: name, date, condition.
+6. Name your successor.
+
+## 4. If the volume deteriorates
+
+Signs: yellowing, brittle paper, mold, moisture stains, flaking ink, insect holes, loose stitching.
+
+1. **Isolate** the volume if there is mold or insects so it does not spread.
+2. **Fix the cause** (humidity, airflow, location, box).
+3. **Stop using it** for regular reading.
+4. **Make a new volume** (Section 5) from the best source available.
+5. **Cross-check** the new volume against at least one other copy.
+6. **Do not destroy the old one** until the new one is verified. Even if damaged, keep it as a backup until it disintegrates on its own.
+7. **Record** the renewal: date, which copy it was made from, who verified it.
+
+Scheduled renewal: even if a volume looks fine, renew it roughly every ~100 years (proposed). Do not wait for disaster.
+
+## 5. How the next volume is made
+
+**Source:** the best-preserved volume you can consult—yours or another guardian’s. Never copy from a doubtful copy if a better one exists.
+
+### 5.A If a printing press and operator are available
+Commission a new print run on permanent paper (cotton or acid-free, ISO 9706) with pigment ink, via offset or letterpress—**never laser toner**. Verify the first proof against the source. Sew, bind, record.
+
+### 5.B If no press is available: hand-copying (always possible)
+1. Prepare materials (Section 10).
+2. Rule the pages to the **same size and line count** as the source so they match page for page.
+3. Copy one chapter or section at a time.
+4. Cross-check: another person reads your copy against the source. Pay special attention to diacritics (ā ī ū ṛ ṣ ś ṇ ṁ ḥ), verse numbers, and proper names.
+5. Sew with linen thread; attach wood or cloth boards.
+6. Write the colophon and record it.
+
+### 5.C If a hand press and someone who knows how to use it are available
+Movable type or woodblocks, soot ink in vegetable oil, printed on cotton paper. Correct the first proof against the source; the rest will match. Sew, bind, record.
+
+## 6. Simple oral preservation (mantras and a few verses)
+
+There is no need to memorize whole chapters or master Sanskrit meter: a brief, realistic baseline for anyone today (2–3 minutes), built on what is already part of daily practice, is enough. Paper fixes the exact text; the voice keeps it alive and lets it travel with you even if the book is lost.
+
+### What is memorized (realistic minimum)
+1. **Mantras already chanted daily:** *Pañca-tattva mahā-mantra*, *Hare Kṛṣṇa mahā-mantra*, and Śrīla Prabhupāda’s *praṇāma* (*nama oṁ viṣṇu-pādāya…*).
+2. **3 to 5 key verses** [PENDING: decide which; e.g., *BG* 2.13, 9.34, and 18.66, or three central verses from the volume guarded].
+   - Those who can, memorize them in Sanskrit and their own language; if Sanskrit is hard at first, start with the book’s faithful translation and add the original gradually.
+3. **Optional (never mandatory):** anyone who finds it easy may add more verses (such as *Śrī Śikṣāṣṭakam*), but nobody is excluded from being a Guardian for not knowing Sanskrit by heart.
+
+### How to keep it effortlessly
+1. **When opening the book or in daily practice:** recite these few mantras and verses naturally, without adding separate routines.
+2. **Check once a year:** on the same day as your practice page (Section 2.6), recite them while looking at the book to correct any word memory has drifted on.
+3. **Mouth-to-ear when handing over the book:** when passing the volume to your successor, spend a few minutes reciting them together with the book open.
+4. **If the volume is lost:** if a disaster destroys local books, write down as soon as possible the mantras and verses you remember, marking them *“[from memory; to be verified]”* until checked against another copy (Section 7).
+
+## 7. If pages are missing or illegible
+
+Reconstruct them from other copies. If only one copy exists, copy what can be read and mark clearly in the margin what is missing (“[illegible, no other source]”). Do not invent or fill in from memory.
+
+## 8. If the text of two copies differs
+
+1. Compare both against the reference edition (or against the nickel medallion if a 400× microscope is available).
+2. If the original can be consulted, the original prevails.
+3. Otherwise consult a third copy: what two of three agree on prevails, recording the discrepancy.
+4. Never “correct” a copy because it sounds better to you. Every correction is logged with date and source.
+
+## 9. If you cannot continue (illness, moving, death, no successor)
+
+1. Hand the volume to your successor with the colophon and registry updated.
+2. If you have no successor, offer it to another guardian in the network before it is too late.
+3. If you have none and the situation is urgent, entrust it to someone committed to caring for it and notify the network.
+4. **Your volume is never sold or thrown away.** If there is no one to pass it to, keep it safely stored and inform the network where it is.
+5. Leave written instructions showing where it is and whom to contact. If you pass away without a successor, your family must know whom to notify.
+
+## 10. Materials (untested procedure: test before relying on it)
+
+- **Paper:** 100% cotton (or linen), acid-free, neutral pH. If unavailable, make rag paper with a mold and water.
+- **Ink:** soot from a vegetable-oil (or ghee) lamp collected on a cool plate, mixed with gum arabic and water to ink consistency. **Do not use iron-gall ink** (it corrodes paper).
+- **Pen:** reed or bamboo pen, or metal nib.
+- **Thread:** linen. **Boards:** wood or cloth.
+- **Storage:** wooden box, dry and ventilated place.
+
+## 11. If a disaster occurs (fire, water, theft, loss)
+
+1. Rescue what can be saved; wet paper dries slowly, laid flat and without heat.
+2. Notify the network at once: how many copies survive is what matters.
+3. If fewer than three copies of a book remain, making another (Section 5) becomes the top priority.
+
+## 12. Network minimums
+
+- At least **three copies per book**, in different locations (proposed).
+- No volume lives alone in a guardian’s home without a named successor.
+
+## 13. Colophon (format)
+
+```
+Copy No.:
+Book:
+Reference edition:
+Copied from (copy No. / guardian):
+Date:
+Scribe / printer:
+Cross-checked against (copy No.) by:
+Inspections (date, condition, signature):
+Basic oral handover completed (date, signature):
+Successive guardians (name, date received):
+```

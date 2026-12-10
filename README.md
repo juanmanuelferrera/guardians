@@ -16,7 +16,9 @@ A simple, non-digital chain of human custodians preserving Śrīla Prabhupāda�
 | File | Description |
 |---|---|
 | `index.html` | Self-contained bilingual (EN/ES) overview and Guardian enrollment card (no build step, no backend). |
-| `MANUAL-DEL-GUARDIAN.md` | Draft 1 of the Guardian’s Manual (custody, periodic checks, 1-page/year hand-copy practice, oral core, succession, materials, disaster recovery, colophon). |
+| `manual.html` | Bilingual (EN/ES) web edition of the Guardian’s Manual (printable). |
+| `GUARDIAN-MANUAL.md` | Draft 1 of the Guardian’s Manual (English). |
+| `MANUAL-DEL-GUARDIAN.md` | Draft 1 of the Guardian’s Manual (Spanish). |
 | `PROGRESS.md` | Current pilot status, open decisions, and next steps. |
 
 ## Usage & deployment

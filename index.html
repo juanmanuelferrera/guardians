@@ -427,7 +427,7 @@
       </p>
       <div class="hero-actions sans">
         <a href="#enrol" class="btn btn-primary" data-i18n="heroCta">Enrol as a Guardian</a>
-        <a href="MANUAL-DEL-GUARDIAN.md" class="btn btn-secondary" data-i18n="heroManual">Read the Manual (ES)</a>
+        <a href="manual.html" id="hero-manual-link" class="btn btn-secondary" data-i18n="heroManual">Read the Manual</a>
       </div>
     </section>
 
@@ -601,7 +601,7 @@
       <span>
         <a href="https://github.com/juanmanuelferrera/guardians" target="_blank" rel="noopener">GitHub</a>
         ·
-        <a href="MANUAL-DEL-GUARDIAN.md" data-i18n="footerManual">Manual</a>
+        <a href="manual.html" id="footer-manual-link" data-i18n="footerManual">Manual</a>
         ·
         <a href="PROGRESS.md" data-i18n="footerProgress">Progress</a>
       </span>
@@ -623,7 +623,7 @@
           heroTitle: "Preserving Śrīla Prabhupāda’s books on paper, from hand to hand across generations.",
           heroLead: "Hard drives fail, file formats vanish, and online editions can be silently altered. A book on permanent paper—watched over by a living chain of ordinary custodians—needs no electricity, no passwords, and no servers to survive centuries.",
           heroCta: "Enrol as a Guardian",
-          heroManual: "Read the Manual (ES)",
+          heroManual: "Read the Manual",
           whyTitle: "Why a chain of paper books—and the medallion anchor?",
           whyP1: "At the base sits the <a href=\"https://medallion.vedabase.cc\" target=\"_blank\" rel=\"noopener\">Vedabase Nickel Medallion</a>: Śrīla Prabhupāda’s 22 original books physically etched character-by-character into a 2.8 cm solid nickel disc. It cannot be edited or rewritten, and it lasts for millennia (<a href=\"https://vedabase.cc/media/medallion/zoom/vedabase-medallion.html\" target=\"_blank\" rel=\"noopener\">explore the disc</a>).",
           whyP2: "Yet a metal disc requires a 400× microscope to read. To keep the books immediately readable by human eyes in everyday life—just as ancient works like Cicero survived through living custodians—we pair that immutable metallic anchor with permanent paper books passed from guardian to successor, plus a simple 2–3 minute oral core.",
@@ -750,11 +750,17 @@
       const form = document.getElementById("enroll-form");
       const btnCopy = document.getElementById("btn-copy");
 
+      const heroManualLink = document.getElementById("hero-manual-link");
+      const footerManualLink = document.getElementById("footer-manual-link");
+
       function setLang(next) {
         lang = next === "es" ? "es" : "en";
         document.documentElement.lang = lang;
         btnEn.setAttribute("aria-pressed", String(lang === "en"));
         btnEs.setAttribute("aria-pressed", String(lang === "es"));
+        const manualHref = lang === "es" ? "manual.html?lang=es" : "manual.html";
+        heroManualLink.href = manualHref;
+        footerManualLink.href = manualHref;
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
           const key = el.getAttribute("data-i18n");
           if (dict[lang][key]) el.textContent = dict[lang][key];
