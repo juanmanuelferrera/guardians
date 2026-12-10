@@ -13,7 +13,7 @@ transmitidos oralmente) **y** la red de guardianes que los vigilan entre sí.
 
 **Edición de referencia:** [PENDIENTE: fijar cuál es, p. ej. año y editorial]. Todo
 cotejo se hace contra esa edición y, cuando haga falta una verificación última e
-inalterable a largo plazo, contra el medallón de níquel de Vedabase (`guardians.vedicvault.org`),
+inalterable a largo plazo, contra el medallón de níquel de Vedabase (`medallion.vedabase.cc`),
 grabado físicamente para durar milenios sin posibilidad de modificación.
 
 ## 2. Tus obligaciones permanentes

@@ -1,8 +1,8 @@
 # Guardians — Paper & Oral Preservation of Śrīla Prabhupāda’s Books
 
-A simple, non-digital chain of human custodians preserving Śrīla Prabhupāda’s original books on permanent paper across generations, anchored by the immutable [Vedabase Nickel Medallion](https://guardians.vedicvault.org) and paired with a realistic 2–3 minute oral core.
+A simple, non-digital chain of human custodians preserving Śrīla Prabhupāda’s original books on permanent paper across generations, anchored by the immutable [Vedabase Nickel Medallion](https://medallion.vedabase.cc) and paired with a realistic 2–3 minute oral core.
 
-- **Website:** https://paper-guardians.pages.dev
+- **Website:** https://guardians.vedabase.cc
 - **Repository:** https://github.com/juanmanuelferrera/guardians
 
 ## Why three layers
