@@ -9,7 +9,7 @@ Guarda esta hoja dentro de tu libro. No hay registro central ni dirección centr
    - **Si te invitó otro guardián:** esa persona revisa tu libro contigo, recitáis juntos unos versos y firma su nombre abajo; no hace falta enviar correos. *(Si heredas su propio libro, solo añade tu nombre en la hoja que ya trae dentro.)*
    - **Si eres el primero en tu zona:** envía 2–3 fotos de la portada, página legal y una página interior a `jaganat@mail.com` solo para arrancar, y en cuanto puedas invita a alguien cercano.
 3. **Guárdalo bien y ábrelo una vez al año.** Mantenlo en un lugar seco y sin sol directo, y trátalo con cuidado. Una vez al año revisa sus páginas y recita tus mantras diarios más 3–5 versos favoritos con el libro abierto.
-4. **Pásalo — y da la bienvenida a otros.** Elige quién recibirá tu libro cuando faltes y avisa a tu familia. **Nunca lo vendas ni lo tires.** Una vez verificado, tú mismo puedes hacer guardián a otro: comprueba que su libro sea fiel, recitad juntos unos versos, firmad su hoja y seguid en contacto.
+4. **Pásalo — y da la bienvenida a otros.** Elige quién recibirá tu libro cuando faltes y avisa a tu familia. **Nunca lo vendas ni lo tires.** Una vez comprobado tu ejemplar, tú mismo puedes hacer guardián a otro: revisa que su libro sea fiel, recitad juntos unos versos, firmad su hoja y seguid en contacto.
 
 ---
 
@@ -21,6 +21,6 @@ Guarda esta hoja dentro de tu libro. No hay registro central ni dirección centr
 ```text
 Libro y edición:
 Guardián:
-Verificado por / fecha:
+Libro comprobado por / fecha:
 Próximo guardián (sucesor):
 ```

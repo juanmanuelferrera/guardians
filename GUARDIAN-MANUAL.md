@@ -9,7 +9,7 @@ Keep this one-page sheet inside your book. There is no central registry and no c
    - **If another Guardian invited you:** they check your book in person, recite a few verses with you, and sign their name below—no email needed. *(If you are inheriting their book, simply write your name on the sheet already inside.)*
    - **If you are the first in your area:** email 2–3 photos of the cover, copyright page, and an inside page to `jaganat@mail.com` just to get started, then invite someone near you when you can.
 3. **Keep it safe and open it once a year.** Store the book in a dry place out of direct sun, and handle it gently. Once a year, check its pages and recite your daily mantras plus 3–5 favorite verses with the book open.
-4. **Pass it on — and welcome others.** Choose who receives your book after you and let your family know. **Never sell or throw the book away.** Once verified, you can make anyone else a Guardian too: check their copy is an unedited edition, recite a few verses together, sign their sheet, and stay in touch.
+4. **Pass it on — and welcome others.** Choose who receives your book after you and let your family know. **Never sell or throw the book away.** Once your book has been checked, you can check another person’s copy too: confirm their edition is unedited, recite a few verses together, sign their sheet, and stay in touch.
 
 ---
 
@@ -21,6 +21,6 @@ Keep this one-page sheet inside your book. There is no central registry and no c
 ```text
 Book & edition:
 Guardian:
-Verified by / date:
+Book checked by / date:
 Next guardian (successor):
 ```
