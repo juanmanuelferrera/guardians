@@ -3,23 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guardians — Paper Preservation of Śrīla Prabhupāda’s Books</title>
+  <title>Guardians — Physical &amp; Oral Preservation of Śrīla Prabhupāda’s Books</title>
   <meta name="description" content="A living chain of custodians preserving Śrīla Prabhupāda’s original books on permanent paper, anchored by the nickel medallion and a simple oral core.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #f5f1e8;
-      --bg-alt: #ece6d9;
-      --surface: #fbf9f4;
-      --ink: #161412;
-      --ink-soft: #575047;
-      --ink-faint: #847a6d;
-      --rule: #d4cbb9;
-      --rule-strong: #b6aa95;
-      --accent: #8f2d14;
-      --accent-dark: #6c200d;
+      --espresso: #14110e;
+      --espresso-2: #1e1915;
+      --paper: #f5f1e8;
+      --paper-warm: #ebe4d5;
+      --surface: #fcfaf5;
+      --ink: #171411;
+      --ink-soft: #544d44;
+      --ink-faint: #807668;
+      --ivory: #f3ede0;
+      --ivory-soft: #bfb5a4;
+      --brass: #c49a5b;
+      --rubric: #8f2d14;
+      --rubric-dark: #6f210d;
+      --rule-light: #d7cebd;
+      --rule-dark: rgba(243, 237, 224, 0.14);
       --ok: #205737;
       --serif: "Newsreader", Georgia, "Times New Roman", serif;
       --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -30,7 +35,7 @@
 
     body {
       margin: 0;
-      background: var(--bg);
+      background: var(--paper);
       color: var(--ink);
       font-family: var(--sans);
       font-size: 16px;
@@ -38,23 +43,26 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
     a {
-      color: var(--accent);
+      color: var(--rubric);
       text-decoration: underline;
       text-underline-offset: 3px;
       text-decoration-thickness: 1px;
     }
     a:hover { color: var(--ink); }
 
-    .container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 28px;
-    }
-
-    /* Header */
-    header {
-      border-bottom: 1px solid var(--rule);
+    /* ── DARK HERO ZONE ── */
+    .hero-zone {
+      background:
+        radial-gradient(ellipse 70% 60% at 75% 35%, rgba(196, 154, 91, 0.12) 0%, transparent 65%),
+        linear-gradient(180deg, #120f0c 0%, var(--espresso) 100%);
+      color: var(--ivory);
     }
 
     .topbar {
@@ -62,15 +70,16 @@
       align-items: center;
       justify-content: space-between;
       gap: 20px;
-      padding: 20px 0;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--rule-dark);
     }
 
     .wordmark {
       font-family: var(--serif);
-      font-size: 1.15rem;
+      font-size: 1.25rem;
       font-weight: 500;
-      letter-spacing: -0.01em;
-      color: var(--ink);
+      letter-spacing: 0.01em;
+      color: var(--ivory);
       text-decoration: none;
     }
 
@@ -83,20 +92,21 @@
 
     .nav-links {
       display: flex;
-      gap: 22px;
+      gap: 24px;
     }
 
     .nav-links a {
-      color: var(--ink-soft);
+      color: var(--ivory-soft);
       text-decoration: none;
+      transition: color 0.15s ease;
     }
-    .nav-links a:hover { color: var(--ink); }
+    .nav-links a:hover { color: var(--ivory); }
 
     .lang-switch {
       display: flex;
       gap: 10px;
-      padding-left: 18px;
-      border-left: 1px solid var(--rule);
+      padding-left: 20px;
+      border-left: 1px solid var(--rule-dark);
     }
 
     .lang-switch button {
@@ -106,50 +116,50 @@
       font: inherit;
       font-size: 0.82rem;
       font-weight: 500;
-      letter-spacing: 0.04em;
-      color: var(--ink-faint);
+      letter-spacing: 0.05em;
+      color: #8f8577;
       cursor: pointer;
     }
 
     .lang-switch button[aria-pressed="true"] {
-      color: var(--ink);
-      border-bottom: 1.5px solid var(--accent);
+      color: var(--ivory);
+      border-bottom: 1.5px solid var(--brass);
     }
 
-    /* Hero */
     .hero {
-      padding: 68px 0 64px;
-      border-bottom: 1px solid var(--rule);
+      padding: 64px 0 80px;
       display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
       gap: 56px;
-      align-items: end;
+      align-items: center;
     }
 
     .kicker {
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 600;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--accent);
+      color: var(--brass);
       margin-bottom: 18px;
     }
 
     h1 {
       font-family: var(--serif);
       font-weight: 400;
-      font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+      font-size: clamp(2.35rem, 4.4vw, 3.55rem);
       line-height: 1.08;
       letter-spacing: -0.02em;
       margin: 0 0 22px;
+      color: #faf6ee;
       text-wrap: balance;
     }
 
     .hero-copy {
-      font-size: 1.06rem;
-      color: var(--ink-soft);
-      max-width: 54ch;
-      margin: 0 0 30px;
+      font-size: 1.05rem;
+      color: var(--ivory-soft);
+      max-width: 50ch;
+      margin: 0 0 32px;
+      line-height: 1.7;
     }
 
     .hero-actions {
@@ -163,286 +173,372 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 22px;
+      padding: 13px 24px;
       font-size: 0.9rem;
       font-weight: 500;
       text-decoration: none;
       cursor: pointer;
-      border: 1px solid var(--ink);
+      border: 1px solid transparent;
       transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
-    .btn-solid {
-      background: var(--ink);
-      color: var(--bg);
+    .btn-brass {
+      background: var(--brass);
+      color: #14110e;
+      font-weight: 600;
     }
-    .btn-solid:hover {
-      background: var(--accent);
-      border-color: var(--accent);
+    .btn-brass:hover {
+      background: #d8af71;
+      color: #14110e;
+    }
+
+    .btn-dark-outline {
+      background: transparent;
+      color: var(--ivory);
+      border-color: rgba(243, 237, 224, 0.3);
+    }
+    .btn-dark-outline:hover {
+      border-color: var(--ivory);
       color: #fff;
     }
 
-    .btn-outline {
-      background: transparent;
-      color: var(--ink);
-      border-color: var(--rule-strong);
-    }
-    .btn-outline:hover {
-      border-color: var(--ink);
-      color: var(--ink);
+    .hero-frame {
+      margin: 0;
     }
 
-    /* Specimen ledger on right of hero */
-    .specimen {
-      background: var(--surface);
-      border: 1px solid var(--rule-strong);
-      padding: 26px 26px 22px;
+    .hero-img-wrap {
+      position: relative;
+      border: 1px solid rgba(196, 154, 91, 0.28);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
+      overflow: hidden;
+      background: #0d0b09;
     }
 
-    .specimen-head {
+    .hero-img-wrap img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .hero-caption {
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--rule);
-      margin-bottom: 16px;
-      font-size: 0.75rem;
+      gap: 16px;
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: #9e9383;
+    }
+
+    /* ── PLATES / THREE LAYERS ── */
+    .plates-section {
+      padding: 84px 0 88px;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr);
+      gap: 48px;
+      align-items: end;
+      margin-bottom: 48px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .section-num {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--rubric);
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      margin: 0;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 1.02rem;
+      max-width: 52ch;
+    }
+
+    .plates-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .plate {
+      background: var(--surface);
+      border: 1px solid var(--rule-light);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plate-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: #14110e;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .plate-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .plate-specimen {
+      aspect-ratio: 4 / 3;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(196, 154, 91, 0.14), transparent 60%),
+        var(--espresso);
+      color: var(--ivory);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .plate-specimen-top {
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brass);
+    }
+
+    .plate-specimen-verse {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.25rem;
+      line-height: 1.45;
+      color: #faf6ee;
+      margin: 12px 0;
+    }
+
+    .plate-specimen-sub {
+      font-size: 0.8rem;
+      color: var(--ivory-soft);
+      border-top: 1px solid var(--rule-dark);
+      padding-top: 10px;
+    }
+
+    .plate-body {
+      padding: 24px 24px 26px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .plate-kicker {
+      font-size: 0.74rem;
+      font-weight: 600;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--ink-faint);
+      margin-bottom: 8px;
     }
 
-    .specimen-row {
-      display: grid;
-      grid-template-columns: 36px 1fr;
-      gap: 12px;
-      padding: 12px 0;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .specimen-row:last-of-type {
-      border-bottom: 0;
-      padding-bottom: 4px;
-    }
-
-    .specimen-idx {
+    .plate-body h3 {
       font-family: var(--serif);
-      font-style: italic;
-      color: var(--accent);
-      font-size: 1.05rem;
+      font-weight: 500;
+      font-size: 1.38rem;
+      line-height: 1.22;
+      margin: 0 0 10px;
     }
 
-    .specimen-title {
-      font-weight: 600;
-      font-size: 0.92rem;
-      color: var(--ink);
-      margin-bottom: 2px;
-    }
-
-    .specimen-meta {
-      font-size: 0.84rem;
+    .plate-body p {
+      margin: 0 0 16px;
       color: var(--ink-soft);
-      line-height: 1.45;
+      font-size: 0.94rem;
+      line-height: 1.6;
     }
 
-    /* Editorial two-column bands */
-    .band {
-      padding: 68px 0;
-      border-bottom: 1px solid var(--rule);
+    .plate-meta {
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid var(--rule-light);
+      font-size: 0.84rem;
+      color: var(--ink);
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    /* ── DUTIES SECTION ── */
+    .duties-section {
+      padding: 84px 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .duties-layout {
       display: grid;
-      grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr);
-      gap: 48px;
+      grid-template-columns: minmax(0, 0.38fr) minmax(0, 0.62fr);
+      gap: 60px;
       align-items: start;
     }
 
-    .band-aside {
+    .duties-aside {
       position: sticky;
       top: 28px;
     }
 
-    .band-num {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-
-    .band h2 {
+    .duties-aside h2 {
       font-family: var(--serif);
       font-weight: 400;
-      font-size: clamp(1.65rem, 2.8vw, 2.2rem);
-      line-height: 1.15;
-      letter-spacing: -0.015em;
+      font-size: clamp(1.85rem, 3vw, 2.4rem);
+      line-height: 1.14;
       margin: 0 0 14px;
     }
 
-    .band-aside p {
-      font-size: 0.92rem;
+    .duties-aside p {
+      margin: 0 0 24px;
       color: var(--ink-soft);
-      margin: 0;
-      max-width: 30ch;
+      font-size: 0.96rem;
     }
 
-    .band-body > p {
-      margin: 0 0 18px;
-      font-size: 1.02rem;
-      color: var(--ink);
-      max-width: 60ch;
+    .disc-mini {
+      border: 1px solid var(--rule-light);
+      background: var(--paper);
+      padding: 16px;
     }
 
-    /* Architecture rows */
-    .layers-table {
-      margin-top: 28px;
-      border-top: 1px solid var(--rule-strong);
+    .disc-mini img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      margin-bottom: 12px;
+      border: 1px solid var(--rule-light);
     }
 
-    .layer-item {
-      padding: 22px 0;
-      border-bottom: 1px solid var(--rule);
-      display: grid;
-      grid-template-columns: 160px 1fr;
-      gap: 24px;
-      align-items: baseline;
-    }
-
-    .layer-tag {
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--ink-faint);
-    }
-
-    .layer-item h3 {
-      font-family: var(--serif);
-      font-weight: 500;
-      font-size: 1.28rem;
-      margin: 0 0 6px;
-    }
-
-    .layer-item p {
-      margin: 0;
+    .disc-mini-cap {
+      font-size: 0.82rem;
       color: var(--ink-soft);
-      font-size: 0.95rem;
+      line-height: 1.5;
     }
 
-    /* Duties list */
     .duty-list {
-      border-top: 1px solid var(--rule-strong);
+      border-top: 1px solid var(--ink);
     }
 
     .duty-row {
       display: grid;
-      grid-template-columns: 44px 1fr;
-      gap: 16px;
-      padding: 20px 0;
-      border-bottom: 1px solid var(--rule);
+      grid-template-columns: 52px 1fr;
+      gap: 18px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--rule-light);
       align-items: baseline;
     }
 
     .duty-num {
       font-family: var(--serif);
-      font-style: italic;
-      font-size: 1.15rem;
-      color: var(--accent);
+      font-size: 1.5rem;
+      color: var(--rubric);
+      line-height: 1;
     }
 
     .duty-row h3 {
-      font-size: 1rem;
-      font-weight: 600;
-      margin: 0 0 4px;
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 1.25rem;
+      margin: 0 0 6px;
     }
 
     .duty-row p {
       margin: 0;
-      font-size: 0.95rem;
       color: var(--ink-soft);
+      font-size: 0.96rem;
     }
 
-    .callout {
-      margin-top: 24px;
-      padding: 18px 20px;
-      background: var(--bg-alt);
-      border-left: 3px solid var(--accent);
-      font-size: 0.94rem;
-      color: var(--ink);
-    }
-
-    /* Oral block */
-    .oral-split {
+    .oral-callout {
+      margin-top: 28px;
+      padding: 24px 26px;
+      background: var(--paper-warm);
+      border-left: 3px solid var(--rubric);
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-top: 24px;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: center;
     }
 
-    .oral-col {
-      background: var(--surface);
-      border: 1px solid var(--rule);
-      padding: 22px;
-    }
-
-    .oral-col h3 {
+    .oral-callout h3 {
       font-family: var(--serif);
       font-weight: 500;
-      font-size: 1.18rem;
-      margin: 0 0 8px;
+      font-size: 1.2rem;
+      margin: 0 0 6px;
     }
 
-    .oral-col p {
+    .oral-callout p {
       margin: 0;
       font-size: 0.93rem;
       color: var(--ink-soft);
     }
 
-    /* Enrol dark-ink contrast band */
-    .enrol-band {
-      background: var(--ink);
-      color: var(--bg);
-      padding: 72px 0;
+    /* ── DARK ENROL BAND ── */
+    .enrol-zone {
+      background: var(--espresso);
+      color: var(--ivory);
+      padding: 84px 0;
     }
 
     .enrol-grid {
       display: grid;
       grid-template-columns: minmax(0, 0.44fr) minmax(0, 0.56fr);
-      gap: 56px;
+      gap: 60px;
       align-items: start;
     }
 
-    .enrol-band .band-num {
-      color: #d98266;
+    .enrol-zone .section-num {
+      color: var(--brass);
     }
 
-    .enrol-band h2 {
+    .enrol-zone h2 {
       font-family: var(--serif);
       font-weight: 400;
-      font-size: clamp(1.85rem, 3vw, 2.4rem);
-      line-height: 1.14;
-      margin: 0 0 16px;
-      color: #fff;
+      font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+      line-height: 1.12;
+      margin: 0 0 18px;
+      color: #faf6ee;
     }
 
-    .enrol-band p {
-      color: #c8c0b4;
-      font-size: 0.96rem;
+    .enrol-zone p {
+      color: var(--ivory-soft);
+      font-size: 0.97rem;
       margin: 0 0 16px;
+      line-height: 1.68;
     }
 
-    .pilot-box {
-      margin-top: 24px;
+    .pilot-facts {
+      margin-top: 28px;
+      border-top: 1px solid var(--rule-dark);
       padding-top: 20px;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      display: grid;
+      gap: 10px;
       font-size: 0.88rem;
-      color: #a9a093;
+      color: #a99f90;
     }
 
     .form-panel {
       background: var(--surface);
       color: var(--ink);
-      padding: 32px;
-      border: 1px solid var(--rule-strong);
+      padding: 36px;
+      border: 1px solid rgba(196, 154, 91, 0.35);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.4);
     }
 
     .form-row-2 {
@@ -468,7 +564,7 @@
     .field textarea {
       width: 100%;
       padding: 10px 12px;
-      border: 1px solid var(--rule-strong);
+      border: 1px solid #c9bfae;
       background: #fff;
       color: var(--ink);
       font: inherit;
@@ -479,9 +575,9 @@
     .field input:focus,
     .field select:focus,
     .field textarea:focus {
-      outline: 2px solid var(--accent);
+      outline: 2px solid var(--rubric);
       outline-offset: -1px;
-      border-color: var(--accent);
+      border-color: var(--rubric);
     }
 
     .pledge {
@@ -506,6 +602,27 @@
       align-items: center;
     }
 
+    .btn-rubric {
+      background: var(--rubric);
+      color: #fff;
+      border-color: var(--rubric);
+    }
+    .btn-rubric:hover {
+      background: var(--rubric-dark);
+      border-color: var(--rubric-dark);
+      color: #fff;
+    }
+
+    .btn-light-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: #b7ac99;
+    }
+    .btn-light-outline:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
     .status-msg {
       margin-top: 12px;
       font-size: 0.88rem;
@@ -521,11 +638,11 @@
 
     /* Footer */
     footer {
-      background: var(--bg);
-      border-top: 1px solid var(--rule);
+      background: #0f0c0a;
+      color: #9e9383;
+      border-top: 1px solid var(--rule-dark);
       padding: 28px 0 42px;
       font-size: 0.84rem;
-      color: var(--ink-soft);
     }
 
     .footer-inner {
@@ -538,236 +655,248 @@
 
     .footer-links {
       display: flex;
-      gap: 18px;
+      gap: 20px;
       flex-wrap: wrap;
     }
 
     .footer-links a {
-      color: var(--ink-soft);
+      color: var(--ivory-soft);
       text-decoration: none;
     }
     .footer-links a:hover {
-      color: var(--ink);
+      color: #fff;
       text-decoration: underline;
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 980px) {
       .hero,
-      .band,
+      .section-head,
+      .duties-layout,
       .enrol-grid {
         grid-template-columns: 1fr;
         gap: 32px;
       }
-      .band-aside { position: static; }
-      .hero { padding: 44px 0; }
-      .band { padding: 48px 0; }
+      .plates-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+      .duties-aside { position: static; }
+      .oral-callout { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 640px) {
       .container { padding: 0 20px; }
       .nav-links { display: none; }
-      .layer-item,
-      .oral-split,
-      .form-row-2 {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-      .form-panel { padding: 22px; }
+      .hero { padding: 40px 0 56px; }
+      .plates-section,
+      .duties-section,
+      .enrol-zone { padding: 56px 0; }
+      .form-row-2 { grid-template-columns: 1fr; }
+      .form-panel { padding: 24px 20px; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container topbar">
-      <a href="#top" class="wordmark" data-i18n="brand">Guardians</a>
-      <div class="nav-group">
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#architecture" data-i18n="navArch">Architecture</a>
-          <a href="#duties" data-i18n="navDuties">Duties</a>
-          <a href="#oral" data-i18n="navOral">Oral Core</a>
-          <a href="#enrol" data-i18n="navEnrol">Enrol</a>
-        </nav>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" id="btn-en" aria-pressed="true">EN</button>
-          <button type="button" id="btn-es" aria-pressed="false">ES</button>
+  <div class="hero-zone">
+    <header>
+      <div class="container topbar">
+        <a href="#top" class="wordmark" data-i18n="brand">Guardians</a>
+        <div class="nav-group">
+          <nav class="nav-links" aria-label="Primary">
+            <a href="#layers" data-i18n="navArch">Three Layers</a>
+            <a href="#duties" data-i18n="navDuties">Duties</a>
+            <a href="#enrol" data-i18n="navEnrol">Enrol</a>
+          </nav>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="btn-en" aria-pressed="true">EN</button>
+            <button type="button" id="btn-es" aria-pressed="false">ES</button>
+          </div>
         </div>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <main id="top">
     <div class="container">
-      <section class="hero">
+      <section class="hero" id="top">
         <div>
-          <div class="kicker" data-i18n="heroKicker">Physical &amp; Oral Book Preservation</div>
-          <h1 data-i18n="heroTitle">Keeping Śrīla Prabhupāda’s original books on permanent paper, from hand to hand.</h1>
+          <div class="kicker" data-i18n="heroKicker">Physical &amp; Oral Preservation</div>
+          <h1 data-i18n="heroTitle">Keeping Śrīla Prabhupāda’s original books on paper, from hand to hand.</h1>
           <p class="hero-copy" data-i18n="heroLead">
-            Digital files fail and online texts get altered silently. Classical works survived for millennia because ordinary custodians kept physical copies, compared them with one another, and passed them to named successors before decay.
+            Digital files vanish and online texts are altered quietly. Classical works survived for millennia because ordinary custodians held physical copies, verified them against one another, and passed them to named successors before decay.
           </p>
           <div class="hero-actions">
-            <a href="#enrol" class="btn btn-solid" data-i18n="heroCta">Enrol as a guardian</a>
-            <a href="manual.html" id="hero-manual-link" class="btn btn-outline" data-i18n="heroManual">Read the manual</a>
+            <a href="#enrol" class="btn btn-brass" data-i18n="heroCta">Enrol as a guardian</a>
+            <a href="manual.html" id="hero-manual-link" class="btn btn-dark-outline" data-i18n="heroManual">Read the manual</a>
           </div>
         </div>
 
-        <aside class="specimen" aria-label="Preservation Stack">
-          <div class="specimen-head">
-            <span data-i18n="specLabel">Preservation Stack</span>
-            <span data-i18n="specPilot">Pilot: Bhagavad-gītā</span>
+        <figure class="hero-frame">
+          <div class="hero-img-wrap">
+            <img src="images/hero-book.jpg" alt="Open handmade cotton-rag book beside a dark wooden storage box, bamboo reed pen, and soot inkwell" loading="eager">
           </div>
-          <div class="specimen-row">
-            <span class="specimen-idx">01</span>
-            <div>
-              <div class="specimen-title" data-i18n="spec1T">Nickel Medallion</div>
-              <div class="specimen-meta" data-i18n-html="spec1D">Unalterable 2.8 cm disc · 22 original books · 10,000-year anchor (<a href="https://medallion.vedabase.cc" target="_blank" rel="noopener">medallion.vedabase.cc</a>)</div>
-            </div>
-          </div>
-          <div class="specimen-row">
-            <span class="specimen-idx">02</span>
-            <div>
-              <div class="specimen-title" data-i18n="spec2T">Permanent Cotton Paper</div>
-              <div class="specimen-meta" data-i18n="spec2D">Readable with the naked eye · Offset, letterpress, or soot-ink hand copy · Minimum 3 copies per book</div>
-            </div>
-          </div>
-          <div class="specimen-row">
-            <span class="specimen-idx">03</span>
-            <div>
-              <div class="specimen-title" data-i18n="spec3T">Simple Oral Core</div>
-              <div class="specimen-meta" data-i18n="spec3D">2–3 minute daily mantras + 3–5 key verses · Verified once a year against the printed page</div>
-            </div>
-          </div>
-        </aside>
-      </section>
-
-      <section class="band" id="architecture">
-        <div class="band-aside">
-          <div class="band-num">01</div>
-          <h2 data-i18n="s1Title">Why three layers</h2>
-          <p data-i18n="s1Side">Metal locks the text for millennia; paper keeps it readable in daily life; memory carries it through crisis.</p>
-        </div>
-        <div class="band-body">
-          <p data-i18n="s1Lead">
-            No single medium solves everything. Metal endures for thousands of years but needs a microscope; paper is natural to read but can burn or rot; memory travels everywhere but drifts unless checked against a book. Together, the three cover one another’s limits.
-          </p>
-          <div class="layers-table">
-            <div class="layer-item">
-              <div class="layer-tag" data-i18n="l1Tag">Millennia Anchor</div>
-              <div>
-                <h3 data-i18n="l1Title">The Vedabase Nickel Medallion</h3>
-                <p data-i18n-html="l1Text">
-                  Śrīla Prabhupāda’s 22 original books are physically etched character by character into solid nickel (<a href="https://medallion.vedabase.cc" target="_blank" rel="noopener">medallion.vedabase.cc</a> · <a href="https://vedabase.cc/media/medallion/zoom/vedabase-medallion.html" target="_blank" rel="noopener">explore the disc</a>). It cannot be edited, requires 400× magnification to read, and settles textual doubts across centuries.
-                </p>
-              </div>
-            </div>
-            <div class="layer-item">
-              <div class="layer-tag" data-i18n="l2Tag">Human Reading</div>
-              <div>
-                <h3 data-i18n="l2Title">Permanent Paper &amp; Pigment Ink</h3>
-                <p data-i18n="l2Text">
-                  Volumes printed on 100% cotton or acid-free paper (ISO 9706) in offset or letterpress with pigment ink, never laser toner, keep the books accessible to human eyes without electricity. Soot ink and reed pens serve as a printer-free fallback.
-                </p>
-              </div>
-            </div>
-            <div class="layer-item">
-              <div class="layer-tag" data-i18n="l3Tag">Living Chain</div>
-              <div>
-                <h3 data-i18n="l3Title">Custodians in Multiple Places</h3>
-                <p data-i18n="l3Text">
-                  The goal is at least three verified copies of each title in separate locations, checked against a fixed reference edition and passed to named successors with a signed colophon.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="band" id="duties">
-        <div class="band-aside">
-          <div class="band-num">02</div>
-          <h2 data-i18n="s2Title">What a guardian does</h2>
-          <p data-i18n="s2Side">Designed for an ordinary devotee with a normal life: custodian, verifier, and transmitter, not a full-time scribe.</p>
-        </div>
-        <div class="band-body">
-          <div class="duty-list">
-            <div class="duty-row">
-              <span class="duty-num">1</span>
-              <div>
-                <h3 data-i18n="d1T">Keep the volume safe</h3>
-                <p data-i18n="d1D">Store it dry, cool, ventilated, and out of direct sunlight, ideally in a wooden box away from water, insects, and fire.</p>
-              </div>
-            </div>
-            <div class="duty-row">
-              <span class="duty-num">2</span>
-              <div>
-                <h3 data-i18n="d2T">Use and inspect</h3>
-                <p data-i18n="d2D">Read regularly (or keep a reading copy) and check the whole volume every 2 to 3 years for dampness, brittle pages, or loose stitching.</p>
-              </div>
-            </div>
-            <div class="duty-row">
-              <span class="duty-num">3</span>
-              <div>
-                <h3 data-i18n="d3T">Copy one page a year</h3>
-                <p data-i18n="d3D">Hand-copy a single page once a year with reed pen and soot/gum-arabic ink so the ability to copy without presses never disappears.</p>
-              </div>
-            </div>
-            <div class="duty-row">
-              <span class="duty-num">4</span>
-              <div>
-                <h3 data-i18n="d4T">Cross-check and renew</h3>
-                <p data-i18n="d4D">Compare pages periodically with another guardian’s volume against the reference edition, and renew copies on a ~100-year schedule before decay.</p>
-              </div>
-            </div>
-            <div class="duty-row">
-              <span class="duty-num">5</span>
-              <div>
-                <h3 data-i18n="d5T">Hand over to a successor</h3>
-                <p data-i18n="d5D">Always have a named successor trained in book care and the short oral core, sign the colophon at transfer, and never sell or discard the volume.</p>
-              </div>
-            </div>
-          </div>
-          <div class="callout" data-i18n-html="s2Callout">
-            Every volume carries the <a href="manual.html" id="body-manual-link">Guardian’s Manual</a> inside so any future custodian can follow the full procedure without electricity or outside help.
-          </div>
-        </div>
-      </section>
-
-      <section class="band" id="oral">
-        <div class="band-aside">
-          <div class="band-num">03</div>
-          <h2 data-i18n="s3Title">Simple oral preservation</h2>
-          <p data-i18n="s3Side">Adapted to today’s capabilities: two or three minutes, no impossible memorization.</p>
-        </div>
-        <div class="band-body">
-          <p data-i18n="s3Lead">
-            If local books are lost before replacements arrive, what lives in memory bridges the gap. Rather than requiring whole chapters or Sanskrit scholarship, the oral baseline builds directly on what devotees already practice.
-          </p>
-          <div class="oral-split">
-            <div class="oral-col">
-              <h3 data-i18n="o1T">The 2–3 minute core</h3>
-              <p data-i18n="o1D">Daily mantras (Pañca-tattva, Hare Kṛṣṇa mahā-mantra, and Śrīla Prabhupāda’s praṇāma) plus 3 to 5 key verses, in Sanskrit if you can or starting with the book’s faithful translation. Extra verses are always optional.</p>
-            </div>
-            <div class="oral-col">
-              <h3 data-i18n="o2T">Anchored to the page</h3>
-              <p data-i18n="o2D">Recite before reading, verify aloud against the book once a year on your practice-page day, and recite together with your successor when handing over the volume.</p>
-            </div>
-          </div>
-        </div>
+          <figcaption class="hero-caption">
+            <span data-i18n="heroCapLeft">Cotton rag paper, wooden box, reed pen, soot ink</span>
+            <span data-i18n="heroCapRight">Pilot: Bhagavad-gītā</span>
+          </figcaption>
+        </figure>
       </section>
     </div>
+  </div>
 
-    <section class="enrol-band" id="enrol">
+  <main>
+    <section class="plates-section" id="layers">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-num" data-i18n="s1Num">01 · Architecture</div>
+            <h2 data-i18n="s1Title">Three layers that cover each other’s limits.</h2>
+          </div>
+          <p data-i18n="s1Lead">
+            Solid metal endures for millennia but needs a microscope. Paper is natural to read in daily life but can burn or rot. Human memory travels everywhere without weight, yet drifts unless anchored to a printed page. Together, they protect the books across centuries.
+          </p>
+        </div>
+
+        <div class="plates-grid">
+          <article class="plate">
+            <div class="plate-media">
+              <img src="images/medallion-angle.jpg" alt="2.8 cm solid nickel medallion engraved with Śrīla Prabhupāda’s original books" loading="lazy">
+            </div>
+            <div class="plate-body">
+              <div class="plate-kicker" data-i18n="p1K">Layer I · Millennia Anchor</div>
+              <h3 data-i18n="p1T">The Nickel Medallion</h3>
+              <p data-i18n="p1D">
+                Śrīla Prabhupāda’s 22 original books physically etched character by character into solid nickel. It cannot be altered and lasts 10,000 years, serving as the permanent textual anchor under a 400× microscope.
+              </p>
+              <div class="plate-meta">
+                <a href="https://medallion.vedabase.cc" target="_blank" rel="noopener" data-i18n="p1L1">medallion.vedabase.cc ↗</a>
+                <a href="https://vedabase.cc/media/medallion/zoom/vedabase-medallion.html" target="_blank" rel="noopener" data-i18n="p1L2">Explore disc ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="plate">
+            <div class="plate-media">
+              <img src="images/cotton-paper.jpg" alt="Deckle-edged 100% cotton rag paper sheets, natural linen thread, and oak binding board" loading="lazy">
+            </div>
+            <div class="plate-body">
+              <div class="plate-kicker" data-i18n="p2K">Layer II · Human Reading</div>
+              <h3 data-i18n="p2T">Permanent Cotton Paper</h3>
+              <p data-i18n="p2D">
+                Books printed on 100% cotton or acid-free paper (ISO 9706) in offset or letterpress with pigment ink, never laser toner. Hand-copying with reed pen and soot ink remains a printer-free fallback.
+              </p>
+              <div class="plate-meta">
+                <span data-i18n="p2M">Minimum target: 3 verified copies per book</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="plate">
+            <div class="plate-specimen">
+              <div class="plate-specimen-top" data-i18n="p3SpecTop">Layer III · Living Sound</div>
+              <div class="plate-specimen-verse" data-i18n="p3SpecVerse">
+                Pañca-tattva · Mahā-mantra<br>
+                Śrīla Prabhupāda praṇāma<br>
+                3–5 key verses
+              </div>
+              <div class="plate-specimen-sub" data-i18n="p3SpecSub">
+                2–3 minutes daily · Checked once a year against the open page
+              </div>
+            </div>
+            <div class="plate-body">
+              <div class="plate-kicker" data-i18n="p3K">Layer III · Oral Core</div>
+              <h3 data-i18n="p3T">Simple Oral Preservation</h3>
+              <p data-i18n="p3D">
+                Built for ordinary modern capabilities: no entire chapters or Sanskrit scholarship required. Memorize a 2–3 minute baseline of daily mantras and a few central verses, verified against the book and passed mouth-to-ear.
+              </p>
+              <div class="plate-meta">
+                <a href="manual.html#en-6" id="oral-manual-link" data-i18n="p3L">Read Section 6 in manual →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="duties-section" id="duties">
+      <div class="container duties-layout">
+        <div class="duties-aside">
+          <div class="section-num" data-i18n="s2Num">02 · The Role</div>
+          <h2 data-i18n="s2Title">Custodian, verifier, and transmitter.</h2>
+          <p data-i18n="s2Lead">
+            You do not have to be a scholar or a full-time scribe. The role fits an ordinary devotee with a regular life, backed by a clear manual placed inside every volume.
+          </p>
+          <div class="disc-mini">
+            <img src="images/medallion-master.jpg" alt="Close-up of the Vedabase nickel disc reading 2,026 pages engraved on this disc" loading="lazy">
+            <div class="disc-mini-cap" data-i18n="s2DiscCap">
+              Actual 28 mm nickel master disc (2,026 pages engraved). Whenever paper copies diverge across generations, the disc settles the original reading.
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="duty-list">
+            <div class="duty-row">
+              <span class="duty-num">I</span>
+              <div>
+                <h3 data-i18n="d1T">Keep the volume dry, dark, and boxed</h3>
+                <p data-i18n="d1D">Store the book in a cool, ventilated place out of direct light, ideally inside a wooden box away from damp, insects, rodents, and fire.</p>
+              </div>
+            </div>
+            <div class="duty-row">
+              <span class="duty-num">II</span>
+              <div>
+                <h3 data-i18n="d2T">Read regularly and inspect every 2–3 years</h3>
+                <p data-i18n="d2D">What is used is preserved. Inspect the whole volume every couple of years for yellowing, mold, flaking ink, or loose stitching, and note it in the colophon.</p>
+              </div>
+            </div>
+            <div class="duty-row">
+              <span class="duty-num">III</span>
+              <div>
+                <h3 data-i18n="d3T">One handwritten page and one oral check a year</h3>
+                <p data-i18n="d3D">Copy a single page once a year using a reed pen and soot/gum-arabic ink so copying without printers stays alive, and recite your 2–3 minute oral core against the book that same day.</p>
+              </div>
+            </div>
+            <div class="duty-row">
+              <span class="duty-num">IV</span>
+              <div>
+                <h3 data-i18n="d4T">Cross-check and renew on schedule</h3>
+                <p data-i18n="d4D">Compare pages periodically with another guardian’s copy against the reference edition, and renew copies on a ~100-year schedule rather than waiting for collapse.</p>
+              </div>
+            </div>
+            <div class="duty-row">
+              <span class="duty-num">V</span>
+              <div>
+                <h3 data-i18n="d5T">Prepare a successor and never sell the book</h3>
+                <p data-i18n="d5D">Always have someone named to receive the book, recite the short oral core together at handover, sign the colophon, and never sell or discard the volume.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="oral-callout">
+            <div>
+              <h3 data-i18n="cTitle">The Guardian’s Manual (Draft 1)</h3>
+              <p data-i18n="cDesc">Covers physical storage, inspection, hand-copying materials, missing pages, textual disputes, disasters, and the colophon format. Available in English and Spanish.</p>
+            </div>
+            <a href="manual.html" id="callout-manual-link" class="btn btn-light-outline" data-i18n="cBtn">Open manual</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="enrol-zone" id="enrol">
       <div class="container enrol-grid">
         <div>
-          <div class="band-num">04</div>
-          <h2 data-i18n="s4Title">Enrol as a founding guardian</h2>
-          <p data-i18n="s4P1">
-            We are in the initial pilot phase for the Bhagavad-gītā As It Is. Open work right now includes fixing the exact reference edition (such as the 1972 Macmillan printing) and timing a first test page on cotton paper with soot ink and a reed pen.
+          <div class="section-num" data-i18n="s3Num">03 · Early Pilot</div>
+          <h2 data-i18n="s3Title">Enrol as a founding guardian.</h2>
+          <p data-i18n="s3P1">
+            We are starting with a pilot on the Bhagavad-gītā As It Is. Right now, open tasks are choosing the exact reference edition (such as the 1972 Macmillan printing) and running a timed test page on 100% cotton paper with soot ink and a reed pen.
           </p>
-          <p data-i18n="s4P2">
-            Leave your contact details if you would like to guard one of the first permanent-paper copies, help test materials, or coordinate in your city.
+          <p data-i18n="s3P2">
+            If you want to guard one of the first permanent-paper volumes when printed, test paper and ink, or help coordinate copies in your city, fill out the card.
           </p>
-          <div class="pilot-box" data-i18n="s4Note">
-            Early registry · Direct coordination by email or messaging. No account, database, or tracking is used on this site.
+          <div class="pilot-facts">
+            <span data-i18n="f1">• Pilot volume: Bhagavad-gītā As It Is (translation &amp; purports)</span>
+            <span data-i18n="f2">• Network minimum: at least 3 verified copies in different places</span>
+            <span data-i18n="f3">• No tracking or database: enrolment sends directly to jaganat@mail.com</span>
           </div>
         </div>
 
@@ -792,8 +921,8 @@
               <select id="role" name="role">
                 <option value="Guard a pilot volume (Bhagavad-gita)" data-i18n="r1">Guard a pilot copy (Bhagavad-gītā)</option>
                 <option value="Test cotton paper, soot ink, and hand-copying" data-i18n="r2">Test cotton paper, soot ink, and reed-pen copying</option>
-                <option value="Help with offset/letterpress printing or binding" data-i18n="r3">Help with offset/letterpress printing or binding</option>
-                <option value="Stay informed when copies are ready" data-i18n="r4">Stay informed as the pilot progresses</option>
+                <option value="Help with offset/letterpress printing or binding" data-i18n="r3">Help with offset or letterpress printing and binding</option>
+                <option value="Stay informed as the pilot progresses" data-i18n="r4">Stay informed as the pilot progresses</option>
               </select>
             </div>
             <div class="field">
@@ -805,12 +934,12 @@
               <span data-i18n="fPledge">I understand a guardian cares for the physical copy, checks the short oral core against the book, names a successor, and never sells or discards the book.</span>
             </label>
             <div class="form-actions">
-              <button type="submit" class="btn btn-solid" data-i18n="btnSend">Open email to enrol</button>
-              <button type="button" id="btn-copy" class="btn btn-outline" data-i18n="btnCopy">Copy card</button>
+              <button type="submit" class="btn btn-rubric" data-i18n="btnSend">Open email to enrol</button>
+              <button type="button" id="btn-copy" class="btn btn-light-outline" data-i18n="btnCopy">Copy card</button>
             </div>
             <div id="status-msg" class="status-msg" role="status" aria-live="polite"></div>
             <p class="form-note" data-i18n="formHelp">
-              “Open email” prepares a message to jaganat@mail.com, or click “Copy card” to paste your details into any email or chat app.
+              “Open email” drafts a message to jaganat@mail.com, or click “Copy card” to paste your details into any email or chat app.
             </p>
           </form>
         </div>
@@ -837,72 +966,72 @@
       const dict = {
         en: {
           brand: "Guardians",
-          navArch: "Architecture",
+          navArch: "Three Layers",
           navDuties: "Duties",
-          navOral: "Oral Core",
           navEnrol: "Enrol",
-          heroKicker: "Physical & Oral Book Preservation",
-          heroTitle: "Keeping Śrīla Prabhupāda’s original books on permanent paper, from hand to hand.",
-          heroLead: "Digital files fail and online texts get altered silently. Classical works survived for millennia because ordinary custodians kept physical copies, compared them with one another, and passed them to named successors before decay.",
+          heroKicker: "Physical & Oral Preservation",
+          heroTitle: "Keeping Śrīla Prabhupāda’s original books on paper, from hand to hand.",
+          heroLead: "Digital files vanish and online texts are altered quietly. Classical works survived for millennia because ordinary custodians held physical copies, verified them against one another, and passed them to named successors before decay.",
           heroCta: "Enrol as a guardian",
           heroManual: "Read the manual",
-          specLabel: "Preservation Stack",
-          specPilot: "Pilot: Bhagavad-gītā",
-          spec1T: "Nickel Medallion",
-          spec1D: "Unalterable 2.8 cm disc · 22 original books · 10,000-year anchor (<a href=\"https://medallion.vedabase.cc\" target=\"_blank\" rel=\"noopener\">medallion.vedabase.cc</a>)",
-          spec2T: "Permanent Cotton Paper",
-          spec2D: "Readable with the naked eye · Offset, letterpress, or soot-ink hand copy · Minimum 3 copies per book",
-          spec3T: "Simple Oral Core",
-          spec3D: "2–3 minute daily mantras + 3–5 key verses · Verified once a year against the printed page",
-          s1Title: "Why three layers",
-          s1Side: "Metal locks the text for millennia; paper keeps it readable in daily life; memory carries it through crisis.",
-          s1Lead: "No single medium solves everything. Metal endures for thousands of years but needs a microscope; paper is natural to read but can burn or rot; memory travels everywhere but drifts unless checked against a book. Together, the three cover one another’s limits.",
-          l1Tag: "Millennia Anchor",
-          l1Title: "The Vedabase Nickel Medallion",
-          l1Text: "Śrīla Prabhupāda’s 22 original books are physically etched character by character into solid nickel (<a href=\"https://medallion.vedabase.cc\" target=\"_blank\" rel=\"noopener\">medallion.vedabase.cc</a> · <a href=\"https://vedabase.cc/media/medallion/zoom/vedabase-medallion.html\" target=\"_blank\" rel=\"noopener\">explore the disc</a>). It cannot be edited, requires 400× magnification to read, and settles textual doubts across centuries.",
-          l2Tag: "Human Reading",
-          l2Title: "Permanent Paper & Pigment Ink",
-          l2Text: "Volumes printed on 100% cotton or acid-free paper (ISO 9706) in offset or letterpress with pigment ink, never laser toner, keep the books accessible to human eyes without electricity. Soot ink and reed pens serve as a printer-free fallback.",
-          l3Tag: "Living Chain",
-          l3Title: "Custodians in Multiple Places",
-          l3Text: "The goal is at least three verified copies of each title in separate locations, checked against a fixed reference edition and passed to named successors with a signed colophon.",
-          s2Title: "What a guardian does",
-          s2Side: "Designed for an ordinary devotee with a normal life: custodian, verifier, and transmitter, not a full-time scribe.",
-          d1T: "Keep the volume safe",
-          d1D: "Store it dry, cool, ventilated, and out of direct sunlight, ideally in a wooden box away from water, insects, and fire.",
-          d2T: "Use and inspect",
-          d2D: "Read regularly (or keep a reading copy) and check the whole volume every 2 to 3 years for dampness, brittle pages, or loose stitching.",
-          d3T: "Copy one page a year",
-          d3D: "Hand-copy a single page once a year with reed pen and soot/gum-arabic ink so the ability to copy without presses never disappears.",
-          d4T: "Cross-check and renew",
-          d4D: "Compare pages periodically with another guardian’s volume against the reference edition, and renew copies on a ~100-year schedule before decay.",
-          d5T: "Hand over to a successor",
-          d5D: "Always have a named successor trained in book care and the short oral core, sign the colophon at transfer, and never sell or discard the volume.",
-          s2Callout: "Every volume carries the <a href=\"manual.html\" id=\"body-manual-link\">Guardian’s Manual</a> inside so any future custodian can follow the full procedure without electricity or outside help.",
-          s3Title: "Simple oral preservation",
-          s3Side: "Adapted to today’s capabilities: two or three minutes, no impossible memorization.",
-          s3Lead: "If local books are lost before replacements arrive, what lives in memory bridges the gap. Rather than requiring whole chapters or Sanskrit scholarship, the oral baseline builds directly on what devotees already practice.",
-          o1T: "The 2–3 minute core",
-          o1D: "Daily mantras (Pañca-tattva, Hare Kṛṣṇa mahā-mantra, and Śrīla Prabhupāda’s praṇāma) plus 3 to 5 key verses, in Sanskrit if you can or starting with the book’s faithful translation. Extra verses are always optional.",
-          o2T: "Anchored to the page",
-          o2D: "Recite before reading, verify aloud against the book once a year on your practice-page day, and recite together with your successor when handing over the volume.",
-          s4Title: "Enrol as a founding guardian",
-          s4P1: "We are in the initial pilot phase for the Bhagavad-gītā As It Is. Open work right now includes fixing the exact reference edition (such as the 1972 Macmillan printing) and timing a first test page on cotton paper with soot ink and a reed pen.",
-          s4P2: "Leave your contact details if you would like to guard one of the first permanent-paper copies, help test materials, or coordinate in your city.",
-          s4Note: "Early registry · Direct coordination by email or messaging. No account, database, or tracking is used on this site.",
+          heroCapLeft: "Cotton rag paper, wooden box, reed pen, soot ink",
+          heroCapRight: "Pilot: Bhagavad-gītā",
+          s1Num: "01 · Architecture",
+          s1Title: "Three layers that cover each other’s limits.",
+          s1Lead: "Solid metal endures for millennia but needs a microscope. Paper is natural to read in daily life but can burn or rot. Human memory travels everywhere without weight, yet drifts unless anchored to a printed page. Together, they protect the books across centuries.",
+          p1K: "Layer I · Millennia Anchor",
+          p1T: "The Nickel Medallion",
+          p1D: "Śrīla Prabhupāda’s 22 original books physically etched character by character into solid nickel. It cannot be altered and lasts 10,000 years, serving as the permanent textual anchor under a 400× microscope.",
+          p1L1: "medallion.vedabase.cc ↗",
+          p1L2: "Explore disc ↗",
+          p2K: "Layer II · Human Reading",
+          p2T: "Permanent Cotton Paper",
+          p2D: "Books printed on 100% cotton or acid-free paper (ISO 9706) in offset or letterpress with pigment ink, never laser toner. Hand-copying with reed pen and soot ink remains a printer-free fallback.",
+          p2M: "Minimum target: 3 verified copies per book",
+          p3SpecTop: "Layer III · Living Sound",
+          p3SpecVerse: "Pañca-tattva · Mahā-mantra\nŚrīla Prabhupāda praṇāma\n3–5 key verses",
+          p3SpecSub: "2–3 minutes daily · Checked once a year against the open page",
+          p3K: "Layer III · Oral Core",
+          p3T: "Simple Oral Preservation",
+          p3D: "Built for ordinary modern capabilities: no entire chapters or Sanskrit scholarship required. Memorize a 2–3 minute baseline of daily mantras and a few central verses, verified against the book and passed mouth-to-ear.",
+          p3L: "Read Section 6 in manual →",
+          s2Num: "02 · The Role",
+          s2Title: "Custodian, verifier, and transmitter.",
+          s2Lead: "You do not have to be a scholar or a full-time scribe. The role fits an ordinary devotee with a regular life, backed by a clear manual placed inside every volume.",
+          s2DiscCap: "Actual 28 mm nickel master disc (2,026 pages engraved). Whenever paper copies diverge across generations, the disc settles the original reading.",
+          d1T: "Keep the volume dry, dark, and boxed",
+          d1D: "Store the book in a cool, ventilated place out of direct light, ideally inside a wooden box away from damp, insects, rodents, and fire.",
+          d2T: "Read regularly and inspect every 2–3 years",
+          d2D: "What is used is preserved. Inspect the whole volume every couple of years for yellowing, mold, flaking ink, or loose stitching, and note it in the colophon.",
+          d3T: "One handwritten page and one oral check a year",
+          d3D: "Copy a single page once a year using a reed pen and soot/gum-arabic ink so copying without printers stays alive, and recite your 2–3 minute oral core against the book that same day.",
+          d4T: "Cross-check and renew on schedule",
+          d4D: "Compare pages periodically with another guardian’s copy against the reference edition, and renew copies on a ~100-year schedule rather than waiting for collapse.",
+          d5T: "Prepare a successor and never sell the book",
+          d5D: "Always have someone named to receive the book, recite the short oral core together at handover, sign the colophon, and never sell or discard the volume.",
+          cTitle: "The Guardian’s Manual (Draft 1)",
+          cDesc: "Covers physical storage, inspection, hand-copying materials, missing pages, textual disputes, disasters, and the colophon format. Available in English and Spanish.",
+          cBtn: "Open manual",
+          s3Num: "03 · Early Pilot",
+          s3Title: "Enrol as a founding guardian.",
+          s3P1: "We are starting with a pilot on the Bhagavad-gītā As It Is. Right now, open tasks are choosing the exact reference edition (such as the 1972 Macmillan printing) and running a timed test page on 100% cotton paper with soot ink and a reed pen.",
+          s3P2: "If you want to guard one of the first permanent-paper volumes when printed, test paper and ink, or help coordinate copies in your city, fill out the card.",
+          f1: "• Pilot volume: Bhagavad-gītā As It Is (translation & purports)",
+          f2: "• Network minimum: at least 3 verified copies in different places",
+          f3: "• No tracking or database: enrolment sends directly to jaganat@mail.com",
           fName: "Name (or initiated name)",
           fLocation: "City and country",
           fContact: "Email, Signal, or Telegram",
           fRole: "How you would like to start",
           r1: "Guard a pilot copy (Bhagavad-gītā)",
           r2: "Test cotton paper, soot ink, and reed-pen copying",
-          r3: "Help with offset/letterpress printing or binding",
+          r3: "Help with offset or letterpress printing and binding",
           r4: "Stay informed as the pilot progresses",
           fNotes: "Languages, storage setup, or questions (optional)",
           fPledge: "I understand a guardian cares for the physical copy, checks the short oral core against the book, names a successor, and never sells or discards the book.",
           btnSend: "Open email to enrol",
           btnCopy: "Copy card",
-          formHelp: "“Open email” prepares a message to jaganat@mail.com, or click “Copy card” to paste your details into any email or chat app.",
+          formHelp: "“Open email” drafts a message to jaganat@mail.com, or click “Copy card” to paste your details into any email or chat app.",
           footerLeft: "Guardians · Paper & Oral Preservation of Śrīla Prabhupāda’s Books",
           footerManual: "Manual",
           footerMedallion: "Medallion",
@@ -912,59 +1041,59 @@
         },
         es: {
           brand: "Guardianes",
-          navArch: "Arquitectura",
+          navArch: "Tres capas",
           navDuties: "Obligaciones",
-          navOral: "Núcleo oral",
           navEnrol: "Inscribirse",
           heroKicker: "Preservación física y oral",
-          heroTitle: "Conservar los libros originales de Śrīla Prabhupāda en papel permanente, de mano en mano.",
-          heroLead: "Los archivos digitales fallan y los textos en línea se alteran en silencio. Obras clásicas duraron milenios porque custodios comunes guardaron ejemplares físicos, los cotejaron entre sí y los pasaron a un sucesor antes de deteriorarse.",
+          heroTitle: "Conservar los libros originales de Śrīla Prabhupāda en papel, de mano en mano.",
+          heroLead: "Los archivos digitales desaparecen y los textos en línea se alteran en silencio. Obras clásicas duraron milenios porque custodios comunes cuidaron ejemplares físicos, los cotejaron entre sí y los entregaron a un sucesor antes de deteriorarse.",
           heroCta: "Inscribirse como guardián",
           heroManual: "Leer el manual",
-          specLabel: "Tres capas",
-          specPilot: "Piloto: Bhagavad-gītā",
-          spec1T: "Medallón de níquel",
-          spec1D: "Disco de 2,8 cm inalterable · 22 libros originales · Base para 10.000 años (<a href=\"https://medallion.vedabase.cc\" target=\"_blank\" rel=\"noopener\">medallion.vedabase.cc</a>)",
-          spec2T: "Papel de algodón permanente",
-          spec2D: "Legible a simple vista · Offset, letterpress o copia a mano con hollín · Mínimo 3 copias por libro",
-          spec3T: "Núcleo oral sencillo",
-          spec3D: "2–3 minutos con mantras diarios y 3–5 versos clave · Comprobado una vez al año mirando el libro",
-          s1Title: "Por qué tres capas",
-          s1Side: "El metal fija el texto por milenios; el papel lo mantiene legible cada día; la memoria lo lleva en cualquier crisis.",
-          s1Lead: "Ningún soporte lo resuelve todo por sí solo. El metal dura milenios pero exige microscopio; el papel se lee con naturalidad pero puede quemarse; la memoria viaja a todas partes pero cambia si no se contrasta con el libro. Juntos cubren sus límites.",
-          l1Tag: "Base milenaria",
-          l1Title: "El Medallón de Níquel de Vedabase",
-          l1Text: "Los 22 libros originales de Śrīla Prabhupāda están grabados carácter a carácter en níquel macizo (<a href=\"https://medallion.vedabase.cc\" target=\"_blank\" rel=\"noopener\">medallion.vedabase.cc</a> · <a href=\"https://vedabase.cc/media/medallion/zoom/vedabase-medallion.html\" target=\"_blank\" rel=\"noopener\">explorar el disco</a>). No se puede editar, requiere microscopio de 400× y resuelve cualquier duda textual entre siglos.",
-          l2Tag: "Lectura humana",
-          l2Title: "Papel permanente y tinta de pigmento",
-          l2Text: "Ejemplares impresos en papel de algodón 100 % o libre de ácido (ISO 9706) por offset o letterpress con tinta de pigmento, nunca tóner láser, mantienen los libros accesibles sin electricidad. La tinta de hollín y la pluma de caña son el respaldo sin imprenta.",
-          l3Tag: "Cadena viva",
-          l3Title: "Custodios en varios lugares",
-          l3Text: "La meta es mantener al menos tres copias verificadas de cada libro en lugares distintos, cotejadas contra una edición de referencia fija y pasadas a sucesores nombrados con colofón firmado.",
-          s2Title: "Qué hace un guardián",
-          s2Side: "Pensado para un devoto común con vida normal: custodio, verificador y transmisor, no copista a tiempo completo.",
-          d1T: "Custodiar el ejemplar",
-          d1D: "Guardarlo seco, fresco, ventilado y sin luz directa, idealmente en caja de madera lejos de agua, insectos y fuego.",
-          d2T: "Usar y revisar",
-          d2D: "Leerlo con regularidad (o usar un ejemplar de lectura) y revisarlo entero cada 2 o 3 años por humedad, moho o costura suelta.",
-          d3T: "Copiar una página al año",
-          d3D: "Copiar a mano una sola página al año con pluma de caña y tinta de hollín con goma arábiga para no perder el oficio sin imprentas.",
-          d4T: "Cotejar y renovar",
-          d4D: "Comparar páginas periódicamente con el ejemplar de otro guardián y renovar los ejemplares hacia los ~100 años antes de que se deterioren.",
-          d5T: "Entregar al sucesor",
-          d5D: "Tener siempre un sucesor formado en el cuidado del libro y la recitación breve, firmar el colofón al entregarlo y nunca vender ni tirar el libro.",
-          s2Callout: "Cada ejemplar lleva dentro el <a href=\"manual.html?lang=es\" id=\"body-manual-link\">Manual del Guardián</a> para que cualquier custodio futuro pueda seguir todo el procedimiento sin electricidad ni ayuda externa.",
-          s3Title: "Preservación oral sencilla",
-          s3Side: "Adaptada a las capacidades de hoy: dos o tres minutos, sin memorizaciones imposibles.",
-          s3Lead: "Si los ejemplares locales se pierden antes de reponerse, la memoria cubre el hueco. En lugar de exigir capítulos enteros ni dominio del sánscrito, la base oral parte de lo que los devotos ya practican cada día.",
-          o1T: "El núcleo de 2–3 minutos",
-          o1D: "Mantras diarios (Pañca-tattva, Hare Kṛṣṇa mahā-mantra y el praṇāma a Śrīla Prabhupāda) más 3 a 5 versos clave, en sánscrito si se puede o empezando por la traducción fiel del libro. Más versos son siempre opcionales.",
-          o2T: "Anclado al libro impreso",
-          o2D: "Recítalos antes de leer, compruébalos en voz alta mirando el libro una vez al año el día de tu página de práctica y recítalos con tu sucesor al pasarle el ejemplar.",
-          s4Title: "Inscríbete como guardián inicial",
-          s4P1: "Estamos en el piloto inicial con la Bhagavad-gītā Tal Como Es. Ahora toca fijar la edición de referencia exacta (como la edición Macmillan de 1972) y cronometrar una página de prueba en papel de algodón con tinta de hollín y pluma de caña.",
-          s4P2: "Deja tus datos si quieres custodiar uno de los primeros ejemplares en papel permanente, ayudar a probar materiales o coordinar en tu ciudad.",
-          s4Note: "Registro inicial · Coordinación directa por correo o mensajería. Esta web no usa cuentas, base de datos ni rastreo.",
+          heroCapLeft: "Papel de algodón, caja de madera, pluma de caña y tinta de hollín",
+          heroCapRight: "Piloto: Bhagavad-gītā",
+          s1Num: "01 · Arquitectura",
+          s1Title: "Tres capas que cubren sus límites mutuos.",
+          s1Lead: "El metal dura milenios pero necesita microscopio. El papel se lee con naturalidad pero puede quemarse o pudrirse. La memoria viaja sin peso, aunque cambia si no se contrasta con el libro. Juntos protegen los textos entre siglos.",
+          p1K: "Capa I · Base milenaria",
+          p1T: "El Medallón de Níquel",
+          p1D: "Los 22 libros originales de Śrīla Prabhupāda grabados carácter a carácter en níquel macizo. No se puede alterar y dura 10.000 años como referencia textual última bajo microscopio de 400×.",
+          p1L1: "medallion.vedabase.cc ↗",
+          p1L2: "Explorar disco ↗",
+          p2K: "Capa II · Lectura humana",
+          p2T: "Papel de algodón permanente",
+          p2D: "Libros impresos en papel de algodón 100 % o libre de ácido (ISO 9706) en offset o letterpress con tinta de pigmento, nunca tóner láser. La copia a mano con tinta de hollín es el respaldo sin imprenta.",
+          p2M: "Mínimo buscado: 3 ejemplares verificados por libro",
+          p3SpecTop: "Capa III · Sonido vivo",
+          p3SpecVerse: "Pañca-tattva · Mahā-mantra\nPraṇāma a Śrīla Prabhupāda\n3–5 versos clave",
+          p3SpecSub: "2–3 minutos al día · Repasado una vez al año mirando el libro",
+          p3K: "Capa III · Núcleo oral",
+          p3T: "Preservación oral sencilla",
+          p3D: "Pensada para las capacidades reales de hoy: sin capítulos enteros ni erudición sánscrita. Una base de 2–3 minutos con mantras diarios y pocos versos clave, cotejada con el libro y transmitida de boca a oído.",
+          p3L: "Leer apartado 6 del manual →",
+          s2Num: "02 · El papel",
+          s2Title: "Custodio, verificador y transmisor.",
+          s2Lead: "No hace falta ser erudito ni copista a tiempo completo. El papel está pensado para un devoto común con vida normal, apoyado en un manual claro dentro de cada libro.",
+          s2DiscCap: "Disco maestro real de níquel de 28 mm (2.026 páginas grabadas). Cuando dos ejemplares en papel difieren entre generaciones, el disco fija la lectura original.",
+          d1T: "Guardar el libro seco, oscuro y en caja",
+          d1D: "Consérvalo en un lugar fresco, ventilado y sin luz directa, idealmente en caja de madera lejos de humedad, insectos, roedores y fuego.",
+          d2T: "Usarlo y revisarlo cada 2 o 3 años",
+          d2D: "Lo que se usa se conserva. Mira el ejemplar entero cada dos o tres años por si hay humedad, moho, tinta suelta o costura floja, y anótalo en el colofón.",
+          d3T: "Una página a mano y un repaso oral al año",
+          d3D: "Copia una sola página al año con pluma de caña y tinta de hollín para mantener vivo el oficio sin imprentas, y repasa ese mismo día tu base oral mirando el libro.",
+          d4T: "Cotejar y renovar por calendario",
+          d4D: "Compara páginas periódicamente con el ejemplar de otro guardián frente a la edición de referencia, y renueva los libros cada ~100 años antes del deterioro.",
+          d5T: "Formar a un sucesor y nunca vender el libro",
+          d5D: "Ten siempre nombrado a quien lo recibirá, recitad juntos el núcleo oral al entregarlo, firmad el colofón y nunca vendas ni tires el ejemplar.",
+          cTitle: "Manual del Guardián (borrador 1)",
+          cDesc: "Detalla custodia, revisión, materiales de copia a mano, páginas perdidas, discrepancias, desastres y formato del colofón. Disponible en español e inglés.",
+          cBtn: "Abrir manual",
+          s3Num: "03 · Piloto inicial",
+          s3Title: "Inscríbete como guardián inicial.",
+          s3P1: "Empezamos con un piloto sobre la Bhagavad-gītā Tal Como Es. Ahora mismo queda fijar la edición de referencia exacta (como la edición Macmillan de 1972) y cronometrar una página de prueba en papel de algodón con tinta de hollín y pluma de caña.",
+          s3P2: "Si quieres custodiar uno de los primeros ejemplares en papel permanente, probar papel y tinta o coordinar copias en tu ciudad, rellena la ficha.",
+          f1: "• Piloto: Bhagavad-gītā Tal Como Es (traducción y significados)",
+          f2: "• Mínimo de red: al menos 3 ejemplares verificados en lugares distintos",
+          f3: "• Sin rastreo ni base de datos: la ficha se envía directo a jaganat@mail.com",
           fName: "Nombre (o nombre iniciado)",
           fLocation: "Ciudad y país",
           fContact: "Correo, Signal o Telegram",
@@ -972,7 +1101,7 @@
           r1: "Custodiar un ejemplar piloto (Bhagavad-gītā)",
           r2: "Probar papel de algodón, tinta de hollín y copia a mano",
           r3: "Ayudar con imprenta offset/letterpress o encuadernación",
-          r4: "Recibir avisos cuando avance el piloto",
+          r4: "Recibir avisos conforme avance el piloto",
           fNotes: "Idiomas, espacio de guarda o preguntas (opcional)",
           fPledge: "Entiendo que un guardián cuida el ejemplar físico, repasa la base oral sencilla con el libro, nombra un sucesor y nunca vende ni tira el libro.",
           btnSend: "Abrir correo para inscribirse",
@@ -991,6 +1120,8 @@
       const btnEn = document.getElementById("btn-en");
       const btnEs = document.getElementById("btn-es");
       const heroManualLink = document.getElementById("hero-manual-link");
+      const oralManualLink = document.getElementById("oral-manual-link");
+      const calloutManualLink = document.getElementById("callout-manual-link");
       const footerManualLink = document.getElementById("footer-manual-link");
       const statusMsg = document.getElementById("status-msg");
       const form = document.getElementById("enroll-form");
@@ -1003,14 +1134,18 @@
         btnEs.setAttribute("aria-pressed", String(lang === "es"));
         const manualHref = lang === "es" ? "manual.html?lang=es" : "manual.html";
         heroManualLink.href = manualHref;
+        calloutManualLink.href = manualHref;
         footerManualLink.href = manualHref;
+        oralManualLink.href = lang === "es" ? "manual.html?lang=es#es-6" : "manual.html#en-6";
         document.querySelectorAll("[data-i18n]").forEach(function (el) {
           const key = el.getAttribute("data-i18n");
-          if (dict[lang][key]) el.textContent = dict[lang][key];
-        });
-        document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
-          const key = el.getAttribute("data-i18n-html");
-          if (dict[lang][key]) el.innerHTML = dict[lang][key];
+          if (dict[lang][key]) {
+            if (key === "p3SpecVerse") {
+              el.innerHTML = dict[lang][key].replace(/\n/g, "<br>");
+            } else {
+              el.textContent = dict[lang][key];
+            }
+          }
         });
         statusMsg.textContent = "";
       }
