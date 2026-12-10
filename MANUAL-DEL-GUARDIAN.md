@@ -22,13 +22,12 @@ cotejo se hace contra esa edición.
 3. **Uso.** Léelo con regularidad, en un ejemplar de lectura si lo hay. Lo que se usa
    se conserva.
 4. **Cotejo.** Cada cierto tiempo (propuesta: cada 5 años) compara tu ejemplar con el de
-   otro guardián, página por página, y recita el núcleo oral (apartado 6) mientras el otro
-   lo sigue sobre el libro impreso. Anota el resultado en el registro.
+   otro guardián, página por página. Anota el resultado en el registro.
 5. **Sucesor.** Ten siempre nombrado a quien recibirá tu ejemplar, y fórmalo tanto en el
-   cuidado del libro como en la recitación de viva voz del núcleo oral.
+   cuidado del libro como en la recitación sencilla de los mantras y versos básicos (apartado 6).
 6. **Práctica.** Copia a mano al menos una página al año con los materiales del
-   apartado 10, para no perder la habilidad, y recita con regularidad el núcleo oral para
-   no olvidarlo.
+   apartado 10, para no perder la habilidad, y aprovecha ese día para repasar de viva voz
+   tu lista breve de mantras y versos mirando el libro.
 7. **Registro.** Mantén al día el colofón y el registro común (quién tiene qué ejemplar,
    de qué edición, cuándo se revisó).
 
@@ -37,8 +36,8 @@ cotejo se hace contra esa edición.
 1. Compruébalo contra el registro: ¿es el que te dicen?
 2. Revísalo entero (apartado 2.2) y anota el estado inicial.
 3. Coteja una muestra con otro ejemplar.
-4. Recibe de viva voz el núcleo oral (apartado 6) y recítalo delante del guardián saliente
-   siguiendo el libro.
+4. Repasad juntos de viva voz los mantras y versos básicos (apartado 6) con el libro
+   abierto delante.
 5. Firma el colofón: nombre, fecha, estado.
 6. Nombra a tu sucesor.
 
@@ -84,48 +83,35 @@ Composición de tipos móviles o bloques de madera, tinta de hollín en aceite v
 impresión sobre papel de algodón. Corrige la primera prueba contra la fuente; las demás
 saldrán iguales. Cose, encuaderna, registra.
 
-## 6. Preservación oral (mantras y versos de memoria)
+## 6. Preservación oral sencilla (mantras y pocos versos)
 
-El papel puede perderse por fuego, agua, robo o persecución; lo que está en la memoria viva
-del guardián viaja con él sin pesar nada y sobrevive aunque desaparezcan los ejemplares
-locales. A su vez, la memoria sola se desvía con las generaciones si no se contrasta con el
-texto escrito. Por eso el guardián combina ambos: **el papel fija el texto exacto y la boca
-lo mantiene vivo.**
+No hace falta memorizar capítulos enteros ni dominar la métrica sánscrita: basta algo
+breve y realista para cualquier persona de hoy (2–3 minutos), apoyado en lo que ya forma
+parte de la práctica diaria. El papel fija el texto exacto; la voz lo mantiene vivo y
+permite que viaje contigo incluso si se pierde el libro.
 
-### 6.A Núcleo oral común (obligatorio para todo guardián)
-Un conjunto breve (10–15 minutos de recitación) que todo guardián memoriza y transmite de
-viva voz:
+### Qué se memoriza (mínimo realista)
+1. **Mantras que ya se cantan:** *Pañca-tattva mahā-mantra*, *Hare Kṛṣṇa mahā-mantra* y
+   el *praṇāma* a Śrīla Prabhupāda (*nama oṁ viṣṇu-pādāya…*).
+2. **De 3 a 5 versos clave** [PENDIENTE: fijar cuáles; p. ej., *BG* 2.13, 9.34 y 18.66, o
+   tres versos centrales del libro custodiado].
+   - Quien pueda, los memoriza en sánscrito y en su idioma; si el sánscrito cuesta al
+     principio, basta empezar por la traducción fiel del libro e ir sumando el original
+     poco a poco.
+3. **Opcional (nunca obligatorio):** quien tenga facilidad puede añadir más versos (como
+   el *Śikṣāṣṭakam*), pero nadie queda fuera de ser guardián por no saber sánscrito de
+   memoria.
 
-1. **Mantras fundamentales:** *Pañca-tattva mahā-mantra*, *Hare Kṛṣṇa mahā-mantra* y
-   oraciones de *praṇāma* a Śrīla Prabhupāda y a la sucesión discipular (*guru-praṇāma*).
-2. **Oraciones y versos esenciales** [PENDIENTE: cerrar la lista exacta; candidatos:
-   invocación y Mantra 1 del *Śrī Īśopaniṣad*, *Śrī Śikṣāṣṭakam* (8 versos), *SB* 1.1.1 y
-   1.2.6, y selección breve de la *Bhagavad-gītā*, p. ej. 2.13, 2.20, 4.7–8, 9.22, 9.26,
-   9.34, 15.15, 18.65–66].
-
-Se prioriza el **sánscrito original** (*mūla*), porque la métrica (*chandas*) actúa como
-control natural contra cambios u omisiones de palabras, acompañado de su traducción o
-sentido esencial.
-
-### 6.B Memoria distribuida (opcional por red)
-Además del núcleo común, cada guardián puede memorizar un capítulo entero (p. ej., un
-capítulo de la *Bhagavad-gītā* o una sección fija del libro que custodia), de modo que entre
-varios guardianes de una misma zona exista respaldo oral de capítulos completos.
-
-### 6.C Cómo evitar la deriva oral (reglas de verificación)
-1. **Anclaje al papel:** El núcleo oral se repasa siempre mirando el libro de referencia al
-   menos una vez al año, cuidando vocales largas y cortas (*a/ā*, *i/ī*, *u/ū*) y
-   consonantes retroflejas o sibilantes (*ṭ ḍ ṇ ś ṣ*).
-2. **Cotejo oral en pareja:** En cada cotejo periódico (apartado 2.4) y en cada entrega a
-   un sucesor (apartado 3), un guardián recita de memoria mientras otro sigue palabra por
-   palabra en el ejemplar impreso; luego intercambian papeles.
-3. **Transmisión directa (*paramparā*):** No se aprende solo de un papel: el guardián
-   saliente lo recita con el entrante para transmitir la pronunciación, el ritmo y la
-   cadencia métrica.
-4. **Regla ante pérdida:** Si un desastre destruye los ejemplares locales antes de poder
-   reponerlos, el guardián pone por escrito su núcleo oral marcándolo claramente como
-   *«[reconstruido de memoria; pendiente de cotejo con ejemplar impreso]»* hasta que
-   pueda verificarse contra otro libro de la red (apartado 7).
+### Cómo se mantiene sin complicaciones
+1. **Al abrir el libro o en la práctica diaria:** recita estos pocos mantras y versos con
+   naturalidad, sin añadir rutinas aparte.
+2. **Comprobación una vez al año:** el mismo día de tu página de práctica (apartado 2.6),
+   recítalos mirando el libro para corregir cualquier palabra que la memoria haya cambiado.
+3. **De boca a oído al entregar el libro:** cuando pases el ejemplar a tu sucesor, dedicad
+   unos minutos a recitarlos juntos con el libro abierto.
+4. **Si se pierde el ejemplar:** si un desastre destruye los libros locales, escribe cuanto
+   antes los mantras y versos que recuerdes marcándolos como *«[de memoria; por
+   verificar]»* hasta cotejarlos con otro ejemplar (apartado 7).
 
 ## 7. Si faltan páginas o hay partes ilegibles
 
@@ -186,6 +172,6 @@ Fecha:
 Copista / impresor:
 Cotejado con (ejemplar n.º) por:
 Revisiones (fecha, estado, firma):
-Cotejo oral del núcleo común (fecha, verificador, firma):
+Entrega oral básica hecha (fecha, firma):
 Guardianes sucesivos (nombre, fecha de recepción):
 ```

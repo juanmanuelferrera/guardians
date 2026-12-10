@@ -14,8 +14,8 @@ Siguiente: fijar edición de referencia de la Bhagavad-gītā y hacer una págin
 ## Idea
 Preservar físicamente (no digital, no láser) los libros de Śrīla Prabhupāda mediante una
 cadena de guardianes de generación en generación, como llegó Cicerón hasta hoy,
-combinada con **preservación oral** (mantras y versos clave transmitidos de viva voz y
-cotejados periódicamente contra el ejemplar impreso).
+acompañada de una **preservación oral sencilla** (los mantras habituales y 3–5 versos
+clave transmitidos de boca a oído y repasados con el libro).
 
 ## Decidido
 - Un solo medio: papel de algodón/trapo, tinta de hollín (o carbón) con goma arábiga,
@@ -23,9 +23,10 @@ cotejados periódicamente contra el ejemplar impreso).
 - Piloto: Bhagavad-gītā (traducción y significado).
 - Ejemplares impresos hoy en papel permanente (offset o letterpress, no láser).
 - Guardián = custodio, verificador y transmisor (no copista), con plan B de copia a mano.
-- Preservación oral integrada: núcleo común obligatorio (mantras + versos clave en
-  sánscrito, donde la métrica ayuda a evitar errores) + memoria distribuida opcional por
-  capítulos, transmitida de viva voz al sucesor y cotejada contra el ejemplar impreso.
+- Preservación oral adaptada a las capacidades actuales: mantras que ya se cantan a diario
+  + solo 3–5 versos clave (en sánscrito si se puede, o en la traducción del libro),
+  repasados una vez al año con el ejemplar delante y transmitidos de viva voz al sucesor.
+  Más versos son siempre opcionales, nunca obligatorios.
 - Manual dentro de cada ejemplar: `MANUAL-DEL-GUARDIAN.md`.
 
 ## Pendiente (decisiones)
@@ -37,8 +38,7 @@ cotejados periódicamente contra el ejemplar impreso).
 5. ¿Copia a mano de la Gītā entera por guardián o repartida por capítulos? (estimación sin
    medir: 9 meses–1,5 años por la entera).
 6. Devanagari: en la base impresa; si no hay imprenta, un grupo de copistas lo traza.
-7. Lista exacta del núcleo oral común (mantras y versos) y si se incluye memoria
-   distribuida por capítulos en el registro de la red.
+7. Elegir los 3–5 versos clave concretos del mínimo oral común.
 
 ## Sin probar
 - Receta de tinta de hollín y su envejecimiento.
