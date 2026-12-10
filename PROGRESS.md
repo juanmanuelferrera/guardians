@@ -4,7 +4,7 @@ Estado: proceso simplificado a 4 pasos sencillos y una hoja imprimible de 1 pág
 Siguiente: probar el alta y verificación con los primeros guardianes.
 
 ## Idea
-Conservar libros físicos originales de Śrīla Prabhupāda en casas reales de devotos, pasando cada ejemplar a un sucesor nombrado, con el medallón de níquel (`medallion.vedabase.cc`) como base metálica inalterable.
+Red descentralizada y sin jerarquías para conservar libros físicos originales de Śrīla Prabhupāda en casas reales, confiando en que la buena gente lo hará (sin dirección ni registro central, porque en cuanto entra la jerarquía la naturaleza humana lo estropea), pasando cada ejemplar a un sucesor y con el medallón de níquel (`medallion.vedabase.cc`) como base metálica inalterable.
 
 ## Modelo simplificado (10-dic-2026)
 1. **Cada guardián consigue su libro** (edición original pre-1978, reimpresión fiel o impresión desde `vedabase.cc`).

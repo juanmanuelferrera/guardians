@@ -1,6 +1,6 @@
 # Hoja del Guardián
 
-Guarda esta hoja dentro de tu libro. No hay registro central ni dirección central: en cuanto arrancan los primeros guardianes, el movimiento funciona por sí solo de persona a persona.
+Guarda esta hoja dentro de tu libro. Es una red descentralizada, sin jerarquías ni registro central: confiamos en que la buena gente lo hará, porque en cuanto se introduce jerarquía la naturaleza humana lo estropea todo.
 
 ## Los 4 pasos
 

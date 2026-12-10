@@ -1,25 +1,28 @@
 # Guardians — Paper & Oral Preservation of Śrīla Prabhupāda’s Books
 
-A simple, non-digital chain of human custodians preserving Śrīla Prabhupāda’s original books on permanent paper across generations, anchored by the immutable [Vedabase Nickel Medallion](https://medallion.vedabase.cc) and paired with a realistic 2–3 minute oral core.
+A decentralized, non-hierarchical network of people preserving Śrīla Prabhupāda’s original printed books in real homes across generations—trusting good people to carry it forward without central control, anchored by the immutable [Vedabase Nickel Medallion](https://medallion.vedabase.cc).
 
 - **Website:** https://guardians.vedabase.cc
 - **Repository:** https://github.com/juanmanuelferrera/guardians
 
-## Why three layers
+## How it works
 
-1. **The Nickel Medallion (multi-millennia anchor):** 2.8 cm solid nickel disc physically engraved character-by-character with Śrīla Prabhupāda’s 22 original books (readable under a 400× optical microscope). It cannot be silently altered and survives millennia without electricity.
-2. **Permanent Paper Books (human-readable chain):** Cotton or acid-free permanent paper (ISO 9706) printed in offset or letterpress with pigment ink (never laser toner), with hand-copying in soot/gum-arabic ink and reed pens as a printer-free fallback.
-3. **Simple Oral Core (living memory):** Daily mantras (*Pañca-tattva*, *Hare Kṛṣṇa mahā-mantra*, Śrīla Prabhupāda’s *praṇāma*) plus 3–5 key verses reviewed annually against the printed book and passed mouth-to-ear to the successor.
+1. **Get an original printed book:** an unedited printing from Śrīla Prabhupāda’s time, a verified faithful reprint, or a local print from `vedabase.cc`.
+2. **Check the edition & tuck the 1-page sheet inside:** another Guardian checks your copy in person (emailing 2–3 photos is only temporary at launch until local guardians exist).
+3. **Keep it safe & open it once a year:** dry place out of direct sun; check the pages and recite daily mantras + 3–5 favorite verses with the book open.
+4. **Pass it on — and welcome others:** name your successor, never sell or throw the book away, and once your own copy is checked you can check another person’s copy too.
+
+Beneath the paper layer sits the immutable [Vedabase Nickel Medallion](https://medallion.vedabase.cc) (2.6 cm *Bhagavad-gītā* disc and 2.8 cm double-sided 22-book disc) as the multi-millennia reference whenever a reading is in doubt.
 
 ## Contents
 
 | File | Description |
 |---|---|
-| `index.html` | Self-contained bilingual (EN/ES) overview and Guardian enrollment card (no build step, no backend). |
-| `manual.html` | Bilingual (EN/ES) web edition of the Guardian’s Manual (printable). |
-| `GUARDIAN-MANUAL.md` | Draft 1 of the Guardian’s Manual (English). |
-| `MANUAL-DEL-GUARDIAN.md` | Draft 1 of the Guardian’s Manual (Spanish). |
-| `PROGRESS.md` | Current pilot status, open decisions, and next steps. |
+| `index.html` | Self-contained bilingual (EN/ES) overview with 4 illustrated steps and initial photo-check form. |
+| `manual.html` | Bilingual (EN/ES), printable 1-page Guardian’s Sheet (`/manual`). |
+| `GUARDIAN-MANUAL.md` | 1-page Guardian’s Sheet (English). |
+| `MANUAL-DEL-GUARDIAN.md` | 1-page Guardian’s Sheet (Spanish). |
+| `PROGRESS.md` | Current status and simplified model notes. |
 
 ## Usage & deployment
 

@@ -1,6 +1,6 @@
 # Guardian’s Sheet
 
-Keep this one-page sheet inside your book. There is no central registry and no central control: once the first guardians are started, the movement runs completely on its own from person to person.
+Keep this one-page sheet inside your book. This is a decentralized network with no hierarchy and no central registry—built on trusting good people to carry it forward, because as soon as hierarchy is introduced, human nature ruins it.
 
 ## The 4 Steps
 
