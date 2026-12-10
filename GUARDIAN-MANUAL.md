@@ -7,7 +7,7 @@ Keep this one-page sheet inside your book. This is a decentralized network with 
 1. **Get an original book.** Keep any physical printing up to 1977 (English, Spanish, etc.) or a faithful reprint of that original text (such as local prints from `vedabase.cc`)—not later revised editions.
 2. **Verify it and keep this sheet inside.**
    - **If another Guardian invited you:** they check your book in person, recite a few verses with you, and sign their name below—no email needed. *(If you are inheriting their book, simply write your name on the sheet already inside.)*
-   - **If you are the first in your area:** email 2–3 photos of the cover, copyright page, and an inside page to `jaganat@mail.com` just to get started, then invite someone near you when you can.
+   - **If you are the first in your area:** send 2–3 photos of the cover, copyright page, and an inside page via Telegram (`t.me/vedabaseoriginal`) or email to `jaganat@mail.com` just to get started, then invite someone near you when you can.
 3. **Keep it safe and open it once a year.** Store the book in a dry place out of direct sun, and handle it gently. Once a year, check its pages and recite your daily mantras plus 3–5 favorite verses with the book open.
 4. **Pass it on — and welcome others.** Choose who receives your book after you and let your family know. **Never sell or throw the book away.** Once your book has been checked, you can check another person’s copy too: confirm their edition is unedited, recite a few verses together, sign their sheet, and stay in touch.
 

@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guardianes — Conserva vivo un libro original</title>
+  <meta name="description" content="4 pasos sencillos para conservar los libros originales de Śrīla Prabhupāda en casas reales, con un ejemplar físico, una hoja de 1 página y el medallón de níquel.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://guardians.vedabase.cc/es/">
+  <meta property="og:title" content="Guardianes — Conserva vivo un libro original">
+  <meta property="og:description" content="Consigue un ejemplar impreso original, verifícalo con fotos rápidas, guarda la hoja de 1 página dentro y pásalo.">
+  <meta property="og:image" content="https://guardians.vedabase.cc/images/hero-book.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --espresso: #14110e;
+      --paper: #f5f1e8;
+      --paper-warm: #ebe4d5;
+      --surface: #fcfaf5;
+      --ink: #171411;
+      --ink-soft: #544d44;
+      --ink-faint: #7d7365;
+      --ivory: #f3ede0;
+      --ivory-soft: #c4baaa;
+      --brass: #c49a5b;
+      --rubric: #8f2d14;
+      --rubric-dark: #6f210d;
+      --rule-light: #d7cebd;
+      --rule-dark: rgba(243, 237, 224, 0.14);
+      --ok: #205737;
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    a {
+      color: var(--rubric);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+    a:hover { color: var(--ink); }
+
+    /* ── HERO ── */
+    .hero-zone {
+      background:
+        radial-gradient(ellipse 70% 60% at 75% 35%, rgba(196, 154, 91, 0.13) 0%, transparent 65%),
+        linear-gradient(180deg, #120f0c 0%, var(--espresso) 100%);
+      color: var(--ivory);
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule-dark);
+    }
+
+    .wordmark {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--ivory);
+      text-decoration: none;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.875rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--ivory-soft);
+      text-decoration: none;
+    }
+    .nav-links a:hover { color: #fff; }
+
+    .lang-switch {
+      display: flex;
+      gap: 10px;
+      padding-left: 18px;
+      border-left: 1px solid var(--rule-dark);
+    }
+
+    .lang-switch button {
+      background: none;
+      border: 0;
+      padding: 2px 0;
+      font: inherit;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: #8f8577;
+      cursor: pointer;
+    }
+
+    .lang-switch button[aria-pressed="true"] {
+      color: var(--ivory);
+      border-bottom: 1.5px solid var(--brass);
+    }
+
+    .hero {
+      padding: 60px 0 72px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+      gap: 52px;
+      align-items: center;
+    }
+
+    .kicker {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(2.3rem, 4.4vw, 3.4rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin: 0 0 20px;
+      color: #faf6ee;
+      text-wrap: balance;
+    }
+
+    .hero-copy {
+      font-size: 1.05rem;
+      color: var(--ivory-soft);
+      max-width: 48ch;
+      margin: 0 0 30px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 24px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-brass {
+      background: var(--brass);
+      color: #14110e;
+      font-weight: 600;
+    }
+    .btn-brass:hover {
+      background: #d8af71;
+      color: #14110e;
+    }
+
+    .btn-dark-outline {
+      background: transparent;
+      color: var(--ivory);
+      border-color: rgba(243, 237, 224, 0.32);
+    }
+    .btn-dark-outline:hover {
+      border-color: var(--ivory);
+      color: #fff;
+    }
+
+    .hero-frame { margin: 0; }
+
+    .hero-img-wrap {
+      border: 1px solid rgba(196, 154, 91, 0.28);
+      box-shadow: 0 26px 56px rgba(0, 0, 0, 0.52);
+      overflow: hidden;
+      background: #0d0b09;
+    }
+
+    .hero-img-wrap img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: #9e9383;
+    }
+
+    /* ── 4 ILLUSTRATED STEPS ── */
+    .steps-section {
+      padding: 80px 0 84px;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .section-top {
+      max-width: 680px;
+      margin-bottom: 44px;
+    }
+
+    .section-num {
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--rubric);
+      margin-bottom: 10px;
+    }
+
+    .section-top h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.2vw, 2.5rem);
+      line-height: 1.12;
+      margin: 0 0 12px;
+    }
+
+    .section-top p {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 1.02rem;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--rule-light);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .step-illus {
+      background: var(--paper-warm);
+      border-bottom: 1px solid var(--rule-light);
+      padding: 26px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 4 / 3;
+    }
+
+    .step-illus svg {
+      width: 100%;
+      max-width: 170px;
+      height: auto;
+      display: block;
+    }
+
+    .step-body {
+      padding: 22px 22px 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .step-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--rubric);
+      margin-bottom: 8px;
+    }
+
+    .step-body h3 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 1.28rem;
+      line-height: 1.22;
+      margin: 0 0 10px;
+    }
+
+    .step-body p {
+      margin: 0;
+      color: var(--ink-soft);
+      font-size: 0.93rem;
+      line-height: 1.6;
+    }
+
+    .sheet-bar {
+      margin-top: 34px;
+      padding: 22px 26px;
+      background: var(--surface);
+      border: 1px solid var(--rule-light);
+      border-left: 3px solid var(--rubric);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .sheet-bar p {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      max-width: 62ch;
+    }
+
+    .sheet-bar strong { color: var(--ink); }
+
+    .btn-light-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: #b7ac99;
+    }
+    .btn-light-outline:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    /* ── MEDALLION ANCHOR BAND ── */
+    .medallion-section {
+      padding: 76px 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .medallion-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 52px;
+      align-items: center;
+    }
+
+    .medallion-photos {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .medallion-photos figure {
+      margin: 0;
+      border: 1px solid var(--rule-light);
+      background: var(--paper);
+      padding: 10px;
+    }
+
+    .medallion-photos img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+
+    .medallion-photos figcaption {
+      margin-top: 8px;
+      font-size: 0.78rem;
+      color: var(--ink-soft);
+    }
+
+    .medallion-copy h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.85rem, 3vw, 2.35rem);
+      line-height: 1.15;
+      margin: 0 0 16px;
+    }
+
+    .medallion-copy p {
+      margin: 0 0 16px;
+      color: var(--ink-soft);
+      font-size: 0.98rem;
+    }
+
+    .medallion-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+      font-size: 0.92rem;
+    }
+
+    /* ── ENROL BAND ── */
+    .enrol-zone {
+      background: var(--espresso);
+      color: var(--ivory);
+      padding: 80px 0;
+    }
+
+    .enrol-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.44fr) minmax(0, 0.56fr);
+      gap: 56px;
+      align-items: start;
+    }
+
+    .enrol-zone .section-num { color: var(--brass); }
+
+    .enrol-zone h2 {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 3.2vw, 2.45rem);
+      line-height: 1.12;
+      margin: 0 0 16px;
+      color: #faf6ee;
+    }
+
+    .enrol-zone p {
+      color: var(--ivory-soft);
+      font-size: 0.97rem;
+      margin: 0 0 14px;
+      line-height: 1.68;
+    }
+
+    .simple-bullets {
+      margin-top: 24px;
+      border-top: 1px solid var(--rule-dark);
+      padding-top: 18px;
+      display: grid;
+      gap: 9px;
+      font-size: 0.88rem;
+      color: #a99f90;
+    }
+
+    .form-panel {
+      background: var(--surface);
+      color: var(--ink);
+      padding: 34px;
+      border: 1px solid rgba(196, 154, 91, 0.35);
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.4);
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .field { margin-bottom: 16px; }
+
+    .field label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c9bfae;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      font-size: 0.94rem;
+      border-radius: 0;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: 2px solid var(--rubric);
+      outline-offset: -1px;
+      border-color: var(--rubric);
+    }
+
+    .pledge {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin: 6px 0 20px;
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      cursor: pointer;
+    }
+
+    .pledge input {
+      margin-top: 3px;
+      flex: 0 0 auto;
+    }
+
+    .form-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .btn-rubric {
+      background: var(--rubric);
+      color: #fff;
+      border-color: var(--rubric);
+    }
+    .btn-rubric:hover {
+      background: var(--rubric-dark);
+      border-color: var(--rubric-dark);
+      color: #fff;
+    }
+
+    .status-msg {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--ok);
+      min-height: 1.3em;
+    }
+
+    .form-note {
+      margin: 10px 0 0;
+      font-size: 0.8rem;
+      color: var(--ink-faint);
+    }
+
+    footer {
+      background: #0f0c0a;
+      color: #9e9383;
+      border-top: 1px solid var(--rule-dark);
+      padding: 26px 0 40px;
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: var(--ivory-soft);
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 1020px) {
+      .steps-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .hero,
+      .medallion-grid,
+      .enrol-grid {
+        grid-template-columns: 1fr;
+        gap: 34px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 40px 0 54px; }
+      .steps-section,
+      .medallion-section,
+      .enrol-zone { padding: 54px 0; }
+      .steps-grid,
+      .medallion-photos,
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+      .form-panel { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero-zone">
+    <header>
+      <div class="container topbar">
+        <a href="#top" class="wordmark" data-i18n="brand">Guardians</a>
+        <div class="nav-group">
+          <nav class="nav-links" aria-label="Primary">
+            <a href="#steps" data-i18n="navSteps">4 Steps</a>
+            <a href="#medallion" data-i18n="navMedallion">Medallion</a>
+            <a href="#enrol" data-i18n="navEnrol">Start</a>
+          </nav>
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" id="btn-en" aria-pressed="true">EN</button>
+            <button type="button" id="btn-es" aria-pressed="false">ES</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container">
+      <section class="hero" id="top">
+        <div>
+          <div class="kicker" data-i18n="heroKicker">Simple Physical Preservation</div>
+          <h1 data-i18n="heroTitle">Keep an original book of Śrīla Prabhupāda—and pass it on.</h1>
+          <p class="hero-copy" data-i18n="heroLead">
+            Digital files get lost and online texts change. Classical books survived for centuries because ordinary people simply kept a real copy at home, checked it, and made sure someone received it after them.
+          </p>
+          <div class="hero-actions">
+            <a href="#enrol" class="btn btn-brass" data-i18n="heroCta">Start with your book</a>
+            <a href="../manual.html?lang=es" id="hero-manual-link" class="btn btn-dark-outline" data-i18n="heroManual">1-page sheet</a>
+          </div>
+        </div>
+
+        <figure class="hero-frame">
+          <div class="hero-img-wrap">
+            <img src="../images/hero-book.jpg" alt="Clothbound printed hardcover books beside a wooden keepsake box on a shelf" loading="eager">
+          </div>
+          <figcaption class="hero-caption" data-i18n="heroCap">
+            A physical book in ordinary hands needs no servers, batteries, or central registry.
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+  </div>
+
+  <main>
+    <section class="steps-section" id="steps">
+      <div class="container">
+        <div class="section-top">
+          <div class="section-num" data-i18n="s1Num">How it works</div>
+          <h2 data-i18n="s1Title">Four simple steps anyone can do.</h2>
+          <p data-i18n="s1Lead">
+            A decentralized network with no hierarchy and no central registry. We trust good people will do it—because as soon as hierarchy is introduced, human nature ruins it.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <article class="step-card">
+            <div class="step-illus" aria-hidden="true">
+              <svg viewBox="0 0 180 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="34" y="24" width="96" height="88" rx="3" fill="#fcfaf5" stroke="#171411" stroke-width="2"/>
+                <path d="M48 24V112" stroke="#8f2d14" stroke-width="2"/>
+                <rect x="60" y="42" width="54" height="30" stroke="#c49a5b" stroke-width="1.5"/>
+                <line x1="68" y1="53" x2="106" y2="53" stroke="#171411" stroke-width="1.5"/>
+                <line x1="74" y1="61" x2="100" y2="61" stroke="#7d7365" stroke-width="1.5"/>
+                <path d="M106 112V124L112 119L118 124V112" fill="#8f2d14" stroke="#8f2d14" stroke-width="1.2"/>
+                <path d="M130 30L142 36V116L130 112" stroke="#171411" stroke-width="1.8" fill="#dfd5c3"/>
+              </svg>
+            </div>
+            <div class="step-body">
+              <div class="step-tag" data-i18n="st1Tag">Step 01</div>
+              <h3 data-i18n="st1T">Get an original book</h3>
+              <p data-i18n="st1D">Any printing up to 1977 (in English, Spanish, etc.) or a faithful reprint of that original text (such as copies from vedabase.cc)—not later revised editions.</p>
+            </div>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="step-card">
+            <div class="step-illus" aria-hidden="true">
+              <svg viewBox="0 0 180 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M22 36C44 30 68 32 90 42C112 32 136 30 158 36V106C136 100 112 102 90 110C68 102 44 100 22 106V36Z" fill="#fcfaf5" stroke="#171411" stroke-width="2"/>
+                <line x1="90" y1="42" x2="90" y2="110" stroke="#171411" stroke-width="1.6"/>
+                <line x1="36" y1="54" x2="76" y2="54" stroke="#7d7365" stroke-width="1.5"/>
+                <line x1="36" y1="65" x2="76" y2="65" stroke="#7d7365" stroke-width="1.5"/>
+                <line x1="36" y1="76" x2="70" y2="76" stroke="#7d7365" stroke-width="1.5"/>
+                <rect x="104" y="48" width="38" height="48" fill="#f5f1e8" stroke="#8f2d14" stroke-width="1.8"/>
+                <path d="M115 72L121 78L133 64" stroke="#8f2d14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="step-body">
+              <div class="step-tag" data-i18n="st2Tag">Step 02</div>
+              <h3 data-i18n="st2T">Quick check &amp; 1-page sheet</h3>
+              <p data-i18n="st2D">If a Guardian near you invited you, they verify your book in person—no email needed. Only if you are the first in your area, send 2–3 photos to start.</p>
+            </div>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="step-card">
+            <div class="step-illus" aria-hidden="true">
+              <svg viewBox="0 0 180 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="30" y="54" width="120" height="58" fill="#fcfaf5" stroke="#171411" stroke-width="2"/>
+                <rect x="24" y="42" width="132" height="14" fill="#dfd5c3" stroke="#171411" stroke-width="2"/>
+                <rect x="78" y="56" width="24" height="11" rx="2" fill="#c49a5b" stroke="#171411" stroke-width="1.4"/>
+                <path d="M62 24C62 19 68 17 72 20M118 24C118 19 112 17 108 20" stroke="#8f2d14" stroke-width="1.6" stroke-linecap="round"/>
+                <circle cx="90" cy="24" r="6" stroke="#8f2d14" stroke-width="1.6"/>
+                <line x1="46" y1="84" x2="134" y2="84" stroke="#c49a5b" stroke-width="1.4"/>
+              </svg>
+            </div>
+            <div class="step-body">
+              <div class="step-tag" data-i18n="st3Tag">Step 03</div>
+              <h3 data-i18n="st3T">Keep safe &amp; 3 min a year</h3>
+              <p data-i18n="st3D">Keep it dry and out of direct sun. Once a year, check its condition and recite daily mantras + 3–5 verses looking at the book.</p>
+            </div>
+          </article>
+
+          <!-- Step 4 -->
+          <article class="step-card">
+            <div class="step-illus" aria-hidden="true">
+              <svg viewBox="0 0 180 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="52" y="28" width="76" height="58" rx="2" fill="#fcfaf5" stroke="#171411" stroke-width="2"/>
+                <line x1="64" y1="28" x2="64" y2="86" stroke="#8f2d14" stroke-width="2"/>
+                <path d="M22 92H64C70 92 75 96 78 102H32" stroke="#171411" stroke-width="2" stroke-linecap="round"/>
+                <path d="M158 76H116C110 76 105 80 102 86H148" stroke="#171411" stroke-width="2" stroke-linecap="round"/>
+                <path d="M78 102H112" stroke="#8f2d14" stroke-width="2" stroke-linecap="round"/>
+                <path d="M106 96L113 102L106 108" stroke="#8f2d14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="step-body">
+              <div class="step-tag" data-i18n="st4Tag">Step 04</div>
+              <h3 data-i18n="st4T">Pass it on &amp; invite others</h3>
+              <p data-i18n="st4D">Name who receives your book after you. Once your book has been checked, you can check another person’s copy and make them a Guardian with this same 1-page sheet.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="sheet-bar">
+          <p data-i18n="sheetNote">
+            <strong>Everything fits on 1 printed sheet.</strong> No long manual, no central registry, and no hand-copying required (hand-copying is only an emergency fallback if printing stops existing).
+          </p>
+          <a href="../manual.html?lang=es" id="bar-manual-link" class="btn btn-light-outline" data-i18n="sheetBtn">Read / print 1-page sheet</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="medallion-section" id="medallion">
+      <div class="container medallion-grid">
+        <div class="medallion-photos">
+          <figure>
+            <img src="../images/medallion-angle.jpg" alt="Original Bhagavad-gita edition engraved on a 2.6 cm nickel disc" loading="lazy">
+            <figcaption data-i18n="medCap1">Original Bhagavad-gītā in a 2.6 cm nickel medallion</figcaption>
+          </figure>
+          <figure>
+            <img src="../images/medallion-master.jpg" alt="22 original books engraved on a double-sided 2.8 cm nickel disc" loading="lazy">
+            <figcaption data-i18n="medCap2">22 original books on a double-sided 2.8 cm nickel disc</figcaption>
+          </figure>
+        </div>
+
+        <div class="medallion-copy">
+          <div class="section-num" data-i18n="s2Num">The Unalterable Reference</div>
+          <h2 data-i18n="s2Title">Backed by the nickel medallion for millennia.</h2>
+          <p data-i18n="s2P1">
+            Paper is for everyday human reading. Underneath it sits the Vedabase Nickel Medallion: Śrīla Prabhupāda’s 22 original books physically engraved character by character into solid metal, built to last 10,000 years without electricity.
+          </p>
+          <p data-i18n="s2P2">
+            It cannot be silently edited. Whenever any doubt ever arises about a word across generations, the medallion (and existing verified paper copies) settles the original reading.
+          </p>
+          <div class="medallion-links">
+            <a href="https://medallion.vedabase.cc" target="_blank" rel="noopener" data-i18n="medL1">See the medallion project ↗</a>
+            <a href="https://vedabase.cc/media/medallion/zoom/vedabase-medallion.html" target="_blank" rel="noopener" data-i18n="medL2">Explore the actual disc ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="enrol-zone" id="enrol">
+      <div class="container enrol-grid">
+        <div>
+          <div class="section-num" data-i18n="s3Num">Launch · Temporary First Step</div>
+          <h2 data-i18n="s3Title">Show your book to start the chain.</h2>
+          <p data-i18n="s3P1">
+            If another Guardian near you already checked your book and signed your sheet, you are already a Guardian—no need to send anything here.
+          </p>
+          <p data-i18n="s3P2">
+            If you are starting on your own with no Guardians nearby yet, send your details and 2–3 photos of your book (cover, copyright page, and an inside page) to get the chain moving in your area.
+          </p>
+          <div class="simple-bullets">
+            <span data-i18n="f1">• Decentralized network: no hierarchy, no leaders, no central registry</span>
+            <span data-i18n="f2">• Trust good people: anyone with a checked book can welcome the next</span>
+            <span data-i18n="f3">• Temporary launch check: photos only to seed the first guardians</span>
+          </div>
+        </div>
+
+        <div class="form-panel">
+          <form id="enroll-form">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="name" data-i18n="fName">Name (or initiated name)</label>
+                <input id="name" name="name" type="text" required>
+              </div>
+              <div class="field">
+                <label for="location" data-i18n="fLocation">City and country</label>
+                <input id="location" name="location" type="text" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="contact" data-i18n="fContact">Email, Signal, or Telegram</label>
+              <input id="contact" name="contact" type="text" required>
+            </div>
+            <div class="field">
+              <label for="role" data-i18n="fRole">Which book do you have (or plan to get)?</label>
+              <select id="role" name="role">
+                <option value="I already have an original pre-1978 edition to verify" data-i18n="r1">I already have an original pre-1978 edition to verify</option>
+                <option value="I have a faithful reprint to verify" data-i18n="r2">I have a faithful reprint to verify</option>
+                <option value="I plan to get or print a copy from vedabase.cc" data-i18n="r3">I plan to get or print a copy from vedabase.cc</option>
+                <option value="I want to help connect guardians locally" data-i18n="r4">I want to help connect guardians in my area</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="notes" data-i18n="fNotes">Book title, publisher/year, or questions (optional)</label>
+              <textarea id="notes" name="notes" rows="3"></textarea>
+            </div>
+            <label class="pledge">
+              <input id="pledge" type="checkbox" required>
+              <span data-i18n="fPledge">I will keep the book safe, check the short 3-minute oral verses once a year, name a successor, and never sell or discard the book.</span>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-rubric" data-i18n="btnSend">Open email to verify</button>
+              <a href="https://t.me/vedabaseoriginal" target="_blank" rel="noopener" id="btn-telegram" class="btn btn-light-outline" data-i18n="btnTelegram">Telegram ↗</a>
+              <button type="button" id="btn-copy" class="btn btn-light-outline" data-i18n="btnCopy">Copy card</button>
+            </div>
+            <div id="status-msg" class="status-msg" role="status" aria-live="polite"></div>
+            <p class="form-note" data-i18n="formHelp">
+              Send your photos via Telegram (@vedabaseoriginal) or “Open email” (jaganat@mail.com). Attach the cover, copyright page, and 1–2 pages.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span data-i18n="footerLeft">Guardians · Simple Physical &amp; Oral Preservation</span>
+      <div class="footer-links">
+        <a href="../manual.html?lang=es" id="footer-manual-link" data-i18n="footerManual">1-page sheet</a>
+        <a href="https://medallion.vedabase.cc" target="_blank" rel="noopener" data-i18n="footerMedallion">Medallion</a>
+        <a href="../PROGRESS.md" data-i18n="footerProgress">Progress</a>
+        <a href="https://github.com/juanmanuelferrera/guardians" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const ENROLL_EMAIL = "jaganat@mail.com";
+
+      const dict = {
+        en: {
+          brand: "Guardians",
+          navSteps: "4 Steps",
+          navMedallion: "Medallion",
+          navEnrol: "Start",
+          heroKicker: "Simple Physical Preservation",
+          heroTitle: "Keep an original book of Śrīla Prabhupāda—and pass it on.",
+          heroLead: "Digital files get lost and online texts change. Classical books survived for centuries because ordinary people simply kept a real copy at home, checked it, and made sure someone received it after them.",
+          heroCta: "Start with your book",
+          heroManual: "1-page sheet",
+          heroCap: "A physical book in ordinary hands needs no servers, batteries, or central registry.",
+          s1Num: "How it works",
+          s1Title: "Four simple steps anyone can do.",
+          s1Lead: "A decentralized network with no hierarchy and no central registry. We trust good people will do it—because as soon as hierarchy is introduced, human nature ruins it.",
+          st1Tag: "Step 01",
+          st1T: "Get an original book",
+          st1D: "Any printing up to 1977 (in English, Spanish, etc.) or a faithful reprint of that original text (such as copies from vedabase.cc)—not later revised editions.",
+          st2Tag: "Step 02",
+          st2T: "Quick check & 1-page sheet",
+          st2D: "If a Guardian near you invited you, they verify your book in person—no email needed. Only if you are the first in your area, send 2–3 photos to start.",
+          st3Tag: "Step 03",
+          st3T: "Keep safe & 3 min a year",
+          st3D: "Keep it dry and out of direct sun. Once a year, check its condition and recite daily mantras + 3–5 verses looking at the book.",
+          st4Tag: "Step 04",
+          st4T: "Pass it on & invite others",
+          st4D: "Name who receives your book after you. Once your book has been checked, you can check another person’s copy and make them a Guardian with this same 1-page sheet.",
+          sheetNote: "Everything fits on 1 printed sheet. No long manual, no central registry, and no hand-copying required (hand-copying is only an emergency fallback if printing stops existing).",
+          sheetBtn: "Read / print 1-page sheet",
+          medCap1: "Original Bhagavad-gītā in a 2.6 cm nickel medallion",
+          medCap2: "22 original books on a double-sided 2.8 cm nickel disc",
+          s2Num: "The Unalterable Reference",
+          s2Title: "Backed by the nickel medallion for millennia.",
+          s2P1: "Paper is for everyday human reading. Underneath it sits the Vedabase Nickel Medallion: Śrīla Prabhupāda’s 22 original books physically engraved character by character into a double-sided 2.8 cm nickel disc (alongside the 2.6 cm original Bhagavad-gītā disc), built to last 10,000 years without electricity.",
+          s2P2: "It cannot be silently edited. Whenever any doubt ever arises about a word across generations, the medallion (and existing verified paper copies) settles the original reading.",
+          medL1: "See the medallion project ↗",
+          medL2: "Explore the actual disc ↗",
+          s3Num: "Launch · Temporary First Step",
+          s3Title: "Show your book to start the chain.",
+          s3P1: "If another Guardian near you already checked your book and signed your sheet, you are already a Guardian—no need to send anything here.",
+          s3P2: "If you are starting on your own with no Guardians nearby yet, send your details and 2–3 photos of your book (cover, copyright page, and an inside page) to get the chain moving in your area.",
+          f1: "• Decentralized network: no hierarchy, no leaders, no central registry",
+          f2: "• Trust good people: anyone with a checked book can welcome the next",
+          f3: "• Temporary launch check: photos only to seed the first guardians",
+          fName: "Name (or initiated name)",
+          fLocation: "City and country",
+          fContact: "Email, Signal, or Telegram",
+          fRole: "Which book do you have (or plan to get)?",
+          r1: "I already have an original pre-1978 edition to verify",
+          r2: "I have a faithful reprint to verify",
+          r3: "I plan to get or print a copy from vedabase.cc",
+          r4: "I want to help connect guardians in my area",
+          fNotes: "Book title, publisher/year, or questions (optional)",
+          fPledge: "I will keep the book safe, check the short 3-minute oral verses once a year, name a successor, and never sell or discard the book.",
+          btnSend: "Open email to verify",
+          btnTelegram: "Telegram ↗",
+          btnCopy: "Copy card",
+          formHelp: "Send your photos via Telegram (@vedabaseoriginal) or “Open email” (jaganat@mail.com). Attach the cover, copyright page, and 1–2 pages.",
+          footerLeft: "Guardians · Simple Physical & Oral Preservation",
+          footerManual: "1-page sheet",
+          footerMedallion: "Medallion",
+          footerProgress: "Progress",
+          copied: "Copied to clipboard. Send it to " + ENROLL_EMAIL + " with photos of your book.",
+          needFields: "Please enter your name, city/country, and contact first."
+        },
+        es: {
+          brand: "Guardianes",
+          navSteps: "4 pasos",
+          navMedallion: "Medallón",
+          navEnrol: "Empezar",
+          heroKicker: "Preservación sencilla en papel",
+          heroTitle: "Cuida un ejemplar original de Śrīla Prabhupāda y pásalo a otro.",
+          heroLead: "Los archivos digitales se pierden y los textos en línea cambian. Los libros antiguos duraron siglos porque gente común simplemente guardó un ejemplar real en casa, lo comprobó y se aseguró de pasárselo a alguien.",
+          heroCta: "Empezar con tu libro",
+          heroManual: "Hoja de 1 página",
+          heroCap: "Un libro físico en manos normales no necesita servidores, baterías ni registro central.",
+          s1Num: "Cómo funciona",
+          s1Title: "Cuatro pasos sencillos al alcance de cualquiera.",
+          s1Lead: "Una red descentralizada, sin jerarquías ni registro central. Confiamos en que la buena gente lo hará, porque en cuanto entra la jerarquía la naturaleza humana lo estropea.",
+          st1Tag: "Paso 01",
+          st1T: "Consigue un libro original",
+          st1D: "Cualquier edición impresa hasta 1977 (en inglés, español, etc.) o reimpresión fiel de ese texto original (como las de vedabase.cc), no ediciones revisadas posteriores.",
+          st2Tag: "Paso 02",
+          st2T: "Verificación y hoja de 1 página",
+          st2D: "Si te invitó un guardián cercano, él mismo verifica tu libro sin mandar correos. Solo si eres el primero en tu zona, envía 2–3 fotos para arrancar.",
+          st3Tag: "Paso 03",
+          st3T: "Guárdalo bien y 3 min al año",
+          st3D: "Mantenlo seco y sin sol directo. Una vez al año revisa su estado y recita tus mantras diarios + 3–5 versos mirando el libro.",
+          st4Tag: "Paso 04",
+          st4T: "Pásalo e invita a otros",
+          st4D: "Nombra quién heredará tu libro. Una vez comprobado tu ejemplar, tú mismo puedes revisar el libro de otra persona y hacerla guardián con esta misma hoja.",
+          sheetNote: "Todo cabe en 1 hoja impresa. Sin manuales largos, sin registro central y sin obligación de copiar a mano (eso solo sería en emergencia sin imprentas).",
+          sheetBtn: "Leer / imprimir hoja de 1 página",
+          medCap1: "Bhagavad-gītā original en un medallón de níquel de 2,6 cm",
+          medCap2: "22 libros originales en un disco de níquel de doble cara de 2,8 cm",
+          s2Num: "La referencia inalterable",
+          s2Title: "Respaldado por el medallón de níquel durante milenios.",
+          s2P1: "El papel sirve para leer en la vida diaria. Por debajo está el Medallón de Níquel de Vedabase: los 22 libros originales de Śrīla Prabhupāda grabados carácter a carácter en un disco de níquel de doble cara de 2,8 cm (junto al disco de 2,6 cm con la Bhagavad-gītā original), hecho para durar 10.000 años sin electricidad.",
+          s2P2: "No se puede modificar en silencio. Si alguna vez surge duda sobre una palabra entre generaciones, el medallón (y las copias verificadas en papel) fija la lectura original.",
+          medL1: "Ver el proyecto del medallón ↗",
+          medL2: "Explorar el disco real ↗",
+          s3Num: "Arranque · Paso inicial temporal",
+          s3Title: "Muestra tu libro para arrancar la cadena.",
+          s3P1: "Si otro guardián ya revisó tu libro y firmó tu hoja de 1 página, ya eres guardián y no tienes que enviar nada aquí.",
+          s3P2: "Si empiezas por tu cuenta y aún no hay guardianes cerca, envía tus datos y 2–3 fotos del libro (portada, página legal y una página interior) para arrancar la cadena en tu zona.",
+          f1: "• Red descentralizada: sin jerarquías, sin jefes ni registro central",
+          f2: "• Confianza en la buena gente: cualquiera con su libro comprobado suma al siguiente",
+          f3: "• Check temporal de arranque: fotos solo para iniciar los primeros guardianes",
+          fName: "Nombre (o nombre iniciado)",
+          fLocation: "Ciudad y país",
+          fContact: "Correo, Signal o Telegram",
+          fRole: "¿Qué libro tienes (o vas a conseguir)?",
+          r1: "Ya tengo una edición original pre-1978 para verificar",
+          r2: "Tengo una reimpresión fiel para verificar",
+          r3: "Voy a conseguir o imprimir un ejemplar desde vedabase.cc",
+          r4: "Quiero ayudar a conectar guardianes en mi zona",
+          fNotes: "Título del libro, editorial/año o preguntas (opcional)",
+          fPledge: "Cuidaré el libro, repasaré los breves versos una vez al año, nombraré un sucesor y nunca venderé ni tiraré el libro.",
+          btnSend: "Abrir correo para verificar",
+          btnTelegram: "Telegram ↗",
+          btnCopy: "Copiar ficha",
+          formHelp: "Envía tus fotos por Telegram (@vedabaseoriginal) o «Abrir correo» (jaganat@mail.com). Adjunta portada, página legal y 1–2 páginas.",
+          footerLeft: "Guardianes · Preservación física y oral sencilla",
+          footerManual: "Hoja de 1 página",
+          footerMedallion: "Medallón",
+          footerProgress: "Progreso",
+          copied: "Copiado al portapapeles. Envíalo a " + ENROLL_EMAIL + " con fotos de tu libro.",
+          needFields: "Completa primero tu nombre, ciudad/país y contacto."
+        }
+      };
+
+      let lang = "en";
+      const btnEn = document.getElementById("btn-en");
+      const btnEs = document.getElementById("btn-es");
+      const heroManualLink = document.getElementById("hero-manual-link");
+      const barManualLink = document.getElementById("bar-manual-link");
+      const footerManualLink = document.getElementById("footer-manual-link");
+      const statusMsg = document.getElementById("status-msg");
+      const form = document.getElementById("enroll-form");
+      const btnCopy = document.getElementById("btn-copy");
+      const btnTelegram = document.getElementById("btn-telegram");
+
+      function setLang(next) {
+        lang = next === "es" ? "es" : "en";
+        document.documentElement.lang = lang;
+        btnEn.setAttribute("aria-pressed", String(lang === "en"));
+        btnEs.setAttribute("aria-pressed", String(lang === "es"));
+        const manualHref = lang === "es" ? "../manual.html?lang=es" : "../manual.html";
+        heroManualLink.href = manualHref;
+        barManualLink.href = manualHref;
+        footerManualLink.href = manualHref;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const key = el.getAttribute("data-i18n");
+          if (dict[lang][key]) el.textContent = dict[lang][key];
+        });
+        statusMsg.textContent = "";
+      }
+
+      btnEn.addEventListener("click", function () { setLang("en"); });
+      btnEs.addEventListener("click", function () { setLang("es"); });
+
+      function buildCard() {
+        const name = document.getElementById("name").value.trim();
+        const contact = document.getElementById("contact").value.trim();
+        const location = document.getElementById("location").value.trim();
+        const roleEl = document.getElementById("role");
+        const role = roleEl.options[roleEl.selectedIndex].textContent.trim();
+        const notes = document.getElementById("notes").value.trim();
+        const pledge = document.getElementById("pledge").checked;
+        return {
+          name: name,
+          contact: contact,
+          location: location,
+          pledge: pledge,
+          text: [
+            "GUARDIANS — BOOK CHECK",
+            "Name: " + name,
+            "Contact: " + contact,
+            "Location: " + location,
+            "Book: " + role,
+            "Commitment confirmed: " + (pledge ? "Yes" : "No"),
+            "Notes: " + (notes || "-")
+          ].join("\n")
+        };
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const card = buildCard();
+        if (!card.name || !card.contact || !card.location || !card.pledge) {
+          statusMsg.textContent = dict[lang].needFields;
+          return;
+        }
+        const subject = encodeURIComponent("[Guardians] " + card.name + " (" + card.location + ")");
+        const body = encodeURIComponent(card.text);
+        window.location.href = "mailto:" + ENROLL_EMAIL + "?subject=" + subject + "&body=" + body;
+      });
+
+      btnCopy.addEventListener("click", function () {
+        const card = buildCard();
+        if (!card.name || !card.contact || !card.location) {
+          statusMsg.textContent = dict[lang].needFields;
+          return;
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(card.text).then(function () {
+            statusMsg.textContent = dict[lang].copied;
+          });
+        } else {
+          statusMsg.textContent = card.text;
+        }
+      });
+
+      btnTelegram.addEventListener("click", function () {
+        const card = buildCard();
+        if ((card.name || card.contact || card.location) && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(card.text).then(function () {
+            statusMsg.textContent = dict[lang].copied;
+          }).catch(function () {});
+        }
+      });
+
+      setLang("es");
+      if (window.location.search.indexOf("lang=en") !== -1) {
+        setLang("en");
+      }
+    })();
+  </script>
+</body>
+</html>

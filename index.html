@@ -834,11 +834,12 @@
             </label>
             <div class="form-actions">
               <button type="submit" class="btn btn-rubric" data-i18n="btnSend">Open email to verify</button>
+              <a href="https://t.me/vedabaseoriginal" target="_blank" rel="noopener" id="btn-telegram" class="btn btn-light-outline" data-i18n="btnTelegram">Telegram ↗</a>
               <button type="button" id="btn-copy" class="btn btn-light-outline" data-i18n="btnCopy">Copy card</button>
             </div>
             <div id="status-msg" class="status-msg" role="status" aria-live="polite"></div>
             <p class="form-note" data-i18n="formHelp">
-              “Open email” prepares a message to jaganat@mail.com — just attach photos of the cover, copyright page, and 1–2 pages for the check.
+              Send your photos via Telegram (@vedabaseoriginal) or “Open email” (jaganat@mail.com). Attach the cover, copyright page, and 1–2 pages.
             </p>
           </form>
         </div>
@@ -917,8 +918,9 @@
           fNotes: "Book title, publisher/year, or questions (optional)",
           fPledge: "I will keep the book safe, check the short 3-minute oral verses once a year, name a successor, and never sell or discard the book.",
           btnSend: "Open email to verify",
+          btnTelegram: "Telegram ↗",
           btnCopy: "Copy card",
-          formHelp: "“Open email” prepares a message to jaganat@mail.com — just attach photos of the cover, copyright page, and 1–2 pages for the check.",
+          formHelp: "Send your photos via Telegram (@vedabaseoriginal) or “Open email” (jaganat@mail.com). Attach the cover, copyright page, and 1–2 pages.",
           footerLeft: "Guardians · Simple Physical & Oral Preservation",
           footerManual: "1-page sheet",
           footerMedallion: "Medallion",
@@ -980,8 +982,9 @@
           fNotes: "Título del libro, editorial/año o preguntas (opcional)",
           fPledge: "Cuidaré el libro, repasaré los breves versos una vez al año, nombraré un sucesor y nunca venderé ni tiraré el libro.",
           btnSend: "Abrir correo para verificar",
+          btnTelegram: "Telegram ↗",
           btnCopy: "Copiar ficha",
-          formHelp: "«Abrir correo» prepara un mensaje a jaganat@mail.com — adjunta fotos de la portada, página legal y 1–2 páginas para el check.",
+          formHelp: "Envía tus fotos por Telegram (@vedabaseoriginal) o «Abrir correo» (jaganat@mail.com). Adjunta portada, página legal y 1–2 páginas.",
           footerLeft: "Guardianes · Preservación física y oral sencilla",
           footerManual: "Hoja de 1 página",
           footerMedallion: "Medallón",
@@ -1000,6 +1003,7 @@
       const statusMsg = document.getElementById("status-msg");
       const form = document.getElementById("enroll-form");
       const btnCopy = document.getElementById("btn-copy");
+      const btnTelegram = document.getElementById("btn-telegram");
 
       function setLang(next) {
         lang = next === "es" ? "es" : "en";
@@ -1072,7 +1076,16 @@
         }
       });
 
-      if (window.location.search.indexOf("lang=es") !== -1) {
+      btnTelegram.addEventListener("click", function () {
+        const card = buildCard();
+        if ((card.name || card.contact || card.location) && navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(card.text).then(function () {
+            statusMsg.textContent = dict[lang].copied;
+          }).catch(function () {});
+        }
+      });
+
+      if (window.location.pathname.indexOf("/es") === 0 || window.location.search.indexOf("lang=es") !== -1) {
         setLang("es");
       }
     })();
