@@ -9,7 +9,7 @@ Red descentralizada y sin jerarquías para conservar libros físicos originales 
 ## Modelo simplificado (10-dic-2026)
 1. **Cada guardián consigue su libro** (edición original pre-1978, reimpresión fiel o impresión desde `vedabase.cc`).
 2. **Verificación inicial:** fotos rápidas de portada, página legal y un par de páginas (o verificación directa por cualquier guardián ya activo).
-3. **Sin registro central:** cada libro lleva dentro su hoja con un colofón breve de 5 líneas; cada guardián mantiene contacto con 1–2 pares locales.
+3. **Sin registro central:** cada libro lleva dentro su hoja con un colofón breve de 5 líneas (si un guardián guarda más de un libro, cada ejemplar lleva su propia hoja comprobada y su sucesor nombrado, y puede repartirlos entre varias personas); cada guardián mantiene contacto con 1–2 pares locales.
 4. **Cuidado + 3 minutos al año:** guardar el libro seco y protegido, revisarlo una vez al año y recitar mantras diarios + 3–5 versos mirando el libro.
 5. **Sucesor y multiplicación:** nombrar sucesor, no vender ni tirar el libro nunca, y poder convertir a otros en guardianes con la misma hoja de 1 página.
 6. **Copia a mano:** solo mención breve como recurso de emergencia si algún día no existieran imprentas (nada de exigir tinta de hollín ni papel artesanal al guardián común).

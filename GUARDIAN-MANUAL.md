@@ -13,6 +13,7 @@ Keep this one-page sheet inside your book. This is a decentralized network with 
 
 ---
 
+- **More than one book?** Yes—put a separate checked sheet inside each book, still do your 3-minute check once a year, and name a successor for each copy (you can split them among different people).
 - **If a word is ever in doubt:** check another verified copy, `vedabase.cc`, or the nickel medallion (`medallion.vedabase.cc`), where the 22 books are etched in solid metal.
 - **If the book wears out:** replace it with another faithful printed copy before retiring the old one.
 

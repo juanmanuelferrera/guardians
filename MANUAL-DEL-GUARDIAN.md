@@ -13,6 +13,7 @@ Guarda esta hoja dentro de tu libro. Es una red descentralizada, sin jerarquías
 
 ---
 
+- **¿Más de un libro?** Sí: pon una hoja comprobada aparte dentro de cada libro, sigue haciendo tu repaso de 3 minutos una vez al año y nombra un sucesor para cada ejemplar (puedes repartirlos entre distintas personas).
 - **Si alguna vez dudas de una palabra:** compárala con otro ejemplar verificado, con `vedabase.cc` o con el medallón de níquel (`medallion.vedabase.cc`), donde los 22 libros están grabados en metal.
 - **Si el libro se desgasta:** sustitúyelo por otra copia impresa fiel antes de retirar el antiguo.
 
