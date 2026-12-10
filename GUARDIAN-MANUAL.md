@@ -5,7 +5,9 @@ Keep this one-page sheet inside your book. There is no central registry and no c
 ## The 4 Steps
 
 1. **Get an original book.** Keep a physical copy of an unedited edition from Śrīla Prabhupāda’s time (such as 1972 Macmillan), a verified faithful reprint, or a local print made from `vedabase.cc`.
-2. **Verify it and keep this sheet inside.** Check your book with a guardian near you or against `vedabase.cc`. *(Only to start the movement while few guardians exist, email 2–3 photos of the cover, copyright page, and a page inside to `jaganat@mail.com`. After that, it runs on its own.)* Fill in the box below and tuck it inside.
+2. **Verify it and keep this sheet inside.**
+   - **If another Guardian invited you:** they check your book in person, recite a few verses with you, and sign their name below—no email needed. *(If you are inheriting their book, simply write your name on the sheet already inside.)*
+   - **If you are the first in your area:** email 2–3 photos of the cover, copyright page, and an inside page to `jaganat@mail.com` just to get started, then invite someone near you when you can.
 3. **Keep it safe and open it once a year.** Store the book in a dry place out of direct sun, and handle it gently. Once a year, check its pages and recite your daily mantras plus 3–5 favorite verses with the book open.
 4. **Pass it on — and welcome others.** Choose who receives your book after you and let your family know. **Never sell or throw the book away.** Once verified, you can make anyone else a Guardian too: check their copy is an unedited edition, recite a few verses together, sign their sheet, and stay in touch.
 
