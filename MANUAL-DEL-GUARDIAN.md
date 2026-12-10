@@ -12,7 +12,7 @@ Guarda esta hoja dentro de tu libro. No necesitas conocimientos técnicos, impre
 Ten un ejemplar físico de una edición publicada en vida de Śrīla Prabhupāda (por ejemplo, Macmillan 1972 en inglés), una reimpresión fiel comprobada, o una impresión hecha desde los textos originales de `vedabase.cc`.
 
 ### 2. Verifícalo y guarda esta hoja dentro
-Compruébalo con otro guardián, contra `vedabase.cc` o —en el arranque— enviando fotos de la portada, la página legal y un par de páginas a `jaganat@mail.com`. Cuando esté confirmado, firma esta hoja y guárdala dentro del libro.
+Compruébalo con otro guardián, contra `vedabase.cc` o —temporalmente al inicio mientras haya pocos guardianes— enviando fotos de la portada, la página legal y 1–2 páginas a `jaganat@mail.com`. Cuando esté confirmado, firma esta hoja y guárdala dentro del libro.
 
 ### 3. Cuídalo y repasa 3 minutos al año
 - **Guárdalo bien:** lugar seco, fresco, ventilado y sin sol directo (si puedes, en una caja o estante cerrado). Úsalo o léelo con cuidado.

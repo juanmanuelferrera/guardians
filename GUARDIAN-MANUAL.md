@@ -12,7 +12,7 @@ Keep this sheet inside your book. You do not need technical skills, printing equ
 Keep a physical copy of an unedited edition from Śrīla Prabhupāda’s time (such as the 1972 Macmillan printing), a verified faithful reprint, or a local print made from the original texts at `vedabase.cc`.
 
 ### 2. Verify it and keep this sheet inside
-Check it with another guardian, against `vedabase.cc`, or—at launch—by sending photos of the cover, copyright page, and a couple of sample pages to `jaganat@mail.com`. Once confirmed, sign this sheet and tuck it inside the book.
+Check it with another guardian, against `vedabase.cc`, or—temporarily during launch until local guardians exist—by sending photos of the cover, copyright page, and 1–2 pages to `jaganat@mail.com`. Once confirmed, sign this sheet and tuck it inside the book.
 
 ### 3. Keep it safe and take 3 minutes a year
 - **Care:** keep the book dry, cool, ventilated, and out of direct sunlight (ideally in a closed shelf or wooden box). Read and handle it gently.
