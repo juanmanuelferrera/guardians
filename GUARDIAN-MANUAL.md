@@ -4,7 +4,7 @@ Keep this one-page sheet inside your book. This is a decentralized network with 
 
 ## The 4 Steps
 
-1. **Get an original book.** Keep a physical copy of an unedited edition from Śrīla Prabhupāda’s time (such as 1972 Macmillan), a verified faithful reprint, or a local print made from `vedabase.cc`.
+1. **Get an original book.** Keep any physical printing up to 1977 (English, Spanish, etc.) or a faithful reprint of that original text (such as local prints from `vedabase.cc`)—not later revised editions.
 2. **Verify it and keep this sheet inside.**
    - **If another Guardian invited you:** they check your book in person, recite a few verses with you, and sign their name below—no email needed. *(If you are inheriting their book, simply write your name on the sheet already inside.)*
    - **If you are the first in your area:** email 2–3 photos of the cover, copyright page, and an inside page to `jaganat@mail.com` just to get started, then invite someone near you when you can.

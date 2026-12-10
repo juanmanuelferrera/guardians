@@ -4,7 +4,7 @@ Guarda esta hoja dentro de tu libro. Es una red descentralizada, sin jerarquías
 
 ## Los 4 pasos
 
-1. **Consigue un libro original.** Ten un ejemplar físico de una edición publicada en vida de Śrīla Prabhupāda (p. ej. Macmillan 1972), una reimpresión fiel comprobada, o una impresión hecha desde `vedabase.cc`.
+1. **Consigue un libro original.** Ten cualquier ejemplar impreso hasta 1977 (en inglés, español, etc.) o una reimpresión fiel de ese texto original (como las impresas desde `vedabase.cc`), no ediciones revisadas posteriores.
 2. **Verifícalo y guarda esta hoja dentro.**
    - **Si te invitó otro guardián:** esa persona revisa tu libro contigo, recitáis juntos unos versos y firma su nombre abajo; no hace falta enviar correos. *(Si heredas su propio libro, solo añade tu nombre en la hoja que ya trae dentro.)*
    - **Si eres el primero en tu zona:** envía 2–3 fotos de la portada, página legal y una página interior a `jaganat@mail.com` solo para arrancar, y en cuanto puedas invita a alguien cercano.
